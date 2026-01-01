@@ -15,8 +15,9 @@ Fundamental theories inevitably invoke minimal philosophical assumptions; here, 
 **Therefore, we assume the fundamental nature of reality is probabilistic.** The universe is the most probable outcome in which conscious observers are likely to find themselves wandering and wondering.
 
 
+
 ---
 
-*© 2024 The Abstract Universe Project. All rights reserved.*
+[⬆ Up](#) | [⬅ Previous](Introduction) | [Next ➡](DoD)
 
-
+*© 2025 The The Abstract Universe Project. All rights reserved.*
