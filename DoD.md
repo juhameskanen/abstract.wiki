@@ -147,6 +147,6 @@ If an assumption exists, it must be named.
 
 ---
 
-[⬆ Up](#) | [⬅ Previous](Philsophical-Grounding) | [Next ➡](#)
+[⬆ Up](#) | [⬅ Previous](Philosophical-Grounding) | [Next ➡](#)
 
 *© 2025 The The Abstract Universe Project. All rights reserved.*
