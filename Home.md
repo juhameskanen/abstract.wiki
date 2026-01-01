@@ -1,6 +1,8 @@
 ## The Abstract Universe Project
 
-- [Philosophical Ground](Philosophical%20Grounding)
+- [Philosophical Grounding](Philsophical%20Grounding)
+- [Philosophical Grounding](PhilsophicalGrounding)
+- [Philosophical Grounding](Philsophical-Grounding)
 - [Definition of Done](DoD)
 
 ---
