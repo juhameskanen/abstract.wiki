@@ -10,10 +10,9 @@ Consequently, intelligent observers almost inevitably find themselves in **world
 
 Physics itself emerges naturally from this statistical inevitability:  
 
-\[
+$$
 \text{Maximal Compression} \;\Rightarrow\; \text{Maximal Probability} \;\Rightarrow\; \text{Maximal Predictability (Physics)}
-\]
-
+$$
 
 ---
 
