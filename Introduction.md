@@ -17,6 +17,6 @@ Physics itself emerges naturally from this statistical inevitability:
 
 ---
 
-[⬆ Up](#) | [⬅ Previous](#) | [Next ➡](Philsophical-Grounding)
+[⬆ Up](#) | [⬅ Previous](#) | [Next ➡](Philosophical-Grounding)
 
 *© 2025 The The Abstract Universe Project. All rights reserved.*
