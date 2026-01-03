@@ -1,5 +1,42 @@
 ## The Abstract Universe Project
 
+# Ladders
+# Observer-Centric Dual Projection Ladder
+
+$$
+\begin{array}{c}
+\mathbf{P} \\
+\text{(Infinite Informational Potential)} \\
+\downarrow \\
+\mathcal{T}_{\mathrm{obs}} =
+\{ \gamma \in \mathcal{S} \mid \mathrm{Observer}(\gamma)=1 \} \\
+\text{(Observer Filter: selects stable informational recursion)}
+\end{array}
+\quad \Longrightarrow \quad
+\begin{array}{c}
+\text{Wavefunction } \Psi(\gamma) \propto 2^{-\mathcal{L}(\gamma)/2} \\
+\text{(Compressed description of observer-compatible paths; QM lens)} \\
+\downarrow \\
+P(\gamma) = |\Psi(\gamma)|^2 \\
+\text{(Probability measure for histories; Born Rule)}
+\end{array}
+$$
+
+
+$$
+\quad \Longrightarrow \quad
+\begin{array}{c}
+\text{Rasterized Geometry } \rho(\mathbf{s}) \sim \mathrm{Lognormal}(\mu,\sigma^2) \\
+\text{(Particles / microstructures distributed in 3D+1; GR lens)} \\
+\downarrow \\
+\delta \int_{\gamma} \mathcal{L}(\text{state})\, d\lambda = 0 \\
+\text{(Geodesics: gravitation emerges from compression pressure)}
+\end{array}
+$$
+
+
+
+
 # Ladder: QM / GR Filter Interplay
 
 $$
