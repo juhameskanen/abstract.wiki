@@ -1,7 +1,6 @@
 ## The Abstract Universe Project
 
-# Ladders
-# Observer-Centric Dual Projection Ladder
+### Observer-Centric Dual Projection Ladder
 
 $$
 \begin{array}{c}
@@ -37,7 +36,7 @@ $$
 
 
 
-# Ladder: QM / GR Filter Interplay
+### Ladder: QM / GR Filter Interplay
 
 $$
 \begin{gathered}
