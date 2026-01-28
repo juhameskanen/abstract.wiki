@@ -1,5 +1,3 @@
-# Introduction
-
 Consider the space of all possible "movies" — sequences of frames, ranging from pure random noise to coherent stories, in every possible format and resolution. Let $\Gamma_O$ denote the subset of these movies that **contain an observer** $O$.
 
 ## What Would We See?
