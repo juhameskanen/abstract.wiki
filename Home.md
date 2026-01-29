@@ -6,6 +6,7 @@ $$\mathbb{P}(\gamma \mid O) = \frac{1}{Z_O} \exp\left(-\lambda\mathcal{C}_O[\gam
 Observed physical laws are the large-deviation minimizers of $\mathcal{C}_O[\gamma]$ over observer-compatible histories.
 
 - [Introduction](Introduction)
+- [Writing Simulatiosn](Writing-Simulations)
 - [Philosophical Grounding](Philsophical-Grounding)
 - [Definition of Done](DoD)
 
