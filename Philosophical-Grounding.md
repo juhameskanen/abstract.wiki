@@ -1,20 +1,70 @@
-## Philosophical Grounding of $P$
+## Philosophical Grounding
 
-### Physics vs. Philosophy 
+### Scope
 
-Fundamental theories inevitably invoke minimal philosophical assumptions; here, the sole such premise is the existence of an unbounded potential (P), postulated only because no law prohibits it. All subsequent results adhere strictly to physical reasoning: every claim must be either formally derived or empirically demonstrated via reproducible simulations, ensuring that all substantive conclusions are mathematically or computationally grounded while the unavoidable metaphysical starting point remains isolated.
+This project is not a work of metaphysics. Its goal is to construct a formally specified informational model whose consequences are testable in simulation. However, any foundational framework must begin from at least one primitive assumption. The purpose of this page is to state that assumption explicitly and isolate it from the remainder of the theory.
 
-### Reasoning
-
-**A Theory of Everything must be self-contained**; any theory predicated upon empirical assumptions is merely a subset. If a theory requires an external constraint to define its constants or boundaries, or if it fails to account for us—conscious observers—it remains incomplete.
-
-**Is the universe finite or infinite?** If it were finite, the source and specific value of that constraint (e.g., "Why N bits and not N+1?") would require a meta-theory to explain. To avoid an infinite regress of constraints, we must conclude that the fundamental nature of reality is unbounded and infinite.
-
-**Why is there something rather than nothing?** The most rational answer is that "nothingness" is but one unique configuration among an infinite ensemble of possibilities. Within an infinite potential, the mathematical probability of absolute non-existence is zero.
-
-**Therefore, we assume the fundamental nature of reality is probabilistic.** The universe is the most probable outcome in which observers are likely to find themselves.
+All substantive claims in the project must be derivable from formal rules or reproducible computational experiments. No empirical result depends on philosophical interpretation.
 
 
+### Minimal Assumption
+
+The sole metaphysical premise is the existence of an unbounded informational potential **P**.
+
+“Unbounded” means:
+
+- no fixed upper limit on informational complexity,
+- no externally imposed boundary conditions,
+- no privileged maximum scale.
+
+This assumption is adopted not as a positive claim about substance, but as a refusal to impose arbitrary constraints without derivation. Any bounded model would require an additional rule specifying the boundary and explaining its value. The present framework instead treats constraints as emergent, not fundamental.
+
+
+
+### Methodological Justification
+
+A Theory of Everything must be self-contained. If a framework requires external constants or unexplained limits, it delegates explanation to a meta-theory and is therefore incomplete.
+
+Assuming unbounded potential is the weakest starting point in the following sense:
+
+- it adds no specific structure,
+- it forbids no configuration a priori,
+- it introduces no preferred scale,
+- it embeds no hidden physical law.
+
+All structure must arise from internal relations within P. The theory succeeds or fails based on whether such structure can be derived, not assumed.
+
+
+
+### Observers
+
+The framework must account for the existence of observers as configurations within the same informational domain it describes. Observers are not external entities; they are patterns embedded in P. Any model that cannot represent observers as internal structures is definitionally incomplete.
+
+No additional philosophical claims about consciousness are required at this stage. The requirement is purely structural: the theory must be able to encode entities capable of modeling their environment.
+
+
+
+### Separation Principle
+
+Philosophy provides the starting boundary condition; physics begins immediately after.
+
+Once P is assumed, all subsequent development is governed by:
+
+- formal definitions,
+- algorithmic rules,
+- measurable simulation outputs.
+
+Interpretive language is optional and has no predictive authority. If a statement cannot be implemented or tested computationally, it is not part of the physical content of the theory.
+
+
+
+### Summary
+
+The philosophical commitment of the project is intentionally minimal:
+
+> Reality is modeled as an unbounded informational potential with no externally imposed limits.
+
+Everything else — geometry, dynamics, observers, and physical law — must emerge from formal structure inside that assumption. If it does not, the model is rejected.
 
 ---
 
