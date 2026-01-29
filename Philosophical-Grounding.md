@@ -12,7 +12,7 @@ Fundamental theories inevitably invoke minimal philosophical assumptions; here, 
 
 **Why is there something rather than nothing?** The most rational answer is that "nothingness" is but one unique configuration among an infinite ensemble of possibilities. Within an infinite potential, the mathematical probability of absolute non-existence is zero.
 
-**Therefore, we assume the fundamental nature of reality is probabilistic.** The universe is the most probable outcome in which conscious observers are likely to find themselves wandering and wondering.
+**Therefore, we assume the fundamental nature of reality is probabilistic.** The universe is the most probable outcome in which observers are likely to find themselves.
 
 
 
