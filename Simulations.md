@@ -7,7 +7,10 @@
 <em>This is not a noise-filtering model.</em>
 This minimal simulation demonstrates how smooth, law-like behavior can emerge from a combinatorially large space of microscopic histories without assuming any underlying deterministic signal, purely through observer conditioning and compression.
 <p>
-Simulation: <a href="https://raw.githubusercontent.com/juhameskanen/abstract/main/papers/theory-of-everything/simulation/observer_gibbs.py">observer_gibbs.py</a>
+Simulations:
+<ul>
+<li> <a href="https://raw.githubusercontent.com/juhameskanen/abstract/main/papers/theory-of-everything/simulation/observer_gibbs.py">observer_gibbs_sim.py</a></li>
+<li> <a href="https://raw.githubusercontent.com/juhameskanen/abstract/main/papers/theory-of-everything/simulation/observer_gibbs_2d.py">observer_gibbs_sim_2d.py</a></li>
 </p>
 </td></tr></table>
 
