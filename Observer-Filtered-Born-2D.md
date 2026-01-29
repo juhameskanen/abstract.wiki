@@ -1,11 +1,26 @@
 # Observer Wavefunction Simulation
 
+
+
+
+<table><tr valign="top"><td>
+  <img src="https://raw.githubusercontent.com/juhameskanen/abstract/main/gallery/observer_born_2d.gif" width="400"/>
+</td><td align="top">
+
+<p>
+
 In this simulation the observer is well defined Gaussian blob. 
-Compression algorithm is complex wavefunction. 
+Compression algorithm is complex wavefunction.  A universe sampled relative to an observer’s wavefunction naturally appears wave-like.
 
-> A universe sampled relative to an observer’s wavefunction naturally appears wave-like.
+The observer is not passive. It is a measurement operator that selects which histories dominate reality. Once sampling is governed by the Born rule, smooth wave structure is not imposed — it emerges automatically.
 
-The observer is not passive. It is a measurement operator that selects which histories dominate reality. Once sampling is governed by the Born rule, smooth wave structure is not imposed — it *emerges automatically*.
+</p>
+Simulations:
+<ul>
+<li> <a href="https://raw.githubusercontent.com/juhameskanen/abstract/main/papers/theory-of-everything/simulation/observer_born_2d.py">observer_born_2d.py</a></li>
+</p>
+</td></tr></table>
+
 
 
 ## 1. Core Principle
