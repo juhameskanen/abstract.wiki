@@ -7,7 +7,7 @@ Observed physical laws are the large-deviation minimizers of $\mathcal{C}_O[\gam
 
 - [Introduction](Introduction)
 - [Writing Simulations](Writing-Simulations)
-- [Philosophical Grounding](Philsophical-Grounding)
+- [Philosophical Grounding](Philosophical-Grounding)
 - [Definition of Done](DoD)
 
 ---
