@@ -1,17 +1,21 @@
 # Observer-Filtered Gibbs Simulation — Conceptual Overview
 
 
-<table><tr><td>
+<table><tr valign="top"><td>
   <img src="https://raw.githubusercontent.com/juhameskanen/abstract/main/gallery/observer_gibbs_sim_1d.gif" width="400"/>
-</td><td>  <em>This is **not** a noise-filtering model.</em>
-This minimal simulation demonstrates how *smooth, law-like behavior* can emerge from a combinatorially large space of microscopic histories **without assuming any underlying deterministic signal**, purely through **observer conditioning and compression bias**.
+</td><td align="top">
+<em>This is not a noise-filtering model.</em>
+This minimal simulation demonstrates how smooth, law-like behavior can emerge from a combinatorially large space of microscopic histories without assuming any underlying deterministic signal, purely through observer conditioning and compression.
+<p>
+Simulation: <a href="https://raw.githubusercontent.com/juhameskanen/abstract/main/papers/theory-of-everything/simulation/observer_gibbs.py">observer_gibbs.py</a>
+</p>
 </td></tr></table>
 
 ## What the Simulation Does (High-Level)
 
-The simulation samples entire **time histories of microstates** from a large configuration space, assigning probabilities based on how *compressible* those histories are. An observer with limited resolution then projects these histories into coarse-grained trajectories.
+The simulation samples entire time histories of microstates from a large configuration space, assigning probabilities based on how compressible those histories are. An observer with limited resolution then projects these histories into coarse-grained trajectories.
 
-The key result is that **smooth macroscopic behavior emerges as the most probable observer-compatible description**, even though the underlying micro-histories remain chaotic.
+The key result is that smooth macroscopic behavior emerges as the most probable observer-compatible description, even though the underlying micro-histories remain chaotic.
 
 
 ## Micro-Histories
