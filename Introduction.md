@@ -1,6 +1,6 @@
 ## The Principle of Maximum Compression: Physics as Statistical Typicality
 
-Consider the space of all possible "movies" — sequences of frames, ranging from pure random noise to coherent stories, in every possible format and resolution. Let $\Gamma_O$ denote the subset of these movies that **contain an observer** $O$.
+Consider some finite space of all possible "movies" — sequences of frames, ranging from pure random noise to coherent stories, in every possible format and resolution. Let $\Gamma_O$ denote the subset of these movies that **contain an observer** $O$.
 
 ### What Would We See?
 
@@ -31,16 +31,22 @@ Observed physical laws are the **large-deviation minimizers** of $\mathcal{C}_O[
 ### The $I-\psi-G$ Trilogy: The Form of Compression
 
 Why does the universe look like *our* universe? Because the most efficient compression for a persistent informational entity follows three orthogonal emergent representations:
+---
 
-#### 1. **$I$ (Information)**
-The **discrete, finite representation** of the observer. This is the raw data—the "pixels" of the history. In an $n$-bit universe, $I$ is the actual subset of bits that constitutes the observer at any given moment.
+## The $I-\psi-G$ Trilogy: The Form of Compression
 
-#### 2. **$\psi$ (The Wavefunction)**
-The **dynamic compression algorithm**. Just as a video uses frequency-based transforms (like DCT) to compress pixels into smooth motions, the universe "renders" the discrete information $I$ using the deterministic, complex-valued wavefunction. It is the minimal smooth representation required to maintain continuity between states.
+Why does the universe look like *our* universe? Because the most efficient compression for a persistent informational entity follows three **orthogonal** emergent representations. These three axes form the basis for an observer-compatible reality:
 
-#### 3. **$G$ (Geometry / General Relativity)**
-The **geometric compression algorithm**. For an observer to remain a well-defined entity, they require a boundary. Geometry provides the metric stability to define "inside" vs "outside," ensuring that the internal information $I$ does not bleed into the environment.
+#### 1. **$I$ (Information) — The "What"**
+The **discrete, finite representation** of the observer. This is the raw data—the "pixels" of the history. $I$ represents the actual subset of bits in the $n$-bit universe that constitutes the observer's internal state at any given moment.
 
+#### 2. **$\psi$ (The Wavefunction) — The "How"**
+The **dynamic compression algorithm**. Just as a video uses frequency-based transforms (like DCT) to compress pixels into smooth motions, the universe "renders" the discrete information $I$ using the deterministic, complex-valued wavefunction. It is the minimal smooth representation required to maintain causal continuity between states.
+
+#### 3. **$G$ (Geometry / General Relativity) — The "Where"**
+The **geometric compression algorithm**. For an observer to remain a well-defined entity, they require a boundary. Geometry provides the metric stability to define "inside" vs "outside," ensuring that the internal information $I$ remains integrated and does not dissipate into the environmental entropy.
+
+---
 
 ### Intelligence and the Measure
 
