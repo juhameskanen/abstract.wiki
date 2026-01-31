@@ -34,7 +34,7 @@ Observed physical laws are the **large-deviation minimizers** of $\mathcal{C}_O[
 
 ### The $I-\psi-G$ Trilogy: The Form of Compression
 
-Why does the universe look like *our* universe? Because the most efficient compression for an observer (a persistent informational entity) follows three **orthogonal** emergent representations. These three axes form the basis for an observer-compatible reality:
+The following three axes form the basis for an observer-compatible reality:
 
 #### 1. **$I$ (Information) — The "What"**
 The **discrete, finite representation** of the observer - the "pixels". $I$ represents the actual subset of bits in the $n$-bit universe that constitutes the observer's internal state at any given moment.
