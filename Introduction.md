@@ -1,13 +1,16 @@
-## The Principle of Maximum Compression: Physics as Statistical Typicality
 
-Consider some finite space of all possible "movies" — sequences of frames, ranging from pure random noise to coherent stories, in every possible format and resolution. Let $\Gamma_O$ denote the subset of these movies that **contain an observer** $O$.
+## Intuition
 
-### What Would We See?
+Consider the library of all possible movies — sequences of frames, ranging from pure random noise to coherent stories, in every possible format and resolution. Let $\Gamma_O$ denote the subset of these movies that contain an observer $O$.
 
-If we sample a movie uniformly **conditioned on the observer**, what does a typical movie look like?
+If we make a random pick from the movies containing the observer, what does a typical movie look like?
 
-- Almost certainly, **not chaotic**. Random, Boltzmann-brain–like jumps are exponentially suppressed.  
-- Smooth, compressible sequences dominate the measure. Large Deviation Theory (LDT) ensures that, as the length of the movie increases, the probability measure **concentrates** on histories minimizing the complexity functional $\mathcal{C}_O[\gamma]$.
+Almost certainly, not chaotic. 
+
+The same bits can be arranged in many ways to describe the same observer. Those arrangements with minimal description dominate the measure; observers that are compressed are the most probable. And smooth, predictable data compresses best.
+We observe QM and GR because we are observing compressed information.
+
+Regularity, predictability, and law-like behavior emerge statistically — physics appears as a natural consequence.
 
 
 ### The Theory
@@ -31,7 +34,7 @@ Observed physical laws are the **large-deviation minimizers** of $\mathcal{C}_O[
 ### The $I-\psi-G$ Trilogy: The Form of Compression
 
 Why does the universe look like *our* universe? Because the most efficient compression for a persistent informational entity follows three orthogonal emergent representations:
----
+
 
 ## The $I-\psi-G$ Trilogy: The Form of Compression
 
@@ -46,7 +49,6 @@ The **dynamic compression algorithm**. Just as a video uses frequency-based tran
 #### 3. **$G$ (Geometry / General Relativity) — The "Where"**
 The **geometric compression algorithm**. For an observer to remain a well-defined entity, they require a boundary. Geometry provides the metric stability to define "inside" vs "outside," ensuring that the internal information $I$ remains integrated and does not dissipate into the environmental entropy.
 
----
 
 ### Intelligence and the Measure
 
