@@ -19,7 +19,8 @@ $$\large I-\psi-G$$
 
 $$\large \mathbb{P}(\gamma \mid O) = \frac{1}{Z_O} \exp\left(-\lambda\mathcal{C}_O[\gamma]\right), \qquad \gamma \in \Gamma_O$$
 
-Observed physical laws are the **large-deviation minimizers** of $\mathcal{C}_O[\gamma]$ over observer-compatible histories. Regularity, predictability, and law-like behavior emerge statistically — physics appears as a natural consequence of optimized persistence.
+Observed physical laws are the **large-deviation minimizers** of $\mathcal{C}_O[\gamma]$ over observer-compatible histories. 
+
 
 #### Symbol Definitions:
 
