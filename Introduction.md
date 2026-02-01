@@ -1,19 +1,3 @@
-## Equation
-
-
-$$\large \mathbb{P}(\gamma \mid O) = \frac{1}{Z_O} \exp\left(-\lambda\mathcal{C}_O[\gamma]\right), \qquad \gamma \in \Gamma_O$$
-
-
-#### Symbol Definitions:
-
-* **$\gamma$ (History):** A specific "walk" or sequence of states through the $n$-bit informational space.
-* **$O$ (The Observer):** The persistent informational entity conditioning the measure.
-* **$\Gamma_O$:** The subset of all possible histories that contain and sustain the observer $O$.
-* **$\mathcal{C}_O[\gamma]$ (Complexity Functional):** The description length (cost) of history $\gamma$ under the $I-\psi-G$ compression scheme.
-* **$\lambda$ (Fidelity Constant):** A parameter representing the "stiffness" of the measure—determining how sharply probability concentrates on the absolute minimizers.
-* **$Z_O$ (Partition Function):** The sum of the statistical weights of all observer-compatible histories.
-
-
 ## Intuition
 
 Consider the library of movies — sequences of frames, ranging from pure random noise to coherent stories, in every possible format and resolution. Let $\Gamma_O$ denote the subset of these movies that contain an observer $O$.
@@ -35,12 +19,30 @@ $$
 $$
 
 
+## Equation
 
-## The $D-\psi-G$ Trilogy: The Form of Compression
 
-$D$\large I-\psi-G$$
+$$\large \mathbb{P}(\gamma \mid O) = \frac{1}{Z_O} \exp\left(-\lambda\mathcal{C}_O[\gamma]\right), \qquad \gamma \in \Gamma_O$$
+
+
+#### Symbol Definitions:
+
+* **$\gamma$ (History):** A specific "walk" or sequence of states through the $n$-bit informational space.
+* **$O$ (The Observer):** The persistent informational entity conditioning the measure.
+* **$\Gamma_O$:** The subset of all possible histories that contain and sustain the observer $O$.
+* **$\mathcal{C}_O[\gamma]$ (Complexity Functional):** The description length (cost) of history $\gamma$ under the $I-\psi-G$ compression scheme.
+* **$\lambda$ (Fidelity Constant):** A parameter representing the "stiffness" of the measure—determining how sharply probability concentrates on the absolute minimizers.
+* **$Z_O$ (Partition Function):** The sum of the statistical weights of all observer-compatible histories.
+
+
+
+
+
+## The $D-\psi-G$ Trilogy
 
 These three axes form the basis for an observer-compatible reality:
+
+$$\large D-\psi-G$$
 
 #### 1. $\Large I$ (Information)
 The **Discrete**, finite representation of the observer - the "pixels" of reality; particles. $D$ represents the actual bits in the $n$-bit universe that constitutes the observer's internal state at any given moment.
