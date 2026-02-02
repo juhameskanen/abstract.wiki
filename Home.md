@@ -7,6 +7,7 @@ $$D-\psi-G$$
 
 Observed physical laws are the large-deviation minimizers of $\mathcal{C}_O[\gamma]$ over observer-compatible histories.
 
+- [Quantum-Gravity](Quantum-Gravity)
 - [Introduction](Introduction)
 - [Writing Simulations](Writing-Simulations)
 - [Philosophical Grounding](Philosophical-Grounding)
