@@ -44,7 +44,7 @@ These three axes form the basis for an observer-compatible reality:
 
 $$\large D-\psi-G$$
 
-#### 1. $\Large I$ (Information)
+#### 1. $\Large D$ (Information)
 The **Discrete**, finite representation of the observer - the "pixels" of reality; particles. $D$ represents the actual bits in the $n$-bit universe that constitutes the observer's internal state at any given moment.
 
 #### 2. $\Large \psi$ (The Wavefunction)
@@ -58,12 +58,12 @@ The **Geometric** representation. For an observer to remain a well-defined entit
 
 Intelligent observers are not just passive data files; they are massive informational structures capable to reason.
 
-While the $I-\psi-G$ trilogy provides the compression, Intelligence is the process of navigating the measure. Decisions are the mechanism by which the observer steers their future history $\gamma$ toward walks that remain highly compressible. By keeping $\mathcal{C}_O$ low, the observer ensures their continued statistical dominance within the measure—a process fundamentally recognized as survival.
+While the $D-\psi-G$ trilogy provides the compression, Intelligence is the process of navigating the measure. Decisions are the mechanism by which the observer steers their future history $\gamma$ toward walks that remain highly compressible. By keeping $\mathcal{C}_O$ low, the observer ensures their continued statistical dominance within the measure—a process fundamentally recognized as survival.
 
 
 ### Conclusion
 
-Quantum mechanics, classical dynamics, and general relativity are simply the effective informational patterns of the most probable compressible histories. We see a smooth, geometric world because, in the vast space of all possible informational walks, the most compressed paths are the ones that best define us.
+Quantum mechanics, and general relativity are simply the effective informational patterns of the most probable compressible histories. 
 
 ---
 
