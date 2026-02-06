@@ -10,21 +10,23 @@ The same underlying bits can encode the same observer in astronomically many way
 
 Consequently, observers overwhelmingly find themselves embedded in worlds that are predictable, regular, and law-like.
 
-From this perspective, quantum mechanics and general relativity are not imposed axioms but statistical consequences: they are the effective descriptions of histories that compress best while remaining compatible with the observer.
+From this perspective, quantum mechanics and general relativity are not imposed axioms but statistical consequences: they are the effective descriptions of histories that compress best while remaining compatible with the observer. 
 
-Observed physical laws are the **large-deviation minimizers** of $\mathcal{C}_O[\gamma]$ over observer-compatible histories. 
 
 $$
-\Large \text{Maximal Compression} \;\Rightarrow\; \text{Maximal Probability} \;\Rightarrow\; \text{Maximal Predictability (physics)}
+\text{Maximal Compression} \;\Rightarrow\; \text{Maximal Probability} \;\Rightarrow\; \text{Maximal Predictability (physics)}
 $$
 
 We observe QM and GR because we are observing compressed information. 
 
 
-## The $D-\psi-G$ Trilogy
+## Formally
+
+$$\large D-\psi-G$$
 
 $$\large \mathbb{P}(\gamma \mid O) = \frac{1}{Z_O} \exp\left(-\lambda\mathcal{C}_O[\gamma]\right), \qquad \gamma \in \Gamma_O$$
 
+Observed physical laws are the **large-deviation minimizers** of $\mathcal{C}_O[\gamma]$ over observer-compatible histories. 
 
 #### Symbol Definitions:
 
@@ -35,10 +37,7 @@ $$\large \mathbb{P}(\gamma \mid O) = \frac{1}{Z_O} \exp\left(-\lambda\mathcal{C}
 * **$\lambda$ (Fidelity Constant):** A parameter representing the "stiffness" of the measure—determining how sharply probability concentrates on the absolute minimizers.
 * **$Z_O$ (Partition Function):** The sum of the statistical weights of all observer-compatible histories.
 
-
-These three axes form the basis for an observer-compatible reality:
-
-$$\large D-\psi-G$$
+The three $D-\psi-G$ axes form the basis for an observer-compatible reality:
 
 #### 1. $\Large D$ (Information)
 The **Discrete**, finite representation of the observer - the "pixels" of reality; particles. $D$ represents the actual bits in the $n$-bit universe that constitutes the observer's internal state at any given moment.
