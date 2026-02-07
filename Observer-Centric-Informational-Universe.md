@@ -1,6 +1,7 @@
 ## Observer-Centric Informational Universe
 
-<img width=800" alt="Observer centric informational universe" src="https://github.com/user-attachments/assets/66f772de-6952-40a7-8c66-e46dbbce3c99" />
+![Observer-Centric informational universe](https://raw.githubusercontent.com/juhameskanen/abstract/main/figures/emergence_of_physics.jpg)
+
 
 ### 1. n-bit Universe and Universal Wavefunction
 
