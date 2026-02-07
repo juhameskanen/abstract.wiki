@@ -1,3 +1,4 @@
+
 ## Intuition
 
 Consider the library of all possible movies — finite sequences of frames ranging from pure random noise to coherent narratives,  in every possible compression format and resolution. Let $\Gamma_O$ denote the subset of these movies that contain an observer $O$.
@@ -58,7 +59,8 @@ While the $D-\psi-G$ trilogy provides the compression, Intelligence is the proce
 
 ### Conclusion
 
-Quantum mechanics, and general relativity are simply the effective informational patterns of the most probable compressible histories. 
+Quantum mechanics, and general relativity are the effective informational patterns of the most probable compressible histories. 
+
 
 ---
 
