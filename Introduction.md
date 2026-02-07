@@ -56,11 +56,7 @@ Intelligent observers are not just passive data files; they are massive informat
 
 While the $D-\psi-G$ trilogy provides the compression, Intelligence is the process of navigating the measure. Decisions are the mechanism by which the observer steers their future history $\gamma$ toward walks that remain highly compressible. By keeping $\mathcal{C}_O$ low, the observer ensures their continued statistical dominance within the measure—a process fundamentally recognized as survival.
 
-
-### Conclusion
-
 Quantum mechanics, and general relativity are the effective informational patterns of the most probable compressible histories. 
-
 
 ---
 
