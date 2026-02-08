@@ -3,6 +3,7 @@
 - [Crisis in Physics](Crisis-in-Physics)
 - [Introduction](Introduction)
 - [Observer Centric Informational Universe](Observer-Centric-Informational-Universe)
+- [QBitwave - Wavefunction as Compression](QBitWave)
 - [Writing Simulations](Writing-Simulations)
 - [Philosophical Grounding](Philosophical-Grounding)
 - [Solomonoff Induction vs. IaMe](Solomonoff-Induction-vs-IaMe)
