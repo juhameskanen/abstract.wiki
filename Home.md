@@ -3,6 +3,7 @@
 - [Foundational Challenges in Physics](Crisis-in-Physics)
 - [Introduction](Introduction)
 - [Observer Centric Informational Universe](Observer-Centric-Informational-Universe)
+- [Zero Parameter Universe](Zero-Parameter-Universe)
 - [QBitwave - Wavefunction as Compression](QBitWave)
 - [Writing Simulations](Writing-Simulations)
 - [Philosophical Grounding](Philosophical-Grounding)
