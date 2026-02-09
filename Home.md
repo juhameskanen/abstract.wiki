@@ -1,6 +1,6 @@
 ## The Theory
 
-- [Foundational Challenges in Physics](Crisis-in-Physics)
+- [Foundational Challenges in Physics](Foundational-Challenges-in-Physics)
 - [Introduction](Introduction)
 - [Observer Centric Informational Universe](Observer-Centric-Informational-Universe)
 - [Zero Parameter Universe](Zero-Parameter-Universe)
