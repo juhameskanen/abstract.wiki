@@ -1,6 +1,6 @@
-## The D--$\psi$--G Trilogy 
+## The $D-\psi-G$ Trilogy 
 
-$$$ Reasoning and Conclusions
+## Reasoning and Conclusions
 
 Reality is the joint minimal description of the wavefunction $\psi$ and its geometric projection $G$ over complete spacetime histories.
 
