@@ -9,7 +9,7 @@
 - [Philosophical Grounding](Philosophical-Grounding)
 - [Emergence of QM and GR](Emergence-of-QM-and-GR)
 - [Solomonoff Induction vs. IaMe](Solomonoff-Induction-vs-IaMe)
-- [Definition of Done](DoD)
+- [Predictions and Falsifiability](Predictions-and-Falsifiability)
 
 ---
 
