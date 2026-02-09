@@ -1,6 +1,6 @@
 # QBitwave
 
-Python class to model quantum-like dynamics as the deterministic evolution of compressibility in finite bitstrings.
+Python class to model *Wavefunction as compression codec*. 
 
 ## Install
 
