@@ -83,10 +83,10 @@ Where:
 
 
 
-## 6. Geometry as Survival Codec
+## 6. Geometry Compression Codec
 
-- Geometry is **not optional**; it is required to define observer boundaries.  
-- Pain, fear, and spatial reasoning correspond to mechanisms ensuring **informational integrity**.  
+- Geometry is is ideal to define observer boundaries (inside). 
+- Pain, fear, and spatial reasoning correspond to mechanisms ensuring informational integrity.  
 - Observers survive only when `∂O ∩ ∂X = ∅` for lethal structures `X`.  
 - Geometry allows the observer to **predict and act**, ensuring survival even without external sensory input (e.g., dreaming or eyes closed).
 
@@ -160,3 +160,15 @@ Key Principle: γ_realized = argmin_γ ( C_ψ[γ] + C_G[γ] )
 - Minimal spectral complexity → likely continuation  
 - Minimal geometric complexity → stable boundaries & survival  
 - Joint complexity → realized observer-compatible reality
+
+12. Predictions
+
+No ψ–G Unification: There is no simple, low-complexity unification of ψ and G. Attempts to do so will either fail or produce combinatorially complex theories (e.g., string theory landscapes).
+
+Observed Physics Emerges Statistically: QM and GR arise as effective descriptions of the most compressible observer-compatible histories.
+
+Extremely Complex ToE Candidates are Expected: Any theory attempting naive unification will predict a large degeneracy of possible worlds, reflecting the structural incompatibility of spectral and geometric representations.
+
+Falsifiability: A simple, computable, low-complexity ψ–G unification would falsify this framework.
+
+Survival-Driven Geometry: Observed spacetime is always the minimal-cost geometric decoder compatible with ψ and the observer D trace, ensuring survival and coherent experience.
