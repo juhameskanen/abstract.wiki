@@ -8,23 +8,23 @@ Reality, as experienced by an observer `O`, can be understood as a **trinity of 
 
 These three representations are **orthogonal projections**: none is sufficient alone, and the observer’s realized history is determined by the **joint optimization of their informational complexity**.
 
----
+
 
 ## 2. Intuition: The Library of All Possible Movies
 
-Consider a “library” of all possible histories (movies) `Γ` of finite bitstrings, ranging from random noise to coherent, law-like sequences. Let `Γ_O ⊂ Γ` denote the subset containing an observer `O`.
+Consider a “library” of all possible histories (movies) `Γ` of finite discrete information, ranging from random noise to coherent, law-like sequences. Let `Γ_O ⊂ Γ` denote the subset containing an observer `O`.
 
 - Any history in `Γ_O` can encode the observer in many ways.  
 - Among these, **histories with minimal description length** dominate, because shorter encodings correspond to exponentially larger multiplicities of realizations.  
-- Consequently, observers overwhelmingly find themselves in **predictable, compressible, law-like worlds**.
+- Consequently, observers overwhelmingly find themselves in predictable, compressible, law-like worlds.
 
-> **Corollary:** Quantum mechanics and general relativity are **emergent statistical consequences** of compression over observer-compatible histories, not imposed axioms.
+> **Corollary:** Quantum mechanics and general relativity are emergent statistical consequences of compression over observer-compatible histories, not imposed axioms.
 
 ```
 Maximal Compression ⇒ Maximal Probability ⇒ Maximal Predictability
 ```
 
----
+
 
 ## 3. Observer-Conditioned Measure
 
@@ -44,14 +44,13 @@ Where:
 
 > Observed laws of physics correspond to **large-deviation minimizers** of the joint complexity functional `\mathcal{C}_{\rm total}`.
 
----
 
 ## 4. D–ψ–G Trinity
 
 ### 4.1 D — Discrete Observer Trace
 
-- **Representation:** Finite bitstring encoding the observer’s current internal state  
-- **Role:** Guarantees observer continuity and survival  
+- **Representation:** Finite discrete  encoding e.g. bitstring, the observer’s current internal state  
+- **Role:** Guarantees observer continuity and survival via reasoning, decision, pain and other observer properties
 - **Function:** Provides the “pixels” of reality, memory, and informational persistence
 
 ### 4.2 ψ — Spectral Compression
@@ -68,7 +67,7 @@ Where:
 - **Function:** Allows observers to detect boundary intersections, predict interactions with lethal structures, and navigate the environment safely  
 - **Emergence of GR:** Smooth, low-complexity manifolds that minimize `\mathcal{C}_G` are selected naturally
 
----
+
 
 ## 5. Joint Complexity and Degeneracy
 
@@ -82,7 +81,7 @@ Where:
 - **Implication:** The “actualized” spacetime is **not uniquely determined by `ψ` alone**, but by **`ψ + G` minimization**  
 - **Functional Outcome:** GR emerges as the optimal geometric decoder of a minimal-cost spectral encoding
 
----
+
 
 ## 6. Geometry as Survival Codec
 
@@ -91,7 +90,7 @@ Where:
 - Observers survive only when `∂O ∩ ∂X = ∅` for lethal structures `X`.  
 - Geometry allows the observer to **predict and act**, ensuring survival even without external sensory input (e.g., dreaming or eyes closed).
 
----
+
 
 ## 7. Intelligence and Navigation
 
@@ -104,7 +103,7 @@ Intelligence ∼ argmin_actions C_total[γ]
 
 - Observers do not create laws; they exploit the **most probable compressible structures** in which they can persist.
 
----
+
 
 ## 8. Orthogonality and Complementarity
 
@@ -112,25 +111,28 @@ Intelligence ∼ argmin_actions C_total[γ]
 - None is derivable from the others alone; all three jointly constrain realized histories.  
 - This explains why **QM and GR appear complementary**, yet neither is reducible to the other.
 
----
 
-## 9. Diagram (Optional)
+
+## 9. Diagram 
 
 ```
-     ψ (Spectral Compression)
-           ↑
-           │
-           │
-D (Discrete Trace) ───→ G (Geometry)
-           │
-           ↓
-      Observer Survival
+ψ (Spectral Compression)
+         ↑   
+         |
+         |
+         |
+         +────────────→  G (Geometry)
+        /
+      / 
+    /
+D (Discrete Trace)
+
 ```
 
 - Arrows indicate decoding and constraint influence  
 - Joint minimization selects realized history
 
----
+
 
 ## 10. Key Takeaways
 
@@ -138,9 +140,9 @@ D (Discrete Trace) ───→ G (Geometry)
 2. Wave phenomena arise naturally from the **spectral compression of the observer trace**.  
 3. Geometry (G) emerges as a **survival-critical decoding** of `ψ` and `D`.  
 4. The realized universe is the **joint minimizer of spectral and geometric complexity**.  
-5. Intelligence is the **navigation of the observer trace through this measure**, maintaining low joint complexity and survival.
+5. Intelligence is the **navigation of the observer trace through this measure**, maintaining survival.
 
----
+
 
 ## 11. Quick Math + Intuition Summary Table
 
