@@ -1,4 +1,4 @@
-# Observer-Centric Information-Theoretic Framework (D–ψ–G)
+# (D–ψ–G)
 
 ![Observer-Centric informational universe](https://raw.githubusercontent.com/juhameskanen/abstract/main/figures/emergence_of_physics.jpg)
 
