@@ -1,4 +1,4 @@
-The D--$\psi$--G framework makes concrete predictions based on observer-conditioned typicality and joint minimal complexity. These predictions are not imposed but emerge naturally from the structure of information, the observer measure, and minimal-complexity selection.
+The $D-\psi-G$ framework makes concrete predictions based on observer-conditioned typicality and joint minimal complexity. These predictions are not imposed but emerge naturally from the structure of information, the observer measure, and minimal-complexity selection.
 
 ## Emergent Constants
 
