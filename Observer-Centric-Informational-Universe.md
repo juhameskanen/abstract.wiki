@@ -244,5 +244,4 @@ $$
 Nothing outside an observer’s $\psi_\text{obs}$ exists for that observer.  
 Apparent “external entities,” including other observers, are emergent features — coherent patterns already encoded within the observer’s wavefunction.  
 
-In other words, an observer’s perception is a self-consistent extrapolation of its internal information, and the ψ–G field mediates these apparent interactions.
 
