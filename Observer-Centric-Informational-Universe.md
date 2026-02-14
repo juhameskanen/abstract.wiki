@@ -1,5 +1,4 @@
-# D–\psi–G Framework — Discrete, Compact Spectral, Geometric Encoding
-
+# $D-\psi-G$ Framework
 
 ## 1. Overview
 Reality, as experienced by an observer $O$, can be understood as a **trinity of complementary, orthogonal representations** of the same underlying informational substrate: 
