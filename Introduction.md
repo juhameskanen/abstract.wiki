@@ -9,7 +9,9 @@ With overwhelming probability, not chaos.
 
 The same underlying bits can encode the same observer in astronomically many ways. Among these, histories with regularity and smooth temporal structure admit vastly shorter descriptions. Because the number of possible descriptions grows exponentially with description length, histories with minimal description dominate the observer-conditioned measure.
 
-Consequently, observers overwhelmingly find themselves embedded in worlds that are predictable, regular, and law-like.
+The minimal description length is the maximally compressed one.
+
+Consequently, observers overwhelmingly find themselves embedded in worlds that are predictable, regular, and law-like, because predictable information compresses best. 
 
 From this perspective, quantum mechanics and general relativity are not imposed axioms but statistical consequences: they are the effective descriptions of histories that compress best while remaining compatible with the observer. 
 
