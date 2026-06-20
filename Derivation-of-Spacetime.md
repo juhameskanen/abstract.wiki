@@ -57,7 +57,7 @@ It is the structural conversion factor between the spatial dimension and the tim
 
 Because the ratio is determined entirely by $n$, the geometry of the entire spacetime block is locked in place by the number of bits. 
 
-It tells us that the spatial dimension ($2^n$) scales exponentially relative to the time dimension ($n \ln(n)$). 
+It tells us that the spatial dimension ( $2^n$ ) scales exponentially relative to the time dimension ( $n \ln(n)$ ). 
 
 $$
 x_{\text{size}}(n) = \frac{2^n}{n \ln(n)} \cdot c \cdot t_{\text{span}}
