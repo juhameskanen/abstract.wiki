@@ -33,9 +33,11 @@ $10^{61}$ is a massive number, it gives the exponential term ($2^n$) enough head
 
 $\approx \mathbf{215.75\text{ bits}}$
 
-The universe we observe has three spatial dimensions:
+The universe we observe has three spatial dimensions, which gives:
 
-$\Large \approx \mathbf{647.25\text{ bits}}$
+$$
+\Large \approx \mathbf{647.25\text{ bits}}
+$$
 
 
 
