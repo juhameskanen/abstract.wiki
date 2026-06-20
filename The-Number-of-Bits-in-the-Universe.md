@@ -35,5 +35,7 @@ $\approx \mathbf{215.75\text{ bits}}$
 
 The universe we observe has three spatial dimensions:
 
-\textbf{Total bits for a 3D Universe ($3n$):** $\approx \mathbf{647.25\text{ bits}}$}
+$\Large \approx \mathbf{647.25\text{ bits}}$
+
+
 
