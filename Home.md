@@ -1,5 +1,7 @@
 ## The Theory
 
+- [Derivation-of-Spacetime](Derivation-of-Spacetime)
+- [The Number of Bits in the Universe](The-Number-of-Bits-in-the-Universe)
 - [Foundational Challenges in Physics](Foundational-Challenges-in-Physics)
 - [Introduction](Introduction)
 - [Observer Centric Informational Universe](Observer-Centric-Informational-Universe)
