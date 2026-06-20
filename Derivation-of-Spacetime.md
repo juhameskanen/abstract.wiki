@@ -4,10 +4,8 @@
 
 The universe is finite, informational, timeless and static, defined by $n$ bits, totaling $2^n$ configurations. 
 
-By sorting these to increasing entropy order using random bit mutation, one gets a typical thermodynamical system rushing towards full equilibrium.
+By sorting these to increasing entropy order using random bit mutation, one gets a typical thermodynamic relaxed system rushing towards full equilibrium.
 
-
-## Deriving Speed of Light
 
 Given input parameter: **$n$ (the number of bits)**.
 
@@ -21,7 +19,7 @@ $$
 n \ln(n)$
 $$
 
-Since 1 bit-flip is the minimum time resolution (1 Planck time unit, $t_P$), the total time span is:
+Since 1 bit-flip is the minimum meaningful time resolution (1 Planck time unit, $t_P$), the total time span is:
 
 $$
 t_{\text{span}} = n \ln(n) \cdot t_P
@@ -49,9 +47,8 @@ $$
 c = \frac{2^n}{n \ln(n)}
 $$
 
-Since there is no motion or processing, $c$ is not a speed of something moving through space over time. Instead, $c$ is the **geometric aspect ratio** of the universe block.
+$c$ is the **geometric aspect ratio** of the spacetime of the universe .
 
-It is the structural conversion factor between the spatial dimension and the time dimension. It tells you how many spatial configurations exist per unit of entropy step. 
 
 ## Conclusion
 
