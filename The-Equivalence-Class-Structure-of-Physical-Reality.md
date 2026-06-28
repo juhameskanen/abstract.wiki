@@ -56,8 +56,8 @@ compression artifacts ($\psi$). This is the D-ψ-G trinity in action:
   large enough that discrete sampling averages out
 
 The direction of explanation runs $G \leftarrow \psi \leftarrow D$, not the
-other way around. Standard physics builds upward from D, which is why
-quantizing gravity is hard — you are trying to reconstruct ψ from its samples
+other way around. Standard physics builds upward from D, which might be why
+quantizing gravity is hard — we are trying to reconstruct ψ from its samples
 and then derive G, which is exactly backwards.
 
 The compression principle operates at the ψ level. Bits are what an internal
