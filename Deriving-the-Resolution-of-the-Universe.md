@@ -8,7 +8,7 @@ The universe is a single finite bitstring. It is static and timeless. There is n
 
 ## 1$ — Definition of n
 
-A bitstring of length $n$ is an ordered sequence of $n$ bits. $n$ is the **bit count** — the length of the string.
+A bitstring of length $n$ is an ordered sequence of $n$ bits. $n$ is the bit count — the length of the string.
 
 Examples:
 
@@ -22,11 +22,13 @@ We then ask: how can an $n$-bit string be interpreted as physical spacetime?
 
 ## 2$ — Spatial Dimensions (Space)
 
-**Solution 1 — the rope.** Each one of the $2^n$ possible configurations describes one complete spatial slice (like a frame in an animation). The bitstring's $n$ bits are the spatial content of that slice.
+### Solution 1 — the rope.
+
+Each one of the $2^n$ possible configurations describes one complete spatial slice (like a frame in an animation). The bitstring's $n$ bits are the spatial content of that slice.
 
 - Spatial resolution: $n$ (bits per slice).
 - Temporal resolution (naive upper bound): $2^n$ (number of distinct possible slices).
-- Naive maximal resolution: $n \times 2^n$ — an absolute ceiling, not a claim that all $2^n$ configurations describe an observer, and not a claim that this bound is achieved (see §4 — it isn't).
+- Maximal resolution: $n \times 2^n$ — an absolute ceiling, not a claim that all $2^n$ configurations describe an observer, and not a claim that this bound is achieved.
 
 Example spacetime $n=3$:
 
@@ -44,14 +46,24 @@ Conclusion under this reading: $n$ bits = one spatial slice (content); $2^n$ pos
 This is minimal possible geometric interpretation of bitstring. Based on observational evidence, we don't live in 1D spatial universe.
 
 
-**Solution 2 — the hypercube-sphere.** Instead of treating the bitstring as a rope, the emergent observer sees it maximally "rich" - as a hypercube. Map each bitstring $x\in\{0,1\}^n$ to $\hat x = (2x_1-1,\dots,2x_n-1)\in\{-1,1\}^n$ (standard $\pm1$/Ising-spin encoding). Every vertex of the $n$-cube, under this map, lands *exactly* on the sphere $S^{n-1}$ of radius $\sqrt n$ in $\mathbb R^n$ — not approximately, exactly, since $\|\hat x\|^2 = n$ for every $x$. This isn't a large-$n$ asymptotic result; it's true already at $n=3$. The rope-and-knot picture, generalized to the hypercube, becomes a walk confined to the surface of a sphere from the very first step — the sphere doesn't emerge gradually, it's the exact ambient geometry the whole time.
+### Solution 2 — the hypercube-sphere.
+
+Instead of treating the bitstring as a rope, the emergent observer sees it maximally "rich" - as a hypercube. 
+Every vertex of the $n$-cube, under this map, lands exactly on the sphere $S^{n-1}$ of radius $\sqrt n$ in $\mathbb R^n$ — not approximately, exactly. 
+This isn't a large- $n$ asymptotic result; it's true already at $n=3$. 
+The rope-and-knot picture, generalized to the hypercube, becomes a walk confined to the surface of a sphere from the very first step — the sphere doesn't emerge gradually, it's the exact ambient geometry the whole time.
 
 How would observer made of those binary vertices and edges would measure the size of her universe? By means of differentiable structures only. 
 If all bits are zero there is only one possible emergent structure (point).
 
 Let $k$ be the number of active *connections* (pairs of 1-bits). This is $\binom{k}{2}\sim k^2/2$. Size grows quadratically in $k$.
 
-**Solution 3  —  ... ** Many arbitrary bitstring - geometry mappings studied (Paper-III), but they all fall between the above mentioned two extremes. 
+### Solution 3 ... 
+
+Many different bitstring - geometry mappings studied (Paper-III), but they all fall between the above mentioned two extremes. 
+
+
+### Conclusions
 
 Nothing internal to the bitstring dictates which topology (rope, hypercube, or otherwise) or which reading order it should be interpreted under — that choice is not handed to us by the bits themselves. The candidate resolution is anthropic/Solomonoff-style: the emergent observer interprets the bitstring under whichever topology maximizes her probability of existence.
 
@@ -66,23 +78,28 @@ Observational fact: the observer's traversal is *ordered* in the sense of tendin
 
 The meaningful temporal length of time is the answer to the question: what is the number of bit-flips that drive a bitstring of $n$ bits from zero entropy to full equilibrium.
 
-Since there is no god dictating any specific path through the configurations, a philosophically sound mechanism is a **purely random, probability-driven process**, built from nothing but counting. 
+Since there is no external metaphysical bit-flipper, e.g.  god dictating any specific path through the configurations, a philosophically sound mechanism is a **purely random, probability-driven process**, built from nothing but counting. 
 
 Two interpretations exist:
 
-**1. Minimal change (random walk):** the smallest possible change between two consecutive configurations is a single bit flip. Nothing smaller exists on a bitstring.
+### 1. Minimal change (random walk)
+
+The smallest possible change between two consecutive configurations is a single bit flip. Nothing smaller exists on a bitstring.
 
 With no external law to choose *which* bit flips, the choice is uniform over the $n$ positions.
 
 Starting from the all-zero string and repeatedly applying the blind flip rule induces a random walk that is exactly the classical **Ehrenfest urn process**. The number of time ticks to drive $n$ bits from zero entropy to full saturation is $\approx n/2$.
 
-**2. Maximal change:** This is the classical birthday-paradox problem. There is no "one bit at a time"  rule whatsovever, the whole set of bits can change between two consecutive configurations. The temporal resolution spawned by $n$ bits is 2^{n/2}}$. 
+### 2. Maximal change
+
+This is the classical birthday-paradox problem. There is no "one bit at a time"  rule whatsovever, the whole set of bits can change between two consecutive configurations. The temporal resolution spawned by $n$ bits is $2^{n/2}$. 
+
+This would make the temporal dimension longer before entropy staturates, but what is the cost? Solomonoff would predict the minimal-change rule survives, not that it gets replaced?
 
 
+## 4$ — Calibration Against Inflationary Cosmology.
 
-## 4$ — Solving for n from two boundary points: calibration Against Inflationary Cosmology.
-
-**The method.** Any physical system that (a) starts at zero spatial size, (b) evolves toward saturation along this curve, and (c) has **two independently known points** $(t=0, r=0)$ and $(t_1, r_1)$ — both expressed in Planck units via the postulate above — supplies exactly enough information to solve the one free parameter $n$ for that system: the value of $n$ that makes the model curve pass through $(t_1, r_1)$.
+**The method.** Any physical system that (a) starts at zero spatial size, (b) evolves toward saturation along this curve, and (c) has two independently known points $(t=0, r=0)$ and $(t_1, r_1)$ — both expressed in Planck units via the postulate above — supplies exactly enough information to solve the one free parameter $n$ for that system: the value of $n$ that makes the model curve pass through $(t_1, r_1)$.
 
 **Example A — black hole.**
 - Point 1: $(t=0,\ r=0)$ — the singularity.
@@ -103,6 +120,7 @@ Standard inflationary cosmology gives for the inflationary epoch \cite{inflation
 * Radial expansion: $\Delta x \approx 10^{26}$ m
 
 In Planck units:
+
 $$
 \Delta t_P = \frac{10^{-35}}{5.39\times10^{-44}} \approx 1.86\times10^{8}
 \;\text{Planck times (bit-flip steps)},
@@ -115,7 +133,7 @@ $$
 
 The question: what is the number of bits in the system that after $\Delta t_P$ has reached spatial size $\Delta x_P$. 
 
-Answer: more than there is available. There is no $n$ that could reach $\Delta t_P$  within $n$ max steps.  The system has built-in speed limit that is too low to describe the evolution of real universe.  
+Answer: more than is available. System saturates way before the spatial size reaches the required. There is no $n$ that could satisfy $\Delta t_P$  within $n$ max steps.  The system has built-in speed limit that is too low to describe the evolution of the real universe.  
 
 The model's own speed limit is currently violated. The curve $k(t)$ has maximum slope exactly 1 (at $t=0$), so any two-point fit requires $r_1/t_1 < 1$. For a solar-mass black hole (radius and infall time computed from standard GR): $r_{\text{eh}}/t_{\text{eh}} \approx 1.5$ — already over the limit, with no valid $n$. Using Bekenstein–Hawking entropy (area-based) instead of radius as the spatial point makes this dramatically worse, not better ($S_{\text{eh}}/t_{\text{eh}}$ scales linearly with black hole mass, reaching $\sim10^{39}$ for a solar mass). 
 
@@ -123,15 +141,8 @@ Candidates under investigation: the infall-time formula/equilibrium-point assump
 
 
 
-## 6$ — Spherical topology from finiteness + isotropy
+## 5$ — Spherical topology from finiteness + isotropy
 
-*[This section concerns Solution 1's spatial embedding specifically; note that Solution 2 already gives an exact spherical embedding by construction, via a different route — see §2. The two results are not yet reconciled.]*
-
-**Observation:** the universe is homogeneous and isotropic — it looks the same everywhere and in every direction.
-
-**Standard result (Robertson–Walker / cosmological principle):** any space that is homogeneous and isotropic everywhere — not just from one vantage point — must be a constant-curvature space. There are exactly three: positive curvature (sphere $S^n$), zero curvature (flat $\mathbb{R}^n$), negative curvature (hyperbolic $H^n$). Isotropy alone does not distinguish between these three — flat space is exactly as homogeneous and isotropic as a sphere.
-
-**What breaks the tie:** finiteness, already established as a first-principles axiom (§1 — the universe is a finite bitstring). Of the three constant-curvature geometries, $\mathbb{R}^n$ and $H^n$ are infinite in volume as simply-connected spaces; forcing them finite requires imposing additional, arbitrary topological identifications (e.g. a flat torus), which is not minimal. The sphere is the unique one of the three that is finite without requiring any extra imposed structure.
 
 ## Unresolved
 
