@@ -135,15 +135,7 @@ The question: what is the number of bits in the system that after $\Delta t_P$ h
 
 Answer: more than is available. System saturates way before the spatial size reaches the required. There is no $n$ that could satisfy $\Delta t_P$  within $n$ max steps.  The system has built-in speed limit that is too low to describe the evolution of the real universe.  
 
-The model's own speed limit is currently violated. The curve $k(t)$ has maximum slope exactly 1 (at $t=0$), so any two-point fit requires $r_1/t_1 < 1$. For a solar-mass black hole (radius and infall time computed from standard GR): $r_{\text{eh}}/t_{\text{eh}} \approx 1.5$ — already over the limit, with no valid $n$. Using Bekenstein–Hawking entropy (area-based) instead of radius as the spatial point makes this dramatically worse, not better ($S_{\text{eh}}/t_{\text{eh}}$ scales linearly with black hole mass, reaching $\sim10^{39}$ for a solar mass). 
+## Solution
 
-Candidates under investigation: the infall-time formula/equilibrium-point assumption may need revision, or the "1 bit-flip = 1 Planck time" postulate may need logarithmic mapping to make it compatible with standard linear time in physics. 
+Instead of "1 bit-flip = 1 Planck time" (a linear identity), we let real physical elapsed time be an exponential function of bit-flip count — $t_{\text{physical}} \sim e^{\alpha\, t_{\text{flips}}}$, equivalently $t_{\text{flips}} \sim \log(t_{\text{physical}})$.
 
-
-
-## 5$ — Spherical topology from finiteness + isotropy
-
-
-## Unresolved
-
-Black hole calibration currently violates the model's own speed limit under two different spatial-resolution identifications (radius, and area/entropy). The problem may not be in the model itself, but in the mapping of bit-flip time to physical time. 
