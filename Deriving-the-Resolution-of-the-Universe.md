@@ -54,9 +54,10 @@ This isn't a large- $n$ asymptotic result; it's true already at $n=3$.
 The rope-and-knot picture, generalized to the hypercube, becomes a walk confined to the surface of a sphere from the very first step — the sphere doesn't emerge gradually, it's the exact ambient geometry the whole time.
 
 How would observer made of those binary vertices and edges would measure the size of her universe? By means of differentiable structures only. 
-If all bits are zero there is only one possible emergent structure (point).
 
-Let $k$ be the number of active *connections* (pairs of 1-bits). This is $\binom{k}{2}\sim k^2/2$. Size grows quadratically in $k$.
+The edge-count of the $n$-dimensional sub-hypercube spanned by the active dimensions is  $n\cdot2^{n-1}$. 
+
+So the intrinsic observer could see her universe to expand entropy squared. 
 
 ### Solution 3 ... 
 
