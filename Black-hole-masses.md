@@ -1,4 +1,4 @@
-Bekenstein-Hawking gives $S_{BH} = A/4$ in Planck units, and for Schwarzschild $A=4\pi R^2$, so $S_{BH} = $S_{bits} = \pi R^2/\ln 2$. 
+Bekenstein-Hawking gives $S_{BH} = A/4$ in Planck units, and for Schwarzschild $A=4\pi R^2$, so $S_{BH} = S_{bits} = \pi R^2/\ln 2$. 
 
 Black-hole calibration</strong> (using $S_{BH}=A/4$, $A=4\pi R^2$, converted to bits):
 
