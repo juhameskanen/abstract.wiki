@@ -50,15 +50,73 @@ That's the universal curve, and it's what we plug physical time into once we kno
 
 ## Emergence of patterns
 
-The probability of emergence of patterns follows a specific universal function as well, living in the same normalized bit-flip time $\tau=m/n$:
+<html><head></head><body><h1>Structure/Pattern Emergence Curves in the Ehrenfest Bit-Flip Model</h1>
+<p><em>Builds on: <a>Universal Entropy Saturation Curve</a></em></p>
+<h2>Setup</h2>
+<p>For an n-bit string relaxing under the symmetric single-bit Ehrenfest
+process (start all-zero, flip a uniformly random bit each tick), each
+bit is independently 1 with probability:</p>
+<pre><code>p(τ) = 0.5 * (1 - exp(-2τ)),   τ = flip_count / n
+</code></pre>
+<p>For a fixed bit-pattern of length L with <code>a</code> ones and <code>b</code> zeros
+(<code>a + b = L</code>), the probability of that exact pattern occurring at a
+random position is, in the independent-bit continuum limit:</p>
+<pre><code>P(pattern | τ) = p(τ)^a * (1 - p(τ))^b
+</code></pre>
+<h2>Result 1 — Zero/one-start complementation symmetry (exact)</h2>
+<p>Starting from all-ones gives <code>q(τ) = 1 - p(τ)</code>. Because the product
+formula is symmetric under <code>p → 1-p</code> combined with bit-complementing
+the pattern:</p>
+<pre><code>P_zero-start(X | τ) = P_one-start(complement(X) | τ)      exactly, all τ
+</code></pre>
+<p>e.g. "001" from an all-zero start is identical to "110" from an all-ones start.</p>
+<h2>Result 2 — Arrangement doesn't matter, only composition does</h2>
+<p>Since the formula depends only on counts (<code>a</code>, <code>b</code>), not order, every
+permutation of a given composition produces an identical curve at
+every τ, not just asymptotically. E.g. "010", "001", "100" (a=1, b=2)
+are one curve; "110", "101", "011" (a=2, b=1) are a different curve —
+but all six converge to the same equilibrium value <code>(0.5)^L</code>, since
+composition-dependence cancels exactly at <code>p=0.5</code>.</p>
+<h2>Result 3 — There is no single universal shape; there are exactly three</h2>
+<p>On the reachable domain <code>p in [0, 0.5]</code>, classified purely by the sign
+of <code>a - b</code>:</p>
 
-This function approach a nonzero plateau.  
+Composition | Shape | Closed form behavior
+-- | -- | --
+a > b | monotonic rise, no peak | peak would sit at p* = a/(a+b) > 0.5, unreachable
+a = b | monotonic rise, flattens at boundary | peak exactly at p* = 0.5, the edge
+a < b | rises, peaks, then declines to plateau | genuine interior hump ("lognormal-like")
 
-Note: depending on whether the initial state is one or zero bitstring, the patterns handiness matter!
 
-## Conclusions
-
-The curves can be ... anything, depending on the length, entropy and symmetry of the patterns themselves. 
+<p>Only the <code>a &lt; b</code> case produces the hump shape. This corrects an
+earlier working assumption that the hump was universal — it was only
+ever tested on filters that happened to have more required-zero
+positions than required-one positions.</p>
+<h2>Result 4 — Peak location, amplitude, and decay rate (for the a &lt; b case)</h2>
+<pre><code>p*   = a / (a+b)
+tau* = -0.5 * ln(1 - 2*p*)
+peak/plateau ratio = 2^( L * (1 - H2(p*)) )        [grows exponentially with L]
+</code></pre>
+<p>where <code>H2(q) = -q*log2(q) - (1-q)*log2(1-q)</code>.</p>
+<p>Tail decay rate (large tau): pattern deviation from its plateau decays
+as <code>exp(-2*tau)</code> for asymmetric patterns (<code>a != b</code>) — half the exponent
+of entropy's own approach to its max (<code>exp(-4*tau)</code>), because entropy
+sits at a flat maximum at p=1/2 (quadratic sensitivity) while a
+generic pattern's count function does not (linear sensitivity).
+Symmetric patterns (<code>a=b</code>) decay at the same rate as entropy,
+<code>exp(-4*tau)</code>.</p>
+<h2>Conclusion</h2>
+<p>The model does not produce an arbitrary or unpredictable range of
+curves. It produces exactly one of three classes, fully determined in
+advance by a filter's own bit-composition (<code>a</code> vs <code>b</code>) — no simulation
+required to know which shape a given filter will produce. Any apparent
+"universal lognormal" result should be checked against this
+classification before being treated as a general property of the
+model.</p>
+<h2>Verification</h2>
+<p>See <code>ehrenfest_entropy.py</code> — <code>pattern_probability()</code> implements the
+closed form above; <code>simulate_ehrenfest()</code> confirms it against direct
+stochastic simulation.</p></body></html>
 
 <img width="1350" height="825" alt="entropy_curve" src="https://github.com/user-attachments/assets/6bea0de3-eacc-48d8-9984-2b79797211c7" />
 <img width="1350" height="825" alt="entropy_curve_1" src="https://github.com/user-attachments/assets/fee08ea2-20b9-4782-be77-e946f9ff4977" />
