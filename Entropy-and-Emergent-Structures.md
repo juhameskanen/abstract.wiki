@@ -52,23 +52,13 @@ That's the universal curve, and it's what we plug physical time into once we kno
 
 The probability of emergence of patterns follows a specific universal function as well, living in the same normalized bit-flip time $\tau=m/n$:
 
-
-$$
-\text{Pattern count: } C(\tau) \approx (n-L{+}1)\,p(\tau)^a(1-p(\tau))^b
-$$
-
 This function approach a nonzero plateau.  
-
-$$
-\frac{C(\tau^*)}{C_{eq}} = 2^{L(1-H_2(p^*))}
-$$
-
 
 Note: depending on whether the initial state is one or zero bitstring, the patterns handiness matter!
 
 ## Conclusions
 
-The curves can be almost anything, depending on the length, entropy and symmetry of the patterns. 
+The curves can be ... anything, depending on the length, entropy and symmetry of the patterns themselves. 
 
 <img width="1350" height="825" alt="entropy_curve" src="https://github.com/user-attachments/assets/6bea0de3-eacc-48d8-9984-2b79797211c7" />
 <img width="1350" height="825" alt="entropy_curve_1" src="https://github.com/user-attachments/assets/fee08ea2-20b9-4782-be77-e946f9ff4977" />
