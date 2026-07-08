@@ -116,9 +116,9 @@ The model does not produce an arbitrary or unpredictable range of curves. It pro
 ### Verification
 See `ehrenfest_entropy.py` — `pattern_probability()` implements the closed form above; `simulate_ehrenfest()` confirms it against direct stochastic simulation.
 
-<img width="1350" height="825" alt="entropy_curve" src="https://github.com/user-attachments/assets/6bea0de3-eacc-48d8-9984-2b79797211c7" />
-<img width="1350" height="825" alt="entropy_curve_1" src="https://github.com/user-attachments/assets/fee08ea2-20b9-4782-be77-e946f9ff4977" />
-<img width="1350" height="825" alt="entropy_curve_01" src="https://github.com/user-attachments/assets/43122e1d-b845-45f5-95d8-0003381b8d12" />
+<img width="400" height="300" alt="entropy_curve" src="https://github.com/user-attachments/assets/6bea0de3-eacc-48d8-9984-2b79797211c7" />
+<img width="400" height="300" alt="entropy_curve_1" src="https://github.com/user-attachments/assets/fee08ea2-20b9-4782-be77-e946f9ff4977" />
+<img width="400" height="300" alt="entropy_curve_01" src="https://github.com/user-attachments/assets/43122e1d-b845-45f5-95d8-0003381b8d12" />
 
 
 ### Result 5 — The hump class dominates almost the entire relaxation
@@ -146,9 +146,13 @@ Numerically, $M_{\text{hump}}$ holds effectively all the mass from $\tau$ just a
 
 So the hump class isn't merely one of three possible shapes — for any window length $L$, it is the **typical** outcome of the relaxation process, dominant across almost the full range of $\tau$, with the non-hump classes only catching up once the system has nearly reached equilibrium ($p \to 0.5$). The crossover point recedes toward $\tau = \infty$ as $L$ grows, so for large $L$ the hump class can be considered dominant for all practically observable $\tau$.
 
-<img width="1350" height="825" alt="family_mass" src="https://github.com/user-attachments/assets/bdb6d065-a88b-4356-b575-b9d9a4f60b75" />
+<img width="400" height="300" alt="family_mass" src="https://github.com/user-attachments/assets/bdb6d065-a88b-4356-b575-b9d9a4f60b75" />
 
 ### Verification
 
 Confirmed by direct summation of the binomial-weighted composition masses ($\sum_a \binom{L}{a} p^a (1-p)^{L-a}$, split by $a \gtrless L/2$) across $L \in \{12, 20, 40, 100, 200, 400, 1000\}$; crossover $\tau$ found via root-finding on $M_{\text{hump}}(\tau) - M_{\text{nonhump}}(\tau)$.
+
+## Conclusion
+
+Pump-like curve is the most typical one. 
 
