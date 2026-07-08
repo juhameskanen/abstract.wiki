@@ -1,16 +1,5 @@
 # Deriving the Resolution of n-Bit Spacetime (v2 — corrected)
 
-*Revision note: this supersedes the original version. Corrections made:
-(1) spatial resolution is now derived from the entropy/area law rather than
-assumed to be $2^n$ or $n$; (2) the temporal process is identified precisely
-as the Ehrenfest chain, with the correct mixing-time result substituted for
-an earlier miscited "coupon collector" formula, and a periodicity issue in
-the strict every-tick-flips version is flagged and fixed; (3) the
-inflationary calibration in Section 4 is redone against the corrected
-spatial law — the mismatch does not disappear, it gets substantially
-worse, (4) the
-Solution 2 hypercube edge-count claim, which was internally inconsistent
-($n\cdot2^{n-1}$ asserted to scale like $n^2$), is corrected.*
 
 ## Assumptions
 
@@ -34,18 +23,15 @@ added bias.
 A bitstring of length $n$ is an ordered sequence of $n$ bits. $n$ is the bit
 count. The $n$ bits can be arranged into $2^n$ distinct configurations.
 
-**Important terminological fix from v1:** in this document, $n$ always means
-the *entropy of the system in bits* — e.g. for a black hole,
-$n = S_{BH} = \dfrac{\pi R^2}{l_P^2 \ln 2}$ (Bekenstein-Hawking entropy,
-converted from nats to bits). It does **not** mean $\log_2$ of some length
-scale. These two quantities differ by dozens of orders of magnitude for
-astrophysical objects and were conflated in an earlier draft of this
-document and its accompanying code; every equation below uses the entropy
-convention consistently.
+Examples of bitstring:
+* byte: 8 bits
+* double precision float sizeof(double):  64
+* a computer with 8 GB of memory:   8 GB * 8
+
 
 ## 2 — Spatial Dimensions (Space)
 
-### Solution 1 — the rope
+### Solution 1 — one dimensional rope
 
 Each one of the $2^n$ possible configurations describes one complete
 spatial slice. The bitstring's $n$ bits are the spatial content of that
@@ -67,9 +53,11 @@ Example spacetime $n=3$:
 | **Bit 3** | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 1 |
 
 This is the minimal possible geometric interpretation of a bitstring.
-Based on observational evidence, we don't live in a 1D spatial universe.
+Based on observational evidence, we don't live in a 1D spatial universe, so this
+does not represent our universe. But it is a good example to demonstrate the idea.
 
-### Solution 2 — the hypercube (corrected)
+
+### Solution 2 — the hypercube
 
 Instead of a rope, the emergent observer sees the bitstring as an $n$-cube.
 Every vertex of the $n$-cube is equidistant from the center (this is true
@@ -77,27 +65,13 @@ for trivial reasons — vertex-transitivity of the hypercube graph — for
 every $n \ge 1$, not a discovery specific to $n=3$; it is a property of the
 topology choice, not evidence favoring it over the rope).
 
-**Correction:** the full $n$-cube has exactly $n\cdot 2^{n-1}$ edges — this
-is a standard graph-theoretic fact and is correct as stated. What was
-*not* correct in the earlier draft was the further claim that this
-quantity "scales like $n^2$" or that it gives "entropy squared" behavior.
-$n\cdot2^{n-1}$ is exponential in $n$; it cannot be equated with, or
-approximated by, any polynomial in $n$ for the regime of interest here (at
-$n=100$ the two already differ by roughly 28 orders of magnitude). If
-"active edges" is meant to track only a $k$-dimensional sub-cube spanned by
-bits currently in some state (e.g. currently 1), its edge count is
-$k\cdot2^{k-1}$, which still grows exponentially in $k$ — polynomial
-($k^2$ or similar) scaling does **not** emerge from this construction
-without some further, currently unspecified rule for how $k$ relates to
-$n$. This is left as an open problem rather than asserted; see the entropy
-law actually used for calibration in Section 4, which instead derives
-spatial size directly from the Bekenstein-Hawking area law, sidestepping
-the hypercube edge-count route entirely.
+The full $n$-cube has exactly $n\cdot 2^{n-1}$ edges — this
+is a standard graph-theoretic fact. 
 
-### Solution 3
+### Solution 3, 4, ...
 
 Many different bitstring-geometry mappings were studied (Paper III); they
-fall between the rope and hypercube extremes above.
+fall between the rope and hypercube extremes.
 
 ### Conclusion on spatial mapping
 
@@ -105,14 +79,20 @@ Nothing internal to the bitstring dictates which topology it should be read
 under. The candidate resolution remains anthropic/Solomonoff-style: the
 emergent observer interprets the bitstring under whichever topology
 maximizes her probability of existence. The hypercube gives spherical
-symmetry "for free," which is attractive, but as shown above its naive
-edge-counting route to a spatial-size formula does not currently work; the
-spatial-size formula that *does* work (Section 4) is derived independently,
-from the entropy/area relationship, not from counting hypercube edges.
+symmetry "for free," which is attractive, but its naive
+edge-counting route to a spatial-size formula may not work
 
 ## 3 — Temporal Dimensions (Time)
 
 ### The process, precisely
+
+In static, finite timeless universe bits don't flip. There is no external clock
+flipping bits here because other bits flipped there. What the emergent observer
+see as bit-flip, is due to his random walk through $2^n$ configurations.
+
+Because we observe that entropy in the universe expands, we assume increasing entropy order.
+And the minimal difference between two consecutive configurations is one bit. 
+We assume that determines the minimal time resolution.
 
 Start from the all-zero string. At each tick, pick one of the $n$ bit
 positions **uniformly at random** and flip it. No position, direction, or
@@ -149,36 +129,9 @@ No selection of "increasing-entropy paths" needs to be added externally —
 it falls out of starting at an extreme point of a shape (the hypercube)
 whose overwhelming majority of volume lies near the middle.
 
-### Two timescales, and why "coupon collector" was the wrong one
 
-An earlier draft used a coupon-collector formula ($n(\ln n + \gamma)$,
-the expected time to have touched every position at least once) as a
-proxy for saturation time. This is a **category error**: coupon collector
-answers a *coverage* question (has every coordinate been touched?), not
-an *equilibration* question (has the Hamming-weight distribution reached
-its typical shape?). These need not — and in this system do not — occur
-on the same timescale.
 
-The correct quantity for equilibration is the chain's **mixing time**.
-Two distinct numbers are worth keeping separate:
-
-- **Relaxation time** $n/2$: the exponential time-constant governing how
-  fast the *mean* of $k$ approaches $n/2$. This is a soft, "roughly how
-  fast" number.
-- **Mixing (cutoff) time** $\dfrac{n}{4}\ln n$ (Diaconis–Shreve): the sharp
-  threshold at which the *distribution* of $k$ transitions from "still far
-  from equilibrium" to "statistically indistinguishable from equilibrium."
-  The Ehrenfest chain exhibits a genuine cutoff phenomenon — before this
-  time the chain is essentially still at its starting point; shortly after,
-  it is at equilibrium. This is the number that should be used to answer
-  "when has the system saturated," not $n/2$ and not the coupon-collector
-  time (numerically verified against the exact 41-state chain for $n=40$:
-  at $t=n/2=20$, total-variation distance to equilibrium is still 0.88;
-  by $t=(n/4)\ln n \approx 37$, cutoff is underway; the coupon-collector
-  time, $t\approx171$, is far past equilibration and answers a different
-  question entirely).
-
-### A technical fix: periodicity
+### About Periodicity
 
 If exactly one bit flips every tick with no "stay" option, Hamming-weight
 parity flips every step, making the chain periodic with period 2 — it
@@ -186,19 +139,6 @@ never converges to a single stationary distribution over *all* ticks; it
 oscillates between two interleaved sub-processes (even-tick and odd-tick).
 Numerically, total-variation distance to the full stationary distribution
 plateaus at exactly $0.5$ and never goes lower, for exactly this reason.
-Two standard fixes, either compatible with "no external law":
-
-- Describe the state only at even (or only odd) ticks — recovers a
-  well-defined single equilibrium.
-- Use a **lazy** version: at each tick, do nothing with probability $1/2$,
-  flip a uniformly random bit otherwise. This is still "no externally
-  chosen direction," just an explicit acknowledgment that "stay" and
-  "flip" are both minimal possible outcomes. It rescales time by a factor
-  of 2 and removes the periodicity outright.
-
-This document adopts the even/odd-tick convention going forward, to
-preserve the "a flip happens every tick, no exceptions" requirement stated
-in Section 3.
 
 ### Fuzziness of the saturation boundary
 
@@ -234,14 +174,6 @@ $n\approx1.5\times10^{77}$, the recurrence time is $2^{1.5\times10^{77}}$
 ticks — a number that renders even the evaporation timescale
 ($\sim10^{65}$ years) utterly negligible by comparison.
 
-*Caveat worth flagging explicitly:* if this framework is later used to
-explain **why** a system is observed starting in a low-entropy corner
-(rather than simply modeling what happens once it does), it will run into
-the same difficulty Boltzmann himself encountered — a random fluctuation
-to low entropy is exponentially more likely to be small and localized than
-to produce an entire structured low-entropy universe (the "Boltzmann
-brain" problem). This does not affect anything derived above, which only
-assumes a given low-entropy starting point, not an explanation of it.
 
 ## 4 — Calibration Against Physical Systems
 
@@ -251,23 +183,13 @@ independently known points $(t=0, r=0)$ and $(t_1, r_1)$ in Planck units,
 supplies enough information to fix $n$ and check the model's timescale
 against known physics.
 
-**Corrected spatial law.** Rather than the earlier (incorrect) $2^n$ or
-$n$ assumptions, spatial size is now derived from the entropy/area
-relationship directly:
+Spatial size should compatible with the entropy/area relationship (Berkenstein-Hawking)
 
 $$
 n = \frac{\pi R^2}{l_P^2 \ln 2} \quad\Longleftrightarrow\quad
 R = l_P\sqrt{\frac{n \ln 2}{\pi}}.
 $$
 
-**Note on circularity:** for the black hole case, this relation is by
-construction — $n$ is *defined* as the Bekenstein-Hawking entropy, which
-is itself defined via the horizon area, so recovering $R$ from $n$ is a
-tautological round-trip, not an independent check. Its value here is
-different: it fixes, unambiguously, what "spatial resolution" must mean
-for this model to be consistent with General Relativity's own entropy-area
-law, replacing the earlier ad hoc guesses (rope: $n$; hypercube: $2^n$)
-that were not tied to any independent physical relation.
 
 ### Example A — black hole: resolved
 
@@ -355,32 +277,3 @@ entropy growth into so little time). Whatever resolves the inflation case
 is very unlikely to be the same local-temperature mechanism that resolved
 the black hole case; the two currently look like separate open problems
 sharing only their basic setup.
-
-## Verification
-
-Numerical checks reproduced in `blackhole_info_v2.py`, `ehrenfest_check.py`,
-`recurrence_check.py`, and `inflation_check.py` (see conversation history /
-repository) — exact 41-state Markov chain computation for the Ehrenfest
-mixing-time and periodicity claims, Monte Carlo confirmation of Kac's
-recurrence formula, and direct recomputation of the inflation calibration
-under the corrected spatial law.
-
-## Open items (updated)
-
-- Derive, rather than fit, the leftover black-hole normalization constant
-  $\pi/(160\ln2)$.
-- Resolve the inflation-calibration gap (currently $\sim10^{115}$–$10^{116}$
-  orders of magnitude) — the exponential-time ansatz is the only candidate
-  currently on the table and is underived.
-- Find a principled rule for what "active dimensions/edges" means in the
-  hypercube picture (Solution 2), since naive edge-counting does not
-  reproduce polynomial entropy scaling.
-- Reconcile the two distinct "temperature" quantities in play across this
-  and the companion document: the real Hawking temperature $T_H$ (used to
-  fix the black hole's flip rate) and the model's own internal
-  $1/(dS/dm)$-type temperature from the entropy-derivative — these have
-  not yet been shown to agree or to be related.
-- Test the local-flip-rate hypothesis, or whatever eventually replaces it
-  for inflation, against a third independent physical process (e.g.
-  gravitational collapse/formation timescales) to guard against overfitting
-  to the two data points used so far.
