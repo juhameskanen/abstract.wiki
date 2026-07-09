@@ -1,4 +1,12 @@
+## Emergent Time in Static Timeless Universe
+
+Time is the ordinal index of random walk through the most compressible configurations. 
+The minimal and hence most compressible path implies the minimal change between consecutive configurations, which can be described as fair random bit-flip mutation of system with $n$ bits. 
+
+
 ## Ehrenfest process
+
+The process that describes this most compressible path is the Ehrenfest process.
 
 ### Setup 
 
@@ -154,5 +162,6 @@ Confirmed by direct summation of the binomial-weighted composition masses ($\sum
 
 ## Conclusion
 
-Pump-like curve is the most typical one. 
-
+Bump-shaped curve is the most typical via two independent routes (idealized i.i.d. binomial, and exact finite-nn
+n without-replacement hypergeometric), that if you classify configurations purely by Hamming weight kk
+k, the probability mass concentrates in the interior (BUMP) almost the entire relaxation trajectory — the all-zero and all-one extremes are measure-zero exceptions except right at the endpoints. That rules out a naive worry: an embedded observer will essentially never find itself in a degenerate, all-0 or all-1 universe. That's a real, useful sanity check, and having it survive both the toy model and the exact combinatorics is a legitimate confirmation.
