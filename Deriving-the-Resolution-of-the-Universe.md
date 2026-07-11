@@ -90,12 +90,14 @@ In static, finite timeless universe bits don't flip. There is no external clock
 flipping bits here because other bits flipped there. What the emergent observer
 see as bit-flip, is due to his random walk through $2^n$ configurations.
 
-Because we observe that entropy in the universe expands, we assume increasing entropy order.
+Observational fact: increasing entropy order.
 And the minimal difference between two consecutive configurations is one bit. 
-We assume that determines the minimal time resolution.
+We assume that determines the maximal time resolution (minimal time step).
+
+It takes equally many bit-flips to drive an $m$-unit structure forward in time as it took units to encode it in space.
 
 Start from the all-zero string. At each tick, pick one of the $n$ bit
-positions **uniformly at random** and flip it. No position, direction, or
+positions uniformly at random and flip it. No position, direction, or
 outcome is favored by any external rule — the only inputs are "how many
 positions are there" and "which ones are currently 0 vs 1," both of which
 are internal, countable facts about the current configuration, not
@@ -112,15 +114,15 @@ This is the **Ehrenfest urn model** (Ehrenfest, 1907) — a random walk on
 the hypercube graph, projected onto Hamming weight. It is not the coupon
 collector process (an earlier draft mislabeled it as such — see below).
 
-**Constant flip rate, vanishing net drift.** At every $k$, exactly one flip
+Constant flip rate, vanishing net drift. At every $k$, exactly one flip
 happens every tick: $P(k\to k+1) + P(k\to k-1) = 1$, always. What changes
-with $k$ is not *whether* a flip occurs but the *net drift*,
+with $k$ is not whether a flip occurs but the *net drift*,
 $\mathbb{E}[\Delta k] = \frac{n-2k}{n}$, which is $+1$ at $k=0$, falls
 linearly, and is exactly $0$ at $k=n/2$. "Saturation" is a statement about
 vanishing net drift under constant flip rate, not about the system slowing
 down.
 
-**No hand-coded selection for "increasing entropy."** Starting from $k=0$
+No hand-coded selection for "increasing entropy." Starting from $k=0$
 (an extreme, atypical configuration), the drift above is a *consequence* of
 counting, not an imposed rule: with only 0s present, every flip must
 increase $k$, since $P(k=0\to 1)=1$ trivially. As $k$ grows toward $n/2$,
@@ -131,14 +133,6 @@ whose overwhelming majority of volume lies near the middle.
 
 
 
-### About Periodicity
-
-If exactly one bit flips every tick with no "stay" option, Hamming-weight
-parity flips every step, making the chain periodic with period 2 — it
-never converges to a single stationary distribution over *all* ticks; it
-oscillates between two interleaved sub-processes (even-tick and odd-tick).
-Numerically, total-variation distance to the full stationary distribution
-plateaus at exactly $0.5$ and never goes lower, for exactly this reason.
 
 ### Fuzziness of the saturation boundary
 
@@ -154,30 +148,10 @@ rules), but vanishingly small at macroscopic $n$:
 | $10^6$ | $1.0\times10^{-3}$ |
 | $1.5\times10^{77}$ (solar-mass BH entropy) | $2.6\times10^{-39}$ |
 
-### Recurrence
-
-Because this is a finite, irreducible, ergodic Markov chain, it is
-recurrent: continued flipping eventually returns the system arbitrarily
-close to its starting (zero-entropy) configuration. By Kac's lemma, the
-mean return time to $k=0$ is exactly $1/\pi(0) = 2^n$ ticks (verified here
-both analytically and empirically against exact simulation for small $n$:
-e.g. $n=10$ gives an empirical mean return time of 1026 ticks against a
-theoretical value of $2^{10}=1024$).
-
-This is not a new observation — it is essentially the historical resolution
-of the Zermelo recurrence objection to Boltzmann's H-theorem, and the
-Ehrenfest model was originally constructed for exactly this purpose in
-1907: recurrence is real, but for macroscopic $n$ the recurrence time so
-vastly exceeds any observable timescale that entropy increase remains a
-valid statistical statement. For a solar-mass black hole's
-$n\approx1.5\times10^{77}$, the recurrence time is $2^{1.5\times10^{77}}$
-ticks — a number that renders even the evaporation timescale
-($\sim10^{65}$ years) utterly negligible by comparison.
-
 
 ## 4 — Calibration Against Physical Systems
 
-**The method.** Any physical system that (a) starts at zero entropy,
+Any physical system that (a) starts at zero entropy,
 (b) evolves toward saturation along this process, and (c) has two
 independently known points $(t=0, r=0)$ and $(t_1, r_1)$ in Planck units,
 supplies enough information to fix $n$ and check the model's timescale
