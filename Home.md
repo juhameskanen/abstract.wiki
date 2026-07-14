@@ -8,6 +8,7 @@
 - [Deriving the Resolution of the-Universe](Deriving-the-Resolution-of-the-Universe)
 - [Local Flip‐Rate Hypothesis](Local-Flip‐Rate-Hypothesis)
 - [The Equivalence-Class Structure of Physical Reality](The-Equivalence-Class-Structure-of-Physical-Reality)
+- [The Number of Bits in the Universe](Number-of-Bits-in-the-Universe)
 - [Counting vs oscillation](Counting-vs-oscillation)
 - [Potential-Falsifiable-Predictions](Potential-Falsifiable-Predictions)
 ---
