@@ -162,6 +162,5 @@ Confirmed by direct summation of the binomial-weighted composition masses ($\sum
 
 ## Conclusion
 
-Bump-shaped curve is the most typical via two independent routes (idealized i.i.d. binomial, and exact finite-nn
-n without-replacement hypergeometric), that if you classify configurations purely by Hamming weight kk
-k, the probability mass concentrates in the interior (BUMP) almost the entire relaxation trajectory — the all-zero and all-one extremes are measure-zero exceptions except right at the endpoints. That rules out a naive worry: an embedded observer will essentially never find itself in a degenerate, all-0 or all-1 universe. That's a real, useful sanity check, and having it survive both the toy model and the exact combinatorics is a legitimate confirmation.
+Bump-shaped curve is the most typical via two independent routes.
+
