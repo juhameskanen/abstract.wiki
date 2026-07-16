@@ -109,8 +109,7 @@ P(k \to k+1) = \frac{n-k}{n}, \qquad P(k \to k-1) = \frac{k}{n}.
 $$
 
 This is the **Ehrenfest urn model** (Ehrenfest, 1907) — a random walk on
-the hypercube graph, projected onto Hamming weight. It is not the coupon
-collector process (an earlier draft mislabeled it as such — see below).
+the hypercube graph, projected onto Hamming weight. 
 
 Constant flip rate, vanishing net drift. At every $k$, exactly one flip
 happens every tick: $P(k\to k+1) + P(k\to k-1) = 1$, always. What changes
@@ -128,7 +127,6 @@ the pool of available "either direction" flips balances out on its own.
 No selection of "increasing-entropy paths" needs to be added externally —
 it falls out of starting at an extreme point of a shape (the hypercube)
 whose overwhelming majority of volume lies near the middle.
-
 
 
 
@@ -163,89 +161,3 @@ R = l_P\sqrt{\frac{n \ln 2}{\pi}}.
 $$
 
 
-### Example A — black hole: resolved
-
-Using $n = S_{BH}$ and the further step from the companion document (local
-flip-rate hypothesis): rather than duration-per-flip $=t_P$ uniformly, let
-duration-per-flip scale with the *local* Hawking temperature,
-$t_P\cdot(T_{\text{Planck}}/T_H(M))$, since $T_H\propto1/M$. Then:
-
-$$
-T_{\text{model}}(M) = n(M)\cdot t_P \cdot \frac{T_{\text{Planck}}}{T_H(M)}
-\;\propto\; M^2 \cdot M = M^3,
-$$
-
-matching Hawking's evaporation-time mass-scaling exactly. Checked
-numerically across a solar mass through the largest known supermassive
-black holes (a 10-order-of-magnitude range in $M$):
-
-$$
-\frac{T_{\text{model}}}{t_{\text{evap}}} = \frac{\pi}{160\ln 2}
-\approx 0.02833, \quad \text{constant to the precision shown, for every mass tested.}
-$$
-
-This is a genuine resolution of the scaling-exponent mismatch that no
-single global conversion constant could ever fix (see companion document,
-*Local Flip-Rate Hypothesis*, for the full derivation). It should **not**
-be over-read as a first-principles derivation: the rule
-$T_H\propto1/M \Rightarrow$ duration-per-flip $\propto M$ was constructed
-specifically to produce the $M^3$ exponent, so matching that exponent is
-guaranteed by design, not independent confirmation. What remains
-unexplained is the leftover constant $160\ln2/\pi\approx35.3$, and *why*
-local temperature is the right rate-setting quantity in the first place.
-
-### Example B — early-universe inflation: still unresolved, and now precisely quantified
-
-Standard inflationary cosmology gives:
-- Duration: $\Delta t \approx 10^{-35}$ s $\;\Rightarrow\; \Delta t_P
-  \approx 1.86\times10^{8}$ Planck times.
-- Radial expansion: $\Delta x \approx 10^{26}$ m $\;\Rightarrow\;
-  \Delta x_P \approx 6.19\times10^{60}$ Planck lengths.
-
-**Using the corrected spatial law** (not the old $2^n$ assumption):
-
-$$
-n = \frac{\pi\,(\Delta x_P)^2}{\ln 2} \approx 1.74\times10^{122}\ \text{bits.}
-$$
-
-This is a dramatically larger $n$ than the old (incorrect) $2^n$-based
-estimate gave ($n\approx202$, under the mistaken assumption
-$\Delta x_P = 2^n$). Checking this $n$ against the available time budget,
-using either candidate timescale from Section 3:
-
-| Quantity | Value (ticks) |
-|---|---|
-| Ehrenfest relaxation, $n/2$ | $8.7\times10^{121}$ |
-| Ehrenfest cutoff, $(n/4)\ln n$ | $1.2\times10^{124}$ |
-| **Available real time budget**, $\Delta t_P$ | $1.9\times10^{8}$ |
-
-The mismatch is **115–116 orders of magnitude**, in the same direction as
-before (far too little time available for the required entropy growth at
-one flip per Planck tick) — correcting the spatial law did not resolve
-this problem. It made it dramatically worse, because $n\propto R^2$ pushes
-$n$ far higher than the old $2^n$-based estimate did, while the required
-time budget $\Delta t_P$ is unchanged.
-
-**This is reported honestly as unresolved**, not patched by adjusting the
-spatial law further. The candidate fix proposed in the original draft —
-letting physical time be an *exponential* function of flip count,
-$t_{\text{physical}} \sim e^{\alpha\, t_{\text{flips}}}$, i.e.
-$t_{\text{flips}} \sim \log(t_{\text{physical}})$ — remains the only
-concrete idea on the table for closing a gap of this size, since it is the
-one relationship capable of converting a ~$10^{115}$-tick requirement into
-a ~$10^{8}$-tick budget with an $O(1)$ constant $\alpha$. It has not yet
-been derived or justified from anything more fundamental than "the
-mismatch needs an exponential, not a linear, map between flip-count and
-physical time," and should be treated as a placeholder to solve, not a
-result.
-
-**Open question worth stating explicitly:** the black hole case was
-resolved by making flip *rate* local (temperature-dependent), which
-changes duration-per-flip by a factor of $M$ — nowhere near enough to
-close a $10^{115}$ gap, and in the wrong direction besides (it makes flips
-*slower* for larger/colder systems, whereas inflation would need flips to
-be effectively *much faster* than one per Planck tick to fit this much
-entropy growth into so little time). Whatever resolves the inflation case
-is very unlikely to be the same local-temperature mechanism that resolved
-the black hole case; the two currently look like separate open problems
-sharing only their basic setup.
