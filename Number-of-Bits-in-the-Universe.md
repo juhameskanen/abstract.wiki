@@ -119,6 +119,8 @@ If these two premises hold, then the length of the bitstring $n$ required to rea
 
 
 $$
-n \approx 10^{1.002 \times 10^{52}}
+\boxed {\LARGE n \approx 10^{1.002 \times 10^{52}}}
 $$
+
+**Note well:** The value was calculated by factoring in the size and duration of the inflationary expansion era as predicted by the $\Lambda\text{CDM}$ model. Yet, no one was actually there to observe whether inflation occurred, or if it is simply a narrative we invented to reconcile General Relativity and Quantum Field Theory with the universe we see today. Ultimately, plugging these cosmic parameters into an information-theoretic framework most likely makes no sense.
 
