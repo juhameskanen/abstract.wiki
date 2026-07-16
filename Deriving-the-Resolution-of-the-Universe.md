@@ -1,4 +1,4 @@
-# Deriving the Resolution of n-Bit Spacetime (v2 — corrected)
+# Deriving the Resolution of n-Bit Spacetime
 
 
 ## Assumptions
@@ -10,13 +10,6 @@ the space of configurations — never an externally imposed parameter.
 Anything that requires an outside "bit-flipper" to make a choice is
 disallowed and must be replaced by a combinatorial or probabilistic
 argument that needs no such choice.
-
-This constraint is taken seriously throughout: below, every transition
-probability is derived from counting (how many of the $n$ positions are
-currently 0 vs 1), never postulated. No rule is hand-picked to produce a
-particular outcome; the outcome (a drift toward the entropy-typical region)
-falls out of the fact that the starting point is atypical, not from any
-added bias.
 
 ## 1 — Definition of n
 
@@ -53,9 +46,12 @@ Example spacetime $n=3$:
 | **Bit 3** | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 1 |
 
 This is the minimal possible geometric interpretation of a bitstring.
-Based on observational evidence, we don't live in a 1D spatial universe, so this
-does not represent our universe. But it is a good example to demonstrate the idea.
+This is geometry agnostic resolution. 
 
+### Solution 1 — 3-sphere
+
+This is what the standard GR implies. A theory from first principles should not postulate it, but derive it.
+Why 3, why spherical symmetry?
 
 ### Solution 2 — the hypercube
 
@@ -71,7 +67,9 @@ is a standard graph-theoretic fact.
 ### Solution 3, 4, ...
 
 Many different bitstring-geometry mappings were studied (Paper III); they
-fall between the rope and hypercube extremes.
+fall between the rope and hypercube extremes. In order the universe to appear 
+the same in all direction 3-sphere might be the most simple answer.
+
 
 ### Conclusion on spatial mapping
 
