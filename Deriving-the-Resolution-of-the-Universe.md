@@ -161,3 +161,8 @@ R = l_P\sqrt{\frac{n \ln 2}{\pi}}.
 $$
 
 
+## Duration is "Own size"
+
+$$
+T_H(R) = \hbar c/(4\pi k_B R)
+$$
