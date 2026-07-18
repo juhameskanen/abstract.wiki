@@ -1,5 +1,3 @@
-# Discrete Model (statistical shadow)
-
 # Spectral Model
 
 ## The Fundamental Model: Wheeler-DeWitt + Page-Wootters like
