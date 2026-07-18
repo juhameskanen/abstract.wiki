@@ -1,6 +1,8 @@
-# Spectral Cosmology Model
+# Discrete Model (statistical shadow)
 
-## The Fundamental Model: Wheeler-DeWitt + Page-Wootters
+# Spectral Model
+
+## The Fundamental Model: Wheeler-DeWitt + Page-Wootters like
 
 ### The "Static" Universe Wavefunction (WDW)
 
@@ -8,22 +10,23 @@ In canonical quantum gravity, the universe does not have an external clock. The 
 
 $$\hat{H}_{\text{total}} \vert{}\Psi\rangle_U = 0$$
 
-The total wavefunction of the universe $\vert{}\Psi\rangle_U$ contains *all possibilities at once*. It doesn't evolve; it just *is*. This is the quantum analogue of my entire ensemble of $2^n$ configurations existing simultaneously.
+The total wavefunction of the universe $\vert{}\Psi\rangle_U$ contains *all possibilities at once*. It doesn't evolve; it just *is*. This is the quantum analogue of ensemble of $2^n$ configurations existing simultaneously.
 
 ### The "Path" as Internal Time (Page-Wootters)
 
-My classical model introduces time via an Ehrenfest random walk (a sequence of configurations separated by single bit-flips). In quantum mechanics, we cannot just "walk" from state to state without a time parameter.
-
-The Page-Wootters mechanism solves this by splitting the total universe into two subsystems: a **Clock ($C$)** and the **Rest of the Universe ($R$)**, so that $\vert{}\Psi\rangle_U \in \mathcal{H}_C \otimes \mathcal{H}_R$.
+The classical model introduces time via an Ehrenfest random walk (a sequence of configurations separated by single bit-flips). 
+The corresponding process in $\psi$ model is Page-Wootters mechanism. It splits the total universe into two subsystems: a **Clock ($C$)** and the **Rest of the Universe ($R$)**, so that $\vert{}\Psi\rangle_U \in \mathcal{H}_C \otimes \mathcal{H}_R$.
 
 * Instead of a sequential walk, time emerges through **entanglement** between the clock states $\vert{}t\rangle_C$ and the rest of the universe.
 * The "state at time $t$" is the conditional wavefunction:
 
-$$\psi_R(t) = \langle t\vert{}_C \vert{}\Psi\rangle_U$$
+$$
+\psi_R(t) = \langle t\vert{}_C \vert{}\Psi\rangle_U
+$$
 
 
 
-### Bridging to my Ehrenfest Walk
+### Bridging to Ehrenfest Walk
 
 To match my model, the Clock subsystem $C$ would be an operator that tracks the "entropy coordinate" or the "step number" along the minimal-change path. The Page-Wootters clock states $\vert{}t\rangle_C$ would project out a history $\psi_R(t)$ that traces exactly through the quantum superpositions of those bit-string configurations. The "minimal change" constraint (one bit difference) translates to a Hamiltonian $\hat{H}_{\text{total}}$ that only couples states that are close in Hamming distance.
 
@@ -31,17 +34,18 @@ To match my model, the Clock subsystem $C$ would be an operator that tracks the 
 
 ## From Sub-strings to "Sub-wavefunctions"
 
-In the statistical model, we find matter by looking for *minimally trivial sub-strings* within a massive total bitstring $U$.
+In the statistical model, we find matter by looking for *minimally trivial most typical sub-strings* within a massive total bitstring $U$.
+The quantum equivalent of a "sub-string" is a **subspace factorization** of the total Hilbert space, and the equivalent of "minimally trivial" is governed by **Quantum Entanglement and Information Separability**.
 
-Can we do this with wavefunctions? **Yes, absolutely.** The quantum equivalent of a "sub-string" is a **subspace factorization** of the total Hilbert space, and the equivalent of "minimally trivial" is governed by **Quantum Entanglement and Information Separability**.
-
-Formalize "minimally trivial sub-wavefunctions":
+To formalize "minimally trivial sub-wavefunctions":
 
 ### Step A: Defining the Subspaces
 
 If the total universe vector space is $\mathcal{H}_U$, finding a sub-wavefunction means finding a decomposition:
 
-$$\mathcal{H}_U = \mathcal{H}_A \otimes \mathcal{H}_B$$
+$$
+\mathcal{H}_U = \mathcal{H}_A \otimes \mathcal{H}_B
+$$
 
 Where $\mathcal{H}_A$ is the small subsystem (the proto-particle) and $\mathcal{H}_B$ is the rest of the universe. The total wavefunction is $\vert{}\Psi\rangle_U$.
 
@@ -49,7 +53,9 @@ Where $\mathcal{H}_A$ is the small subsystem (the proto-particle) and $\mathcal{
 
 To see if a sub-wavefunction $\vert{}\psi\rangle_A$ "emerges" as a distinct structure, perform a Schmidt decomposition along that split:
 
-$$\vert{}\Psi\rangle_U = \sum_{k} \lambda_k \vert{}f_k\rangle_A \otimes \vert{}g_k\rangle_B$$
+$$
+\vert{}\Psi\rangle_U = \sum_{k} \lambda_k \vert{}f_k\rangle_A \otimes \vert{}g_k\rangle_B
+$$
 
 The coefficients $\lambda_k$ determine how intertwined the sub-wavefunction is with the rest of the universe. We can define "minimally trivial" in two ways here:
 
@@ -60,7 +66,9 @@ The coefficients $\lambda_k$ determine how intertwined the sub-wavefunction is w
 
 If we look at the sub-wavefunction of subsystem $A$, it will generally not be a pure state because it is entangled with the environment. Instead, it is described by a **reduced density matrix**:
 
-$$\rho_A = \text{Tr}_B (\vert{}\Psi\rangle_U \langle\Psi\vert{}_U)$$
+$$
+\rho_A = \text{Tr}_B (\vert{}\Psi\rangle_U \langle\Psi\vert{}_U)
+$$
 
 My classical "minimally trivial sub-strings" are the diagonal components (the classical probabilities) of this exact density matrix $\rho_A$ when expressed in the bit-string basis.
 
