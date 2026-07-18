@@ -17,7 +17,7 @@ At this point, increasing order plays no special role, other than being observat
 
 ## Emergence of Matter
 
-The only way to get elementary particles in this model is to try to find small sub-strings. Different sub-strings correspond to different fundamental particles. The probability of emergent structures is not constant over entropy but typically follows hump shaped curve (zero probability at zero entropy end, peaks in the middle, and decays with entropy approaching some asymptotic residual value. The process is described in the https://github.com/juhameskanen/abstract/wiki/Entropy-and-Emergent-Structures.
+The only way to get elementary particles in this model is to try to find small sub-strings. Different sub-strings correspond to different fundamental particles. The probability of emergent structures is not constant over entropy but typically follows hump shaped curve (zero probability at zero entropy end, peaks in the middle, and decays with entropy approaching some asymptotic residual value. The process is described in the [Entropy and Emergent Structures](Entropy-and-Emergent-Structures).
 
 ## The Resolution of Spacetime
 
