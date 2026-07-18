@@ -2,7 +2,8 @@
 
 ## Content
 
-- [Spectral Cosmology Model](Spectral-Cosmology)
+- [Statistical Model](Statistical-Model)
+- [Spectral Model](Spectral-Model)
 - [The Equivalence Class Structure of Physical Reality](The-Equivalence-Class-Structure-of-Physical-Reality)
 - [De Sitter - Ehrenfest Mapping](De-Sitter-‐-Ehrenfest--Mapping)
 - [Entropy-and-Emergent-Structures](Entropy-and-Emergent-Structures)
