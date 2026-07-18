@@ -12,7 +12,7 @@ The total wavefunction of the universe $\vert{}\Psi\rangle_U$ contains *all poss
 
 ### The "Path" as Internal Time (Page-Wootters)
 
-The classical model introduces time via an Ehrenfest random walk (a sequence of configurations separated by single bit-flips). 
+The classical model introduces time via an Ehrenfest random walk (a sequence of configurations separated by single bit-flips).  See [Entropy and Emergent Structures](Entropy-and-Emergent-Structures)
 The corresponding process in $\psi$ model is Page-Wootters mechanism. It splits the total universe into two subsystems: a **Clock ($C$)** and the **Rest of the Universe ($R$)**, so that $\vert{}\Psi\rangle_U \in \mathcal{H}_C \otimes \mathcal{H}_R$.
 
 * Instead of a sequential walk, time emerges through **entanglement** between the clock states $\vert{}t\rangle_C$ and the rest of the universe.
