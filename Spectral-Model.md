@@ -81,3 +81,11 @@ To transition this to the wave-mechanical layer:
 * **Matter:** Appears when looking at the total state and find specific tensor factorizations $\mathcal{H}_A \otimes \mathcal{H}_B$ where the reduced state $\rho_A$ remains highly coherent, localized, or minimally entangled with the background $B$ along the path.
 
 In this view, particles aren't fundamental objects placed *into* space; they are coherent, low-entropy information structures emerging out of the global quantum state's factorization.
+
+
+## Emergent Structures
+
+<img width="800" height="600" alt="cascade" src="https://github.com/user-attachments/assets/fd1ba877-4b2d-43db-8ab0-7647886c0bda" />
+
+cosmic_psi.py --scales 4,16,20 --compositions 1:3,2:14,4:16 --parallel --t_bf_max 2
+
