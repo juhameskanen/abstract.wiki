@@ -162,5 +162,5 @@ Confirmed by direct summation of the binomial-weighted composition masses ($\sum
 
 ## Conclusion
 
-Bump-shaped curve is the most typical via two independent routes.
+Bump-shaped curve is the most typical.
 
