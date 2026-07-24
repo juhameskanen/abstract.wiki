@@ -89,3 +89,5 @@ So no-white-hole result is:
 > With a single-peaked raw-material measure and observer walks directed toward greater conditional multiplicity, the experiential flow converges toward the peak from both sides. A white hole would require a divergent, anti-gradient branch, which the informational landscape does not contain.
 
 This is also why simply “reversing time” cannot generate a white hole. There is no external time variable to reverse. Reversing a drawn sequence of configurations does not make it an observer-experienced sequence, because the reversed sequence points against the conditional probability gradient and its internal records would not support that ordering.
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/01696963-f161-40c3-b3ed-baf4f6a39f00" />
