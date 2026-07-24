@@ -90,4 +90,4 @@ So no-white-hole result is:
 
 This is also why simply “reversing time” cannot generate a white hole. There is no external time variable to reverse. Reversing a drawn sequence of configurations does not make it an observer-experienced sequence, because the reversed sequence points against the conditional probability gradient and its internal records would not support that ordering.
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/01696963-f161-40c3-b3ed-baf4f6a39f00" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/17956ba2-ef36-4164-acd6-564c116ccb1b" />
