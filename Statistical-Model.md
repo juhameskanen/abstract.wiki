@@ -6,7 +6,7 @@ Static, timeless, finite, $n$ bits. Total number of possibilities is $2^n$. No m
 
 ## Time as internal walk
 
-Time emerges as internal walk through $2^n$ configurations. Because there is no predefined rules, the process must be entirely random and all bits are equal.  The minimum change between two consecutive configurations is one bit.  This is Ehrenfest random walk (a sequence of configurations separated by single bit-flips).
+Time emerges as internal walk through $2^n$ configurations. Because there is no predefined rules, the process must be entirely random and all bits are equal.  Statistically (classical view) the minimum change between two consecutive configurations is one bit.  This is Ehrenfest random walk (a sequence of configurations separated by single bit-flips). 
 
 ## Emergence of Spacetime
 
