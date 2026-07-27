@@ -2,13 +2,13 @@
 
 ## 1. Microscopic State Space & Discrete Dynamics
 
-Consider a physical system composed of $n$ fundamental binary elements (bits). The total state space consists of $2^n$ microscopic configurations, corresponding to the vertices of an $n$-dimensional hypercube $\{0, 1\}^n$:
+Consider a system composed of $n$ fundamental binary elements (bits). The total state space consists of $2^n$ configurations, corresponding to the vertices of an $n$-dimensional hypercube $\{0, 1\}^n$:
 
 $$
 \mathcal{H}_n = \{0, 1\}^n, \quad |\mathcal{H}_n| = 2^n
 $$
 
-Physical time emerges as a stochastic traversal through these $2^n$ configurations. Assuming all bits are fundamental and non-distinguished prior to emergent structure, the minimal transition between two consecutive configurations involves flipping a single bit chosen uniformly at random:
+Time emerges as a stochastic traversal through these $2^n$ configurations. The minimal transition between two consecutive configurations involves flipping a single bit chosen uniformly at random:
 
 $$
 P(x \to x') = \begin{cases} \frac{1}{n}, & \text{if } d_H(x, x') = 1 \\ 0, & \text{otherwise} \end{cases}
@@ -46,7 +46,8 @@ At full saturation ($S \approx S_{\text{max}}$), the system reaches thermal equi
 
 ## 3. Spatial Resolution and Internal Degrees of Freedom
 
-Spatial resolution is defined not by the number of active bits, but by the number of geometrically distinguishable positions an internal observer can resolve — the boundaries between adjacent unlike bits in the string. For a configuration $x \in \{0,1\}^n$, define the number of resolvable blocks as:
+Spatial resolution is defined by the number of geometrically distinguishable positions an internal observer can resolve — the boundaries between adjacent unlike bits in the string. 
+For a configuration $x \in \{0,1\}^n$, define the number of resolvable blocks as:
 
 $$
 B(x) = 1 + \sum_{i=1}^{n-1} \mathbb{1}[x_i \neq x_{i+1}]
@@ -92,7 +93,9 @@ Temporal resolution corresponds to the characteristic mixing timescale required 
 ### 4.1 Mixing Time & The Arrow of Time
 The characteristic relaxation time $t_{\text{relax}}$ to reach a $99\%$ equilibrium threshold scales as:
 
-$$t_{\text{relax}} \sim \mathcal{O}(n \ln n)$$
+$$
+t_{\text{relax}} \sim \mathcal{O}(n \ln n)
+$$
 
 * **Transient Non-Equilibrium Regime ($0 \le S < S_{\text{max}}$):** The non-zero entropy gradient ($\frac{dS}{dt} > 0$) defines a macroscopic **arrow of time**. This transient window is where directional dynamics, information flow, and macro-structures exist.
 * **Equilibrium Domain ($S \approx S_{\text{max}}$):** Once $S$ saturates, macro-evolution ceases. The system enters a stationary state with time-symmetric noise, effectively stopping directional macro-time.
@@ -104,7 +107,9 @@ $$t_{\text{relax}} \sim \mathcal{O}(n \ln n)$$
 An emergent micro-structure is defined as a specific sub-string pattern of length $m \le n$ (e.g., `10110`) embedded within the $n$-bit configuration.
 
 The probability $P(\text{pattern}, t)$ typically follows a characteristic **hump-shaped curve**, 
-as described in [Entropy-and-Emergent-Structures](Entropy-and-Emergent-Structures):
+as described in [Entropy-and-Emergent-Structures](Entropy-and-Emergent-Structures). 
+
+In short:
 
 1. **$t = 0$ (Zero Entropy):** $P(\text{pattern}, 0) = 0$ for any pattern requiring a mix of $1$s and $0$s.
 2. **Transient Growth:** As bit flips diffuse through the hypercube, local clusters assemble into the target sub-string, causing $P(\text{pattern}, t)$ to peak.
@@ -112,12 +117,11 @@ as described in [Entropy-and-Emergent-Structures](Entropy-and-Emergent-Structure
 
 
 
-
 ## 6. Local Time Dilation & Coarse-Grained Lapse Rate
 
 Consider a coherent emergent micro-structure spanning $w$ bits. 
 
-An observer internal to this structure cannot register single bit-flip events occurring outside or faster than the structure's own internal refresh cycle. The structure is **informationally blind** to updates at scales finer than $w$ raw updates.
+An observer internal to this structure cannot register single bit-flip events occurring outside or faster than the structure's own internal refresh cycle. The structure is blind to updates at scales finer than $w$ raw updates.
 
 ### 6.1 Local Clock and Lapse Equation
 Defining the fundamental Planck-level update step as $t_P$, the local clock period $\Delta t_w$ and effective lapse rate $N_w$ for a $w$-bit structure are given by:
@@ -143,14 +147,13 @@ When $w$ microscopic bits lock into a single coherent micro-structure (represent
 2. **Bound Structure:** The $w$ bits act as **1 single composite degree of freedom** to an internal observer.
 3. **Spatial Resolution Contraction:** The available free background degrees of freedom drop by:
 
-$$\Delta \text{Bits} = w - 1$$
+$$
+\Delta \text{Bits} = w - 1
+$$
+
 
 ### 7.1 Physical Analogy to Gravitational Geometry
+
 Because matter formation consumes $w$ microscopic bits into $1$ collective entity, the surrounding background spatial resolution contracts by $w - 1$ bits. To an internal observer using these micro-structures as measuring tools, space undergoes a **local metric contraction**, offering a purely information-theoretic foundation for gravity and relativistic spacetime curvature.
 
-## The Resolution of Spacetime
-
-Internal observers can measure distances and time only by using emergent micro structures. Because the universe is static, finite, no new information is injected to $n$ outside. These micro structures can emerge only from the same bits that describe spacetime fabric itself. This reduces the resolution of the space time (matter contracts spacetime). 
-
-This yields three fold expansion profile; early inflation phase, slow mid section where the hump curve peaks, and late-time acceleration  with modest positive Hubble constant with the falling hump curve tails.
 
