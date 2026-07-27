@@ -89,28 +89,17 @@ $$t_{\text{relax}} \sim \mathcal{O}(n \ln n)$$
 
 ---
 
-## 5. Emergent Micro-Structures (Pattern Kinetics)
+## 5. Emergent Micro-Structures
 
 An emergent micro-structure is defined as a specific sub-string pattern of length $m \le n$ (e.g., `10110`) embedded within the $n$-bit configuration.
 
-```
-P(pattern)
-  ^
-  |        /---\  <-- Transient Peak (Maximal Structure)
-  |       /     \
-  |      /       \________  <-- Thermal Residual (1 / 2^m)
-  |  ___/
-  +---------------------------> Time (bit-flips t)
-     t=0 (S=0)
-```
-
-The probability $P(\text{pattern}, t)$ follows a characteristic **hump-shaped curve**:
+The probability $P(\text{pattern}, t)$ typically follows a characteristic **hump-shaped curve**, 
+as described in [Entropy-and-Emergent-Structures](Entropy-and-Emergent-Structures):
 
 1. **$t = 0$ (Zero Entropy):** $P(\text{pattern}, 0) = 0$ for any pattern requiring a mix of $1$s and $0$s.
 2. **Transient Growth:** As bit flips diffuse through the hypercube, local clusters assemble into the target sub-string, causing $P(\text{pattern}, t)$ to peak.
-3. **Thermal Decay & Residual:** As mixing completes, position-specific ordering is thermalized, and the probability asymptotically approaches its uniform baseline:
+3. **Thermal Decay & Residual:** As mixing completes, position-specific ordering is thermalized, and the probability asymptotically approaches its uniform baseline.
 
-$$\lim_{t \to \infty} P(\text{pattern}, t) = \frac{1}{2^m}$$
 
 ---
 
