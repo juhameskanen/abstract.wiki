@@ -1,6 +1,6 @@
-# Information-Theoretic Emergence of Spacetime and Matter
+# Classic Statistical Model
 
-## 1. Microscopic State Space & Discrete Dynamics
+## Microscopic State Space & Discrete Dynamics
 
 Consider a system composed of $n$ fundamental binary elements (bits). The total state space consists of $2^n$ configurations, corresponding to the vertices of an $n$-dimensional hypercube $\{0, 1\}^n$:
 
@@ -18,7 +18,7 @@ where $d_H(x, x')$ denotes the Hamming distance between configuration states $x,
 
 
 
-## 2. Entropy Evolution & Thermal Saturation
+## Entropy Evolution & Thermal Saturation
 
 Let the system start in a pure, zero-entropy state $x_0 = (0, 0, \dots, 0)^T$, where all bit values are known deterministically:
 
@@ -28,7 +28,7 @@ $$
 
 As single-bit flips accumulate over discrete steps $t$, the system diffuses away from the origin. The macroscopic state is parameterized by the Hamming weight $k(t) \in \{0, 1, \dots, n\}$, representing the count of active bits ( $1$ ).
 
-### 2.1 Relaxation Dynamics
+### Relaxation Dynamics
 
 The expected Hamming weight evolves according to discrete exponential decay towards thermal equilibrium:
 
@@ -78,7 +78,7 @@ rules), but vanishingly small at macroscopic $n$:
 
 
 
-## 3. Spatial Resolution and Internal Degrees of Freedom
+## Spatial Resolution and Internal Degrees of Freedom
 
 Spatial resolution is defined by the number of geometrically distinguishable positions an internal observer can resolve — the boundaries between adjacent unlike bits in the string. 
 For a configuration $x \in \{0,1\}^n$, define the number of resolvable blocks as:
@@ -113,7 +113,7 @@ $$
 
 So even at fixed equilibrium entropy $S(k)$, spatial resolution is a fluctuating quantity, not a fixed number — $\sim n/2$ is the *typical* value, but individual saturated configurations range from barely-resolved ($B=2$) to maximally-resolved ($B=n$), depending on arrangement rather than entropy alone.
 
-### 3.1 On the Choice of Bit-to-Geometry Mapping
+### On the Choice of Bit-to-Geometry Mapping
 
 The spatial resolution was defined in a geometry-, dimension- and topology-agnostic manner: a given budget of bits is distributed across any number of dimensions or topological spaces.
 
@@ -142,11 +142,13 @@ is a standard graph-theoretic fact.
 
 Nothing internal to the bitstring dictates which topology it should be read under
 
-## 4. Temporal Resolution & Non-Equilibrium Windows
+
+## Temporal Resolution & Non-Equilibrium Windows
 
 Temporal resolution corresponds to the characteristic mixing timescale required to drive the system from a low-entropy state to thermal equilibrium.
 
-### 4.1 Mixing Time & The Arrow of Time
+
+### Time & The Arrow of Time
 
 The characteristic relaxation time $t_{\text{relax}}$ to reach a $99\%$ equilibrium threshold scales as:
 
@@ -154,12 +156,12 @@ $$
 t_{\text{relax}} \sim \mathcal{O}(n \ln n)
 $$
 
-* **Transient Non-Equilibrium Regime ($0 \le S < S_{\text{max}}$):** The non-zero entropy gradient ($\frac{dS}{dt} > 0$) defines a macroscopic **arrow of time**. This transient window is where directional dynamics, information flow, and macro-structures exist.
-* **Equilibrium Domain ($S \approx S_{\text{max}}$):** Once $S$ saturates, macro-evolution ceases. The system enters a stationary state with time-symmetric noise, effectively stopping directional macro-time.
+* **Transient Non-Equilibrium Regime ( $0 \le S < S_{\text{max}}$ ):** The non-zero entropy gradient ( $\frac{dS}{dt} > 0$ ) defines a macroscopic **arrow of time**. This transient window is where directional dynamics, information flow, and macro-structures exist.
+* **Equilibrium Domain ( $S \approx S_{\text{max}}$ ):** Once $S$ saturates, macro-evolution ceases. The system enters a stationary state with time-symmetric noise, effectively stopping directional macro-time.
 
 
 
-## 5. Emergent Micro-Structures
+## Emergent Micro-Structures
 
 An emergent micro-structure is defined as a specific sub-string pattern of length $m \le n$ (e.g., `10110`) embedded within the $n$-bit configuration.
 
@@ -179,7 +181,7 @@ Consider a coherent emergent micro-structure spanning $w$ bits.
 
 An observer internal to this structure cannot register single bit-flip events occurring outside or faster than the structure's own internal refresh cycle. The structure is blind to updates at scales finer than $w$ raw updates.
 
-### 6.1 Local Clock and Lapse Equation
+### Local Clock and Lapse Equation
 Defining the fundamental Planck-level update step as $t_P$, the local clock period $\Delta t_w$ and effective lapse rate $N_w$ for a $w$-bit structure are given by:
 
 \begin{equation}
@@ -193,7 +195,7 @@ As structural complexity $w$ grows, internal local time ticks slower relative to
 
 
 
-## 7. Matter Formation & Spatial Contraction
+## Matter Formation & Spatial Contraction
 
 Emergent micro-structures are not external bits added into the system; they are formed by binding existing bits from the background fabric $\{0, 1\}^n$.
 
@@ -224,8 +226,7 @@ $$
 $$
 
 
-
-### 7.1 Physical Analogy to Gravitational Geometry
+### Physical Analogy to Gravitational Geometry
 
 Because matter formation consumes $w$ microscopic bits into $1$ collective entity, the surrounding background spatial resolution contracts by $w - 1$ bits. To an internal observer using these micro-structures as measuring tools, space undergoes a **local metric contraction**, offering a purely information-theoretic foundation for gravity and relativistic spacetime curvature.
 
