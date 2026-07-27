@@ -29,6 +29,7 @@ $$
 As single-bit flips accumulate over discrete steps $t$, the system diffuses away from the origin. The macroscopic state is parameterized by the Hamming weight $k(t) \in \{0, 1, \dots, n\}$, representing the count of active bits ( $1$ ).
 
 ### 2.1 Relaxation Dynamics
+
 The expected Hamming weight evolves according to discrete exponential decay towards thermal equilibrium:
 
 $$
@@ -42,6 +43,39 @@ S_{\text{max}} = \ln(2^n) = n \ln 2
 $$
 
 At full saturation ($S \approx S_{\text{max}}$), the system reaches thermal equilibrium where $\langle k \rangle \approx n/2$, characterized by $O(\sqrt{n})$ equilibrium fluctuations.
+
+Constant flip rate, vanishing net drift. At every $k$, exactly one flip
+happens every tick: $P(k\to k+1) + P(k\to k-1) = 1$, always. What changes
+with $k$ is not whether a flip occurs but the *net drift*,
+$\mathbb{E}[\Delta k] = \frac{n-2k}{n}$, which is $+1$ at $k=0$, falls
+linearly, and is exactly $0$ at $k=n/2$. "Saturation" is a statement about
+vanishing net drift under constant flip rate, not about the system slowing
+down.
+
+No hand-coded selection for "increasing entropy." Starting from $k=0$
+(an extreme, atypical configuration), the drift above is a *consequence* of
+counting, not an imposed rule: with only 0s present, every flip must
+increase $k$, since $P(k=0\to 1)=1$ trivially. As $k$ grows toward $n/2$,
+the pool of available "either direction" flips balances out on its own.
+No selection of "increasing-entropy paths" needs to be added externally —
+it falls out of starting at an extreme point of a shape (the hypercube)
+whose overwhelming majority of volume lies near the middle.
+
+#### Fuzziness of the saturation boundary
+
+At equilibrium, $k$ is binomially distributed with mean $n/2$ and standard
+deviation $\sqrt n /2$. The *relative* width of the saturated region is
+therefore $\sim 1/\sqrt n$ — never exactly zero (the boundary is
+genuinely statistical, as it must be for a system with no hand-coded
+rules), but vanishingly small at macroscopic $n$:
+
+| $n$ | relative spread (std/mean) |
+|---|---|
+| 40 | 0.16 |
+| $10^6$ | $1.0\times10^{-3}$ |
+| $1.5\times10^{77}$ (solar-mass BH entropy) | $2.6\times10^{-39}$ |
+
+
 
 
 ## 3. Spatial Resolution and Internal Degrees of Freedom
@@ -81,9 +115,39 @@ So even at fixed equilibrium entropy $S(k)$, spatial resolution is a fluctuating
 
 ### 3.1 On the Choice of Bit-to-Geometry Mapping
 
+The spatial resolution was defined in a geometry-, dimension- and topology-agnostic manner: a given budget of bits is distributed across any number of dimensions or topological spaces.
+
 Run-counting is one specific choice of map from bitstring to geometric structure — treating a bit-value disagreement between neighbors as a resolvable spatial edge. It is not the only possible choice; a bitstring of length $n$ could equally be mapped to geometry via, e.g., Hamming-distance-as-metric between arbitrary (not just adjacent) index pairs, a graph/adjacency structure over bit positions, or a spectral decomposition of the string treated as a discrete signal.
 
-Whatever mapping is adopted, it is constrained by **self-containment**: the mapping rule itself is part of the model's physical content, and so must be expressible using only the $n$-bit budget that constitutes the universe. It cannot invoke an external coordinate system, an external observer, or any information beyond what the $n$ bits themselves encode — there is no scaffolding outside the bitstring for the geometry to be read off of. This rules out mappings that implicitly assume a pre-existing embedding space (e.g., "place bit $i$ at position $i$ on a line") as anything more than a labeling convention; the *physically meaningful* geometric content must be recoverable from the bit values and their relations alone, not from an externally imposed index.---
+Whatever mapping is adopted, it is constrained by **self-containment**: the mapping rule itself is part of the model's physical content, and so must be expressible using only the $n$-bit budget that constitutes the universe. It cannot invoke an external coordinate system, an external observer, or any information beyond what the $n$ bits themselves encode — there is no scaffolding outside the bitstring for the geometry to be read off of. This rules out mappings that implicitly assume a pre-existing embedding space (e.g., "place bit $i$ at position $i$ on a line") as anything more than a labeling convention; the *physically meaningful* geometric content must be recoverable from the bit values and their relations alone, not from an externally imposed index.
+
+Example spacetime $n=3$:
+
+|   | t=0 | t=1 | t=2 | t=3 | t=4 | t=5 | t=6 | t=7 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Bit 1** | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 1 |
+| **Bit 2** | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 1 |
+| **Bit 3** | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 1 |
+
+This is the minimal possible geometric interpretation of a bitstring.
+
+### Topology
+
+#### 3-sphere
+
+This is what GR implies. However, a theory from first principles should not postulate it, but derive it.
+Why 3, why spherical symmetry?
+
+#### Hypercube
+
+Instead of a rope, the emergent observer sees the bitstring as an $n$-cube.
+Every vertex of the $n$-cube is equidistant from the center (this is true
+for trivial reasons — vertex-transitivity of the hypercube graph — for
+every $n \ge 1$, not a discovery specific to $n=3$; it is a property of the
+topology choice, not evidence favoring it over the rope).
+
+The full $n$-cube has exactly $n\cdot 2^{n-1}$ edges — this
+is a standard graph-theoretic fact. 
 
 
 ## 4. Temporal Resolution & Non-Equilibrium Windows
@@ -104,8 +168,6 @@ $$
 
 
 ## 5. Emergent Micro-Structures
-
-Interpreting increasing entropy as spacetime fabric yields universe whose expansion profile the entropy curve of relaxed process rushing from zero entropy towards full equilibrium. 
 
 An emergent micro-structure is defined as a specific sub-string pattern of length $m \le n$ (e.g., `10110`) embedded within the $n$-bit configuration.
 
