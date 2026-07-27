@@ -121,15 +121,6 @@ Run-counting is one specific choice of map from bitstring to geometric structure
 
 Whatever mapping is adopted, it is constrained by **self-containment**: the mapping rule itself is part of the model's physical content, and so must be expressible using only the $n$-bit budget that constitutes the universe. It cannot invoke an external coordinate system, an external observer, or any information beyond what the $n$ bits themselves encode — there is no scaffolding outside the bitstring for the geometry to be read off of. This rules out mappings that implicitly assume a pre-existing embedding space (e.g., "place bit $i$ at position $i$ on a line") as anything more than a labeling convention; the *physically meaningful* geometric content must be recoverable from the bit values and their relations alone, not from an externally imposed index.
 
-Example spacetime $n=3$:
-
-|   | t=0 | t=1 | t=2 | t=3 | t=4 | t=5 | t=6 | t=7 |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bit 1** | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 1 |
-| **Bit 2** | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 1 |
-| **Bit 3** | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 1 |
-
-This is the minimal possible geometric interpretation of a bitstring.
 
 ### Topology
 
@@ -149,6 +140,7 @@ topology choice, not evidence favoring it over the rope).
 The full $n$-cube has exactly $n\cdot 2^{n-1}$ edges — this
 is a standard graph-theoretic fact. 
 
+Nothing internal to the bitstring dictates which topology it should be read under
 
 ## 4. Temporal Resolution & Non-Equilibrium Windows
 
