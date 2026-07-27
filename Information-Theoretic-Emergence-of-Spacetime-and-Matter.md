@@ -1,4 +1,4 @@
-# Classic Statistical Model
+# Classical Statistical Model
 
 ## Microscopic State Space & Discrete Dynamics
 
