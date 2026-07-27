@@ -1,19 +1,19 @@
 # Spectral Model
 
-## The Fundamental Model: Wheeler-DeWitt + Page-Wootters like
+## Introduction
 
-### The "Static" Universe Wavefunction (WDW)
+An informational static timeless universe contains all possibilities at once. A classical picture is $2^n$ configurations existing simultaneously. Time emerges as walk through the configurations. 
 
-In canonical quantum gravity, the universe does not have an external clock. The WDW equation is famously static:
+In the Spectral model $n$ bits is replaced by static wavefunction, which is a compressed description of its statistical classical model.
+This is close analogue to canonical quantum gravity where the universe does not have an external clock. The WDW equation is famously static:
 
-$$\hat{H}_{\text{total}} \vert{}\Psi\rangle_U = 0$$
+$$
+\hat{H}_{\text{total}} \vert{}\Psi\rangle_U = 0
+$$
 
 The total wavefunction of the universe $\vert{}\Psi\rangle_U$ contains *all possibilities at once*. It doesn't evolve; it just *is*. This is the quantum analogue of ensemble of $2^n$ configurations existing simultaneously.
 
-### The "Path" as Internal Time (Page-Wootters)
-
-The classical model introduces time via an Ehrenfest random walk (a sequence of configurations separated by single bit-flips).  See [Entropy and Emergent Structures](Entropy-and-Emergent-Structures)
-The corresponding process in $\psi$ model is Page-Wootters mechanism. It splits the total universe into two subsystems: a **Clock ($C$)** and the **Rest of the Universe ($R$)**, so that $\vert{}\Psi\rangle_U \in \mathcal{H}_C \otimes \mathcal{H}_R$.
+The classical model introduces time via an Ehrenfest random walk (a sequence of configurations separated by single bit-flips).  See [Information Theoretic Emergence of Spacetime and Matter](Information-Theoretic-Emergence-of-Spacetime-and-Matter) and [Entropy and Emergent Structures](Entropy-and-Emergent-Structures). The corresponding process in $\psi$ model is Page-Wootters mechanism. It splits the total universe into two subsystems: a **Clock ( $C$ )** and the **Rest of the Universe ( $R$ )**, so that $\vert{}\Psi\rangle_U \in \mathcal{H}_C \otimes \mathcal{H}_R$.
 
 * Instead of a sequential walk, time emerges through **entanglement** between the clock states $\vert{}t\rangle_C$ and the rest of the universe.
 * The "state at time $t$" is the conditional wavefunction:
@@ -21,7 +21,6 @@ The corresponding process in $\psi$ model is Page-Wootters mechanism. It splits 
 $$
 \psi_R(t) = \langle t\vert{}_C \vert{}\Psi\rangle_U
 $$
-
 
 
 ### Bridging to Ehrenfest Walk
@@ -68,7 +67,7 @@ $$
 \rho_A = \text{Tr}_B (\vert{}\Psi\rangle_U \langle\Psi\vert{}_U)
 $$
 
-My classical "minimally trivial sub-strings" are the diagonal components (the classical probabilities) of this exact density matrix $\rho_A$ when expressed in the bit-string basis.
+Classical "minimally trivial sub-strings" are the diagonal components (the classical probabilities) of this exact density matrix $\rho_A$ when expressed in the bit-string basis.
 
 
 
