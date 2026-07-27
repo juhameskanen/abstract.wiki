@@ -2,7 +2,7 @@
 
 ## Content
 
-- [Statistical Model](Statistical-Model)
+- [Information-Theoretic-Emergence-of-Spacetime-and-Matter: Statistical Model](Information-Theoretic-Emergence-of-Spacetime-and-Matter)
 - [Spectral Model](Spectral-Model)
 - [The Equivalence Class Structure of Physical Reality](The-Equivalence-Class-Structure-of-Physical-Reality)
 - [De Sitter - Ehrenfest Mapping](De-Sitter-‐-Ehrenfest--Mapping)
