@@ -14,7 +14,7 @@ $$
 P(x \to x') = \begin{cases} \frac{1}{n}, & \text{if } d_H(x, x') = 1 \\ 0, & \text{otherwise} \end{cases}
 $$
 
-where $d_H(x, x')$ denotes the Hamming distance between configuration states $x, x' \in \{0, 1\}^n$. This uniform random walk on the $n$-hypercube graph is precisely the microscopic formulation of the **Ehrenfest process**.
+where $d_H(x, x')$ denotes the Hamming distance between configuration states $x, x' \in \{0, 1\}^n$. This uniform random walk on the $n$-hypercube graph is the **Ehrenfest process**.
 
 
 
@@ -91,6 +91,7 @@ Whatever mapping is adopted, it is constrained by **self-containment**: the mapp
 Temporal resolution corresponds to the characteristic mixing timescale required to drive the system from a low-entropy state to thermal equilibrium.
 
 ### 4.1 Mixing Time & The Arrow of Time
+
 The characteristic relaxation time $t_{\text{relax}}$ to reach a $99\%$ equilibrium threshold scales as:
 
 $$
@@ -104,6 +105,8 @@ $$
 
 ## 5. Emergent Micro-Structures
 
+Interpreting increasing entropy as spacetime fabric yields universe whose expansion profile the entropy curve of relaxed process rushing from zero entropy towards full equilibrium. 
+
 An emergent micro-structure is defined as a specific sub-string pattern of length $m \le n$ (e.g., `10110`) embedded within the $n$-bit configuration.
 
 The probability $P(\text{pattern}, t)$ typically follows a characteristic **hump-shaped curve**, 
@@ -114,7 +117,6 @@ In short:
 1. **$t = 0$ (Zero Entropy):** $P(\text{pattern}, 0) = 0$ for any pattern requiring a mix of $1$s and $0$s.
 2. **Transient Growth:** As bit flips diffuse through the hypercube, local clusters assemble into the target sub-string, causing $P(\text{pattern}, t)$ to peak.
 3. **Thermal Decay & Residual:** As mixing completes, position-specific ordering is thermalized, and the probability asymptotically approaches its uniform baseline.
-
 
 
 ## 6. Local Time Dilation & Coarse-Grained Lapse Rate
@@ -150,6 +152,23 @@ When $w$ microscopic bits lock into a single coherent micro-structure (represent
 $$
 \Delta \text{Bits} = w - 1
 $$
+
+Consider $n$ bits, all initially free fabric, giving resolution $n$. When
+one composite structure of width $w$ bits emerges, $w$ fabric tokens are
+consumed and one matter entity is created. The new resolution is:
+
+$$
+(n - w) + 1 = n - (w - 1).
+$$
+
+Resolution decreases by $w - 1$ for every composite entity formed.
+Generalising, if matter structures collectively consume $m(t)$ bits and
+produce $k(t)$ composite entities, the total resolution at time $t$ is:
+
+$$
+\text{Resolution}(t) = \bigl(n - m(t)\bigr) + k(t).
+$$
+
 
 
 ### 7.1 Physical Analogy to Gravitational Geometry
