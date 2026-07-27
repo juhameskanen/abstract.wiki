@@ -26,7 +26,7 @@ $$
 S(0) = -\sum_{i=1}^{2^n} P_i(0) \ln P_i(0) = 0
 $$
 
-As single-bit flips accumulate over discrete steps $t$, the system diffuses away from the origin. The macroscopic state is parameterized by the Hamming weight $k(t) \in \{0, 1, \dots, n\}$, representing the count of active bits ($1$s).
+As single-bit flips accumulate over discrete steps $t$, the system diffuses away from the origin. The macroscopic state is parameterized by the Hamming weight $k(t) \in \{0, 1, \dots, n\}$, representing the count of active bits ( $1$ ).
 
 ### 2.1 Relaxation Dynamics
 The expected Hamming weight evolves according to discrete exponential decay towards thermal equilibrium:
