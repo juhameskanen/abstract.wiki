@@ -78,7 +78,7 @@ from inside.
 
 ---
 
-[&uarr; Up](Home) | [&larr; Previous](Information-Theoretic-Emergence-of-Spacetime-and-Matter) | [Next &rarr;](The-Equivalence-Class-Structure-of-Physical-Reality)
+[&uarr; Up](Home) | [&larr; Previous](Spectral-Model) | [Next &rarr;](De-Sitter-‐-Ehrenfest--Mapping)
 
 *© 2024 The Abstract Universe Project. All rights reserved.*
 
