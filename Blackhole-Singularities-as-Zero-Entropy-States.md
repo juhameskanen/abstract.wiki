@@ -255,6 +255,6 @@ Between these two bounds, the entropic trajectory follows the time-reversed evol
 from zero entropy towards full equilibrium.
 
 
-[&uarr; Up](../Home) | [&larr; Previous](../The-Four-Axioms) | [Next &rarr;](../Emergence-of-Spacetime)
+[&uarr; Up](Home) | [&larr; Previous](The-Four-Axioms) | [Next &rarr;](Emergence-of-Spacetime)
 
 *© 2024 The Abstract Universe Project. All rights reserved.*
