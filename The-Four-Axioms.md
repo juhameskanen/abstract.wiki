@@ -331,6 +331,6 @@ indistinguishable DNA simulation that lacks subjective experience.
 
 ---
 
-[&uarr; Up](../Home) | [Next &rarr;](Blackhole-Singularities-as-Zero-Entropy-States)
+[&uarr; Up](Home) | [Next &rarr;](Blackhole-Singularities-as-Zero-Entropy-States)
 
 *© 2024 The Abstract Universe Project. All rights reserved.*
