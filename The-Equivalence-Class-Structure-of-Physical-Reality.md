@@ -74,3 +74,11 @@ and then derive G, which is exactly backwards.
 The compression principle operates at the ψ level. Bits are what an internal
 observer samples from it. Geometry is what large-scale ψ structure looks like
 from inside.
+
+
+---
+
+[&uarr; Up](Home) | [&larr; Previous](Information-Theoretic-Emergence-of-Spacetime-and-Matter) | [Next &rarr;](The-Equivalence-Class-Structure-of-Physical-Reality)
+
+*© 2024 The Abstract Universe Project. All rights reserved.*
+
