@@ -164,3 +164,12 @@ Confirmed by direct summation of the binomial-weighted composition masses ($\sum
 
 Bump-shaped curve is the most typical.
 
+
+---
+
+[&uarr; Up](Home) | [&larr; Previous](De-Sitter-‐-Ehrenfest--Mapping) | [Next &rarr;](No-White-Holes)
+
+*© 2024 The Abstract Universe Project. All rights reserved.*
+
+
+
