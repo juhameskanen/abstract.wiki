@@ -130,7 +130,7 @@ inside the hump region $a<b$ throughout the relaxation, approaching the $a=b$ bo
 $\tau\to\infty$. Formally, define the composition-weighted probability mass in each regime:
 
 $$
-M_{\mathrm{hump}}(\tau) \;=\; \sum_{a<b} \binom{k}{a} p(\tau)^a \bigl(1-p(\tau)\bigr)^b,\qquad M_{\mathrm{non\text{-}hump}}(\tau) \;=\; \sum_{a\ge b} \binom{k}{a} p(\tau)^a \bigl(1-p(\tau)\bigr)^b,
+M_{\text{hump}}(\tau) \;=\; \sum_{a \lt b} \binom{k}{a} p(\tau)^a \bigl(1-p(\tau)\bigr)^b,\qquad M_{\text{non-hump}}(\tau) \;=\; \sum_{a\ge b} \binom{k}{a} p(\tau)^a \bigl(1-p(\tau)\bigr)^b,
 $$
 
 with $M_{\mathrm{hump}}+M_{\mathrm{non\text{-}hump}}=1$ by construction.
