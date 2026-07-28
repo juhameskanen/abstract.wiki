@@ -226,3 +226,10 @@ two separate packets because they share spectral modes. Interference
 emerges as the compression-optimal description of overlapping structures.
 
 
+---
+
+[&uarr; Up](Home) | [&larr; Previous](Information-Theoretic-Emergence-of-Spacetime-and-Matter) | [Next &rarr;](Spectral-Model)
+
+*© 2024 The Abstract Universe Project. All rights reserved.*
+
+
