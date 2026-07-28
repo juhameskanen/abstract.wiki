@@ -208,7 +208,7 @@ experience is causally inert.
 contradicts Axiom~4. The assumption is therefore false.
 
 Therefore $S(H') \neq \emptyset$: the simulation instantiates subjective
-experience. $\qed$
+experience. $\square$
 
 
 This result, combined with the substrate independence established entails the full 
@@ -329,3 +329,8 @@ speculation to a derivation with testable consequences. The foundational
 falsifiability criterion is the construction of a behaviourally
 indistinguishable DNA simulation that lacks subjective experience. 
 
+---
+
+[&uarr; Up](../Home) | [Next &rarr;](Blackhole-Singularities-as-Zero-Entropy-States)
+
+*© 2024 The Abstract Universe Project. All rights reserved.*
