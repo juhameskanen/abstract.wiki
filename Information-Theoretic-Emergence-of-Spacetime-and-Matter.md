@@ -188,7 +188,6 @@ $$
 \Delta t_w = w \cdot t_P,
 \qquad
 N_w = \frac{1}{w} \quad \text{(lapse)}
-\label{eq:lapse}
 $$
 
 As structural complexity $w$ grows, internal local time ticks slower relative to the fundamental microscopic clock ($N_w < 1$).
