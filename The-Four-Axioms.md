@@ -1,5 +1,4 @@
 ## The Axiomatic Foundations of Reality
-Substrate Independence, Simulated Observer,\\
 
 ## Introduction
 
