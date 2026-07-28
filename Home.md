@@ -1,6 +1,4 @@
-# Brainstorming Site
-
-## Content
+# Content
 
 - [The Four Axioms](The-Four-Axioms)
 - [Blackhole Singularities as Zero Entropy States](Blackhole-Singularities-as-Zero-Entropy-States)
