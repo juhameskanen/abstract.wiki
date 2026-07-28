@@ -91,7 +91,7 @@ cosmic_psi.py --scales 4,16,20 --compositions 1:3,2:14,4:16 --parallel --t_bf_ma
 
 ---
 
-[&uarr; Up](Home) | [&larr; Previous](The-Wavefunction-as-Compression) | [Next &rarr;](Spectral-Model)
+[&uarr; Up](Home) | [&larr; Previous](The-Wavefunction-as-Compression) | [Next &rarr;](The-Equivalence-Class-Structure-of-Physical-Reality)
 
 *© 2024 The Abstract Universe Project. All rights reserved.*
 
