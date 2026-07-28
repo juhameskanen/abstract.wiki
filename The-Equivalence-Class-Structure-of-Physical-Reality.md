@@ -5,19 +5,30 @@
 The first thought experiment of Paper I (the optimization argument) establishes
 a result stronger than substrate independence alone.
 
-Substrate independence says the *carrier* doesn't matter — neurons vs silicon
+Substrate independence says $2+2-4$ holds for both
+apples and bananas. In other words, the *carrier* doesn't matter, neurons vs silicon
 produce the same Alice. The equivalence class result goes further: the entire
 computational history producing the execution trace doesn't matter either.
+This stems from the fact that the same Alice DNA simulation can be implemented in 
+massively many different algorithms and optimization levels. Each static execution trace
+yield precisely the same alice, just like $2+2+2$ and $2*3$ yield the same output, based on different
+algorithms (execution traces).
 
 Each distinct optimized program produces a distinct execution trace, yet all
 of them *are* the same Alice. Alice is what is invariant across that set of
 traces. Real-world Alice is simply one more member of this equivalence class —
 not privileged over the simulated ones.
 
-> **Observer Equivalence Class.** Alice is the equivalence class $[A]$ of all
-> execution traces $T_1, T_2, \ldots$ that contain her experience sequence,
-> under the relation $T_i \sim T_j$ iff they encode the same observer state
-> sequence.
+### Observer Equivalence Class
+
+Let $C_O$ be the complexity measure governing the framework's compression principle. Alice is the equivalence class $[A]$ of all execution traces $T_1, T_2, \ldots$ that instantiate her genome/dynamics, under the relation
+
+$$
+T_i \sim T_j \iff \text{the } C_O\text{-optimal compressed representation of } T_i \text{ equals that of } T_j.
+$$
+
+That is, $T_i$ and $T_j$ encode the same Alice if they differ only in the components of the trace that the optimal code discards as distortion (substrate details, thermal/molecular noise, algorithmic path taken to compute the same result) — not in the components that survive compression (the causal/functional structure that constitutes her as an observer).
+
 
 ### Fermions as Equivalence Classes
 
