@@ -4,8 +4,8 @@
 
 An informational static timeless universe contains all possibilities at once. A classical picture is $2^n$ configurations existing simultaneously. Time emerges as walk through the configurations. 
 
-In the Spectral model $n$ bits is replaced by static wavefunction, which is a compressed description of its statistical classical model.
-This is close analogue to canonical quantum gravity where the universe does not have an external clock. The WDW equation is famously static:
+In the Spectral model $n$ bits is replaced by static wavefunction, which is a compressed, spectral description of the information. The  statistical discrete classical model emerges as statistical Born sampled dithered finite outcome. 
+This is close analogue to canonical quantum gravity where the universe does not have an external clock. The Wheeler-DeWitt equation is famously static:
 
 $$
 \hat{H}_{\text{total}} \vert{}\Psi\rangle_U = 0
@@ -13,7 +13,7 @@ $$
 
 The total wavefunction of the universe $\vert{}\Psi\rangle_U$ contains *all possibilities at once*. It doesn't evolve; it just *is*. This is the quantum analogue of ensemble of $2^n$ configurations existing simultaneously.
 
-The classical model introduces time via an Ehrenfest random walk (a sequence of configurations separated by single bit-flips).  See [Information Theoretic Emergence of Spacetime and Matter](Information-Theoretic-Emergence-of-Spacetime-and-Matter) and [Entropy and Emergent Structures](Entropy-and-Emergent-Structures). The corresponding process in $\psi$ model is Page-Wootters mechanism. It splits the total universe into two subsystems: a **Clock ( $C$ )** and the **Rest of the Universe ( $R$ )**, so that $\vert{}\Psi\rangle_U \in \mathcal{H}_C \otimes \mathcal{H}_R$.
+The [classical model](Information-Theoretic-Emergence-of-Spacetime-and-Matter) introduced time via an Ehrenfest random walk (a sequence of configurations separated by single bit-flips).  See [Information Theoretic Emergence of Spacetime and Matter](Information-Theoretic-Emergence-of-Spacetime-and-Matter) and [Entropy and Emergent Structures](Entropy-and-Emergent-Structures). The corresponding process in $\psi$ model is Page-Wootters mechanism. It splits the total universe into two subsystems: a **Clock ( $C$ )** and the **Rest of the Universe ( $R$ )**, so that $\vert{}\Psi\rangle_U \in \mathcal{H}_C \otimes \mathcal{H}_R$.
 
 * Instead of a sequential walk, time emerges through **entanglement** between the clock states $\vert{}t\rangle_C$ and the rest of the universe.
 * The "state at time $t$" is the conditional wavefunction:
