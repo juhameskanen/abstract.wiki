@@ -36,13 +36,14 @@ $$
 \langle k(t) \rangle = \frac{n}{2} \left( 1 - \left( 1 - \frac{2}{n} \right)^t \right) \approx \frac{n}{2} \left( 1 - e^{-2t/n} \right)
 $$
 
-As $t \to \infty$, the probability distribution over microstates becomes uniform, yielding maximum thermodynamic entropy:
+As $t \to \infty$, the (parity-averaged) distribution over microstates becomes uniform over the $2^{n-1}$ configurations reachable at each parity class, yielding maximum thermodynamic entropy
 
 $$
-S_{\text{max}} = \ln(2^n) = n \ln 2
+S_{\max} = \ln(2^{n-1}) = n\ln 2 - \ln 2 = n\ln 2 + O(1).
 $$
 
-At full saturation ($S \approx S_{\text{max}}$), the system reaches thermal equilibrium where $\langle k \rangle \approx n/2$, characterized by $O(\sqrt{n})$ equilibrium fluctuations.
+The $O(1)$ correction is a fixed constant independent of $n$ — it reflects the walk's bipartite structure, not a modeling choice — and is negligible relative to the $O(1/\sqrt n)$ fluctuation terms computed below for any $n$ of physical interest.
+
 
 Constant flip rate, vanishing net drift. At every $k$, exactly one flip
 happens every tick: $P(k\to k+1) + P(k\to k-1) = 1$, always. What changes
@@ -140,7 +141,7 @@ topology choice, not evidence favoring it over the rope).
 The full $n$-cube has exactly $n\cdot 2^{n-1}$ edges — this
 is a standard graph-theoretic fact. 
 
-Nothing internal to the bitstring dictates which topology it should be read under
+Nothing internal to the bitstring dictates which topology it should be read under.
 
 
 ## Temporal Resolution & Non-Equilibrium Windows
