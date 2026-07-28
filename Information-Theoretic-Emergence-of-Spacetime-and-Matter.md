@@ -230,4 +230,9 @@ $$
 
 Because matter formation consumes $w$ microscopic bits into $1$ collective entity, the surrounding background spatial resolution contracts by $w - 1$ bits. To an internal observer using these micro-structures as measuring tools, space undergoes a **local metric contraction**, offering a purely information-theoretic foundation for gravity and relativistic spacetime curvature.
 
+---
+
+[&uarr; Up](Home) | [&larr; Previous](Emergence-of-Spacetime) | [Next &rarr;](The-Wavefunction-as-Compression)
+
+*© 2024 The Abstract Universe Project. All rights reserved.*
 
