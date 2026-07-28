@@ -212,13 +212,13 @@ compression in numerical simulation, without any imposed equations of
 motion.
 
 * Inertia. A localized wave packet moving through the spectral
-field maintains its velocity without external forcing. The minimum-$C_s$
+field maintains its velocity without external forcing. The minimum $C_s$
 continuation of a moving packet is the packet continuing to move: any
 deflection increases the spectral cost by introducing new frequency
 components. Resistance to deflection --- inertia --- is the geometric
 consequence of spectral economy.
 
-* Interference. When two wave packets overlap, the minimum-$C_s$
+* Interference. When two wave packets overlap, the minimum $C_s$
 description of the combined state is not the sum of two independent
 descriptions but a single spectral decomposition of the superposition.
 The cross-terms --- interference fringes --- are cheaper to encode than
