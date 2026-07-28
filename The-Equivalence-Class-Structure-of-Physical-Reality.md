@@ -2,7 +2,7 @@
 
 ### Alice as an Equivalence Class
 
-The first thought experiment of Paper I (the optimization argument) establishes
+The first thought experiment of [The Four Axioms](The-Four-Axioms) (the optimization argument) establishes
 a result stronger than substrate independence alone.
 
 Substrate independence says $2+2-4$ holds for both
