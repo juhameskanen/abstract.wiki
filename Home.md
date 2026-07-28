@@ -3,6 +3,7 @@
 ## Content
 
 - [The Four Axioms](The-Four-Axioms)
+- [Blackhole Singularities as Zero Entropy States](Blackhole-Singularities-as-Zero-Entropy-States)
 - [Information-Theoretic-Emergence-of-Spacetime-and-Matter: Statistical Model](Information-Theoretic-Emergence-of-Spacetime-and-Matter)
 - [The Wavefunction as Compression](The-Wavefunction-as-Compression)
 - [Spectral Model](Spectral-Model)
