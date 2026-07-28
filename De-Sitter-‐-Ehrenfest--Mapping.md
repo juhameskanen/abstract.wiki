@@ -67,3 +67,10 @@ Anyway, the solution  collapses two previously separate-looking problems (the *s
 Instead of two different symptoms, we have one clean, falsifiable relation to interrogate: why does the model predict such a tiny effective $H$, and what would have to change (parallelism, effective smaller $n$ during the inflationary regime specifically, a different tick-to-Planck-time mapping) to make $2/n_\text{eff}$ come out at $\sim10^{-7}$ instead of $\sim10^{-122}$?*
 
 
+---
+
+[&uarr; Up](Home) | [&larr; Previous](The-Equivalence-Class-Structure-of-Physical-Reality) | [Next &rarr;](Entropy-and-Emergent-Structures)
+
+*© 2024 The Abstract Universe Project. All rights reserved.*
+
+
