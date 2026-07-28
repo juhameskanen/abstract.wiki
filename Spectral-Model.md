@@ -88,3 +88,11 @@ In this view, particles aren't fundamental objects placed *into* space; they are
 
 cosmic_psi.py --scales 4,16,20 --compositions 1:3,2:14,4:16 --parallel --t_bf_max 2
 
+
+---
+
+[&uarr; Up](Home) | [&larr; Previous](The-Wavefunction-as-Compression) | [Next &rarr;](Spectral-Model)
+
+*© 2024 The Abstract Universe Project. All rights reserved.*
+
+
