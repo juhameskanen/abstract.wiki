@@ -2,11 +2,7 @@
 
 ## Setup
 
-A relaxed system rushing from zero entropy towards full equilibrium inevitably contains sub-regions with similar entropy sweeps. Those sub-sweeps are what one might expect black holes to look like in informational description.
-
-It should demonstrate two essential predictions of standard cosmology:
-- time appears to stop at the event horizon
-- entropy of the event is proportional to its surface area (metric related question)
+A sufficiently large relaxed system transitioning from zero entropy toward full equilibrium inevitably contains sub-regions that undergo similar entropic trajectories. In an informational framework, these localized transitions are precisely what one would expect black holes to look like. The framework should replicate two essential predictions of standard cosmology: first, that time appears to stop at the event horizon when observed from outside; and second, that the entropy of the horizon is strictly proportional to its surface area.
 
 ## Test
 
