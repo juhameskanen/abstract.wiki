@@ -50,7 +50,7 @@ Note: every curve turns over and comes back down near $w=n/2$, even at pr=1. Tha
 
 So: qualified success. This is a genuine, derived (not assumed) demonstration that locality — not any topology, specifically short-range correlation — is what produces area-law-like scaling in $\psi$-layer machinery, exactly as the "geometry should be the cheapest description" principle would predict. 
 
-<img width="1540" height="630" alt="entropy_area_probe" src="https://github.com/user-attachments/assets/4d7b1e3a-65a1-4fa5-8be2-8d0acc687459" />
+<img width="640" alt="entropy_area_probe" src="https://github.com/user-attachments/assets/4d7b1e3a-65a1-4fa5-8be2-8d0acc687459" />
 
 ## N-Independency
 
@@ -74,7 +74,7 @@ Conclusion: the thing that determines area-law vs. volume-law isn't "how large i
 
 The limiting plateau value itself depends on pair_range (0.21 → 0.36 → ~0.42 bits as pr goes 1→3→6). That's not a flaw — it's exactly analogous to how a real area-law coefficient depends on what's propagating across the boundary (species content, UV cutoff analogue). It means pair_range isn't just toggling area-law-vs-not, it's setting the actual entropy-per-boundary-site coefficient — which is a very natural candidate for the thing that would eventually need to equal $1/4$ in Planck units for a genuine Bekenstein–Hawking match, once we have an actual length/area embedding to compare it against.
 
-<img width="910" height="630" alt="finite_size_scan" src="https://github.com/user-attachments/assets/5318e0fe-2c9a-4321-8a58-54dbbc2673f1" />
+<img width="640" alt="finite_size_scan" src="https://github.com/user-attachments/assets/5318e0fe-2c9a-4321-8a58-54dbbc2673f1" />
 
 
 ## Plateau value scaling with pair_range
@@ -96,7 +96,7 @@ Log wins clearly, and it passes a sanity check for free: the fitted intercept is
 
 This is worth taking seriously rather than just noting as "some fit": $S \sim \frac{c}{3}\ln\xi$ (entropy scaling as the log of the correlation length, with the coefficient tied to a "central charge" $c$) is the standard result for entanglement entropy in 1+1D systems approaching a critical point — not something I'm importing, just the shape this data happens to match. If it holds up, pair_range isn't merely "a locality knob," it's playing the role of a correlation length in something that behaves like a 1D critical/near-critical system, and the fitted slope $0.233$ would be the model's analogue of $c/3$.
 
-<img width="910" height="630" alt="plateau_vs_pairrange_denoised" src="https://github.com/user-attachments/assets/541d8f45-f295-49dd-845e-b3d24f43f0b8" />
+<img width="640" alt="plateau_vs_pairrange_denoised" src="https://github.com/user-attachments/assets/541d8f45-f295-49dd-845e-b3d24f43f0b8" />
 
 
 
