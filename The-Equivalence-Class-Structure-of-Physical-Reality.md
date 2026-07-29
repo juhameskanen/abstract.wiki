@@ -78,7 +78,7 @@ from inside.
 
 ---
 
-[&uarr; Up](Home) | [&larr; Previous](Spectral-Model) | [Next &rarr;](De-Sitter-‐-Ehrenfest--Mapping)
+[&uarr; Up](Home) | [&larr; Previous](Area-Law) | [Next &rarr;](De-Sitter-‐-Ehrenfest--Mapping)
 
 *© 2024 The Abstract Universe Project. All rights reserved.*
 
