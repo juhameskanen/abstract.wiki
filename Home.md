@@ -6,6 +6,7 @@
 - [Information-Theoretic-Emergence-of-Spacetime-and-Matter: Statistical Model](Information-Theoretic-Emergence-of-Spacetime-and-Matter)
 - [The Wavefunction as Compression](The-Wavefunction-as-Compression)
 - [Spectral Model](Spectral-Model)
+- [Area Law](Area-Law)
 - [The Equivalence Class Structure of Physical Reality](The-Equivalence-Class-Structure-of-Physical-Reality)
 - [De Sitter - Ehrenfest Mapping](De-Sitter-‐-Ehrenfest--Mapping)
 - [Entropy-and-Emergent-Structures](Entropy-and-Emergent-Structures)
