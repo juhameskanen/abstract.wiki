@@ -31,18 +31,18 @@ It can be [mathematically demonstrated](Entropy-and-Emergent-Structures) that du
 2. **Mid Phase (Rising Entropy):** Random flips inevitably construct structured clusters by sheer statistical typicality. The hump-curve peaks here, yielding maximum structural density.
 3. **Late Phase (Equilibrium/Heat Death):** The system approaches maximum entropy, causing complex microstructures to dissolve back into a uniform, white-noise plateau residual value.
 
-When you subtract this structural hump-curve (which dynamically reduces spacetime resolution via knotting) from a standard relaxed, unguided increasing entropy curve, it naturally yields a **three-fold expansion profile** (characteristic of cosmic inflation, deceleration, and dark energy acceleration). This naturally resolves the cosmological fine-tuning problem.
+When you subtract thes structural hump-curves (which dynamically reduce spacetime resolution via knotting) from a standard relaxed, unguided increasing entropy curve, it naturally yields a **three-fold expansion profile** (characteristic of cosmic inflation, deceleration, and dark energy acceleration) as typical outcome. 
 
 ```
        ▲
        │        /  Relaxed Entropy Curve
        │       /
-Value  │      /     _..---.._   Structural Hump-Curve (Knots)
+Value  │      /     _..---.._   Structural Hump-Curves (Knots)
        │     /    .'         `.
        │    /    /             `-.____
        │   /    /
-       └───┴───────────────────────────►
-         Low Entropy       High Entropy (Equilibrium)
+       └───┴───────────────────────────► (Eherenfest bit-flips)
+         Low Entropy       High Entropy 
 
 ```
 
@@ -55,6 +55,9 @@ So far model is thoroughly metric-agnostic. A 1D chain of knots possesses no nat
 The answer is **Observer Selection** governed by **Algorithmic Information Theory (Solomonoff Induction)**.
 
 The macroscopic observer is defined as a geometry (observational fact). Out of all the mathematically possible ways the underlying chain of knots can be arranged to describe the observer and their environment, the metric that dominates the measure is the one that **compresses best**.
+
+Critically, there is no external process selecting or constructing the observer. The observer is an internal, self-locating, pattern that finds itself from most probable walk. 
+
 
 ### The Spatio-Temporal "MPEG" Codec
 
