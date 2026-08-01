@@ -30,7 +30,9 @@ The system is initially analyzed as a 1+1 dimensional model (one emergent spatia
 
 ### The Mechanics of Spacial Contraction and Time Dilation
 
-Because a knot consists of multiple bits, its formation inherently consumes bits from the string, thereby reducing its total  apparent length, as observed from internal emergent observer. Different sized knots dilate time by different amounts. This derives a natural concept of spatial density and distance. Furthermore, complex microstructures consisting of many bits cannot appear or disappear instantaneously after a single fair bit-flip; they require a sequence of multiple flips to form. This restrictions dilates the temporal resolution observable to a macroscopic entity constructed from these very knots.
+Because a knot consists of multiple bits, its formation inherently consumes bits from the string, thereby reducing its total  apparent length, as observed from internal emergent observer. Furthermore, complex microstructures consisting of many bits cannot appear or disappear instantaneously after a single fair bit-flip; they require a sequence of multiple flips to form. 
+Different sized knots dilate time by different amounts. This derives a natural concept of spatial density and distance. 
+This restrictions dilates the temporal resolution observable to a macroscopic entity constructed from these very knots.
 
 
 
@@ -44,7 +46,7 @@ It can be [mathematically demonstrated](Entropy-and-Emergent-Structures) that du
 2. **Mid Phase (Rising Entropy):** Random flips inevitably construct structured clusters by sheer statistical typicality. The hump-curve peaks here, yielding maximum structural density.
 3. **Late Phase (Equilibrium/Heat Death):** The system approaches maximum entropy, causing complex microstructures to dissolve back into a uniform, white-noise plateau residual value.
 
-When you subtract thes structural hump-curves (which dynamically reduce spacetime resolution via knotting) from a standard relaxed, unguided increasing entropy curve, it naturally yields a **three-fold expansion profile** (characteristic of cosmic inflation, deceleration, and dark energy acceleration) as typical outcome. 
+When you subtract these structural hump-curves (which dynamically reduce spacetime resolution via knotting) from a standard relaxed, unguided increasing entropy curve, it naturally yields a **three-fold expansion profile** (characteristic of cosmic inflation, deceleration, and dark energy acceleration) as typical outcome. 
 
 ```
        ▲
@@ -63,11 +65,13 @@ Value  │      /     _..---.._   Structural Hump-Curves (Knots)
 
 ## 4. The Observer and Geometric Dimensionality
 
-So far model is thoroughly metric-agnostic. A 1D chain of knots possesses no native geometry and can be mapped or interpreted geometrically in nearly infinitely many ways. This raises a fundamental question: *What dictates the topology and the observed dimensionality (3D) of our universe?*
+So far the model is thoroughly metric-agnostic. A 1D chain of knots possesses no native geometry and can be mapped or interpreted geometrically in nearly infinitely many ways. 
+Based on observational evidence, we are not living in an universe with one spatial dimension.
+This raises a fundamental question: *What dictates the topology and the observed dimensionality (3D) of our universe?*
 
 The answer is **Observer Selection** governed by **Algorithmic Information Theory (Solomonoff Induction)**.
 
-The macroscopic observer is defined as a geometry (observational fact). Out of all the mathematically possible ways the underlying chain of knots can be arranged to describe the observer and their environment, the metric that dominates the measure is the one that **compresses best**.
+The macroscopic observer is defined as a geometric structure (observational fact). Out of all the mathematically possible ways the underlying chain of knots can be arranged to describe the observer and their environment, the metric that dominates the measure is the one that compresses best and are hence the most probable ones.
 
 Critically, there is no external process selecting or constructing the observer. The observer is an internal, self-locating, pattern that finds itself from most probable walk. 
 
