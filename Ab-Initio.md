@@ -4,19 +4,20 @@
 
 The universe is fundamentally finite, informational, timeless, and static. Given a state space of $n$ bits, there exist $2^n$ possible configurations. Ontologically, all configurations are entirely equal. Binary system is not fundamental, it it chosen for convenience only.
 
-No physical laws, geometric properties, or native metrics are prescribed at this foundational level. Time is not a fundamental property; rather, it emerges strictly as a random walk through these configurations. To maintain absolute typicality without relying on fine-tuned algorithms, this walk is modeled as a fair bit-flip process (an **Ehrenfest process**) moving through increasing states of entropy.
+No physical laws, geometric properties, or native metrics are prescribed at this foundational level. Time is not a fundamental property; rather, it emerges strictly as a random walk through these configurations. To maintain absolute typicality without relying on fine-tuned algorithms, this walk is modeled as a fair bit-flip process (an **Ehrenfest process**) moving through typically increasing states of entropy.
 
 
 ## 2. The Spacetime Fabric: Chains and Knots
 
 The system is initially analyzed as a 1+1 dimensional model (one emergent spatial dimension and one temporal dimension) whose structure is dictated purely by entropy:
 
-* **The Chain (Spacetime Fabric):** The individual links of the chain represent the minimal units of the spacetime fabric—the raw bits within a bitstring. Spatial dimension is defined as the ordinal sequence of the walk through these chains, with the fundamental minimal temporal resolution being a single bit change between consecutive configurations.
-* **The Knots (Microstructures):** Emergent microstructures within the bitstring manifest as specific substring patterns (e.g., repeating localized sequences). These knots represent the physical building blocks of the universe, including the macroscopic observer and everything the observer is capable of observing.
+* **The Chain (Spatial Fabric):** The raw bitstring behaves like a chain, with each individual bit forming a link. In its baseline state — before any structure has formed — it is simply a flat, undifferentiated line of spacetime fabric.
+* **The Knots (Microstructures):** When a specific substring pattern forms within the bitstring, it ties a "knot" — an emergent microstructure. Because a knot wraps up multiple links to exist, it physically shortens the remaining chain, giving a tangible, derived measure of spatial density and distance. These knots are the physical building blocks of the universe, including the macroscopic observer and everything the observer is capable of observing.
+* **The Temporal Dimension:** Time is not a separate coordinate laid on top of the chain — it is the walk through the chain's configurations. One tick of the fundamental clock is simply the system shifting from one configuration to the next via a single random bit-flip.
 
 ### The Mechanics of Spacial Contraction and Time Dilation
 
-Because a knot consists of multiple bits, its formation inherently consumes bits from the string, thereby reducing its total  apparent length, as observed from internal emergent observer.  This derives a natural concept of spatial density and distance. Furthermore, a complex microstructure consisting of many bits cannot appear or disappear instantaneously after a single fair bit-flip; it requires a sequence of multiple flips to form or alter. This restrictions dilates the temporal resolution observable to a macroscopic entity constructed from these very knots.
+Because a knot consists of multiple bits, its formation inherently consumes bits from the string, thereby reducing its total  apparent length, as observed from internal emergent observer. Different sized knots dilate time by different amounts. This derives a natural concept of spatial density and distance. Furthermore, complex microstructures consisting of many bits cannot appear or disappear instantaneously after a single fair bit-flip; they require a sequence of multiple flips to form. This restrictions dilates the temporal resolution observable to a macroscopic entity constructed from these very knots.
 
 
 
