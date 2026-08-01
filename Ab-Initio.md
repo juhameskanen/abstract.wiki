@@ -2,7 +2,7 @@
 
 ## 1. Foundational Postulates: The Bit State-Space
 
-The universe is fundamentally finite, informational, timeless, and static. Given a state space of $n$ bits, there exist $2^n$ possible configurations. Ontologically, all configurations are entirely equal. Binary system is not fundamental, it it chosen for convenience only.
+As derived in [The Four Axioms](The-Four-Axioms) the universe is fundamentally finite, informational, timeless, and static. Given a state space of $n$ bits, there exist $2^n$ possible configurations. Ontologically, all configurations are entirely equal. Binary system is not fundamental, it it chosen for convenience only.
 
 No physical laws, geometric properties, or native metrics are prescribed at this foundational level. Time is not a fundamental property; rather, it emerges strictly as a random walk through these configurations. To maintain absolute typicality without relying on fine-tuned algorithms, this walk is modeled as a fair bit-flip process (an **Ehrenfest process**) moving through typically increasing states of entropy.
 
