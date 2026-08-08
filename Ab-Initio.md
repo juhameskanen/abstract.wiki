@@ -9,13 +9,17 @@ The universe is the way it is because of a single, inescapable loop of logic:
 
 Surprisingly, you do not see a chaotic flicker of bits where the observer flashes violently into existence and vanishes into random noise. Instead, you see a smooth, coherent, highly compressed reality. You see a universe where you move seamlessly through a continuous, wavy, geometric 3D space.
 
-Why? Because out of all the configurations that contain you, the ones where you smoothly persist—the ones that compress best via a spatio-temporal "MPEG" codec—completely dominate the mathematical measure. We don't just live in a universe; we live in its most compressed description.
+Why? Because out of all the configurations that contain you, the ones where you smoothly persist—the ones with the shortest description. 
+
+What does shortest description imply?  It implies compressed description! Compression allows the minimal description lengths. So we should expect to find ourselves within universe that appears compressed. 
+
+Do we observe that?  Yes, the micro-cosmos waves everywhere, according to complex valued wave function. That is the compression codec. 
 
 
 
 ## 1. Foundational Postulates: The Bit State-Space
 
-As derived in [The Four Axioms](The-Four-Axioms) the universe is fundamentally finite, informational, timeless, and static. Given a state space of $n$ bits, there exist $2^n$ possible configurations. Ontologically, all configurations are entirely equal. Binary system is not fundamental, it it chosen for convenience only.
+As derived in [The Four Axioms](The-Four-Axioms) the universe is fundamentally finite, informational, timeless, and static. Given a state space of $n$ bits, there exist $2^n$ possible configurations. Ontologically, all configurations are entirely equal. Discrete, binary system is not fundamental, it it chosen for convenience only. 
 
 No physical laws, geometric properties, or native metrics are prescribed at this foundational level. Time is not a fundamental property; rather, it emerges strictly as a random walk through these configurations. To maintain absolute typicality without relying on fine-tuned algorithms, this walk is modeled as a fair bit-flip process (an **Ehrenfest process**) moving through typically increasing states of entropy.
 
