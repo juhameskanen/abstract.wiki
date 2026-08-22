@@ -1,4 +1,4 @@
-# Spectral Model
+# Spectral Cosmological Model
 
 ## Introduction
 
