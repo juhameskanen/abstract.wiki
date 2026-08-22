@@ -7,7 +7,7 @@
 - [Information-Theoretic-Emergence-of-Spacetime-and-Matter: Statistical Model](Information-Theoretic-Emergence-of-Spacetime-and-Matter)
 - [The Wavefunction as Compression](The-Wavefunction-as-Compression)
 - [Adaptive-Resolution-Screens-as-Emergent-Curvature](Adaptive-Resolution-Screens-as-Emergent-Curvature)
-- [Spectral Model](Cosmological Model)
+- [Cosmological Model](Spectral-Model)
 - [Area Law](Area-Law)
 - [The Equivalence Class Structure of Physical Reality](The-Equivalence-Class-Structure-of-Physical-Reality)
 - [De Sitter - Ehrenfest Mapping](De-Sitter-‐-Ehrenfest--Mapping)
