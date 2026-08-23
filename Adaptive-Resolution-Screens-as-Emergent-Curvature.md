@@ -80,3 +80,10 @@ from an independent (compression-codec) starting point.
 
 - What's shown is the correct conformal-curvature Poisson equation and its dimension-dependent Green's function — a legitimate, checkable result.
 - This is **not** yet a derivation of the full linearized Einstein equations: no tensor structure, no fixed coupling to $G$, and the time-dilation half of the metric has not been consistently coupled to the same source term. That coupling is the natural next step.
+
+
+---
+
+[&uarr; Up](Home) | [&larr; Previous](Bolzmann-Brain-Problem) | [Next &rarr;](Spectral-Model)
+
+*© 2024 The Abstract Universe Project. All rights reserved.*
