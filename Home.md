@@ -6,6 +6,7 @@
 - [Emergence of Spacetime](Emergence-of-Spacetime)
 - [Information-Theoretic-Emergence-of-Spacetime-and-Matter: Statistical Model](Information-Theoretic-Emergence-of-Spacetime-and-Matter)
 - [The Wavefunction as Compression](The-Wavefunction-as-Compression)
+- [The Bolzmann Brain Problem](The-Bolzmann-Brain-Problem)
 - [Adaptive-Resolution-Screens-as-Emergent-Curvature](Adaptive-Resolution-Screens-as-Emergent-Curvature)
 - [Cosmological Model](Spectral-Model)
 - [Area Law](Area-Law)
