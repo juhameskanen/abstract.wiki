@@ -1,6 +1,8 @@
-# Resolution of the Boltzmann Brain Problem (revised)
+# Resolution of the Boltzmann Brain Problem
 
 ## The Problem
+
+The Boltzmann Brain problem argues that if the universe is an infinite, high-entropy vacuum that randomly produces states through thermal fluctuations, it is exponentially more likely for random fluctuations to spontaneously assemble a single, isolated brain complete with illusory memories of a past that never happened than it is for thermodynamic entropy to decrease enough to form an entire universe full of real long lived observers.
 
 ## The Resolution
 
