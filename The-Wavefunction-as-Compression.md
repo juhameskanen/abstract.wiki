@@ -59,8 +59,7 @@ Consider a rendering engine producing a sphere with intended shading
 intensity $0.85$, on hardware restricted to discrete outputs of $0.8$ or
 $0.9$. The engine employs **dithering**: distributing $0.8$ and $0.9$
 across adjacent pixels with relative frequencies $0.15$ and $0.85$
-respectively, so that the perceived average matches the target. The
-discrete output statistics are determined by the continuous target value.
+respectively, so that the perceived average matches the target.  
 
 A quantum superposition
 
@@ -68,7 +67,7 @@ $$
 |\psi\rangle = \alpha|0.8\rangle + \beta|0.9\rangle
 $$
 
-is the universe's implementation of this same principle. The Born rule
+is the universe's complex-valued implementation of this same principle. The Born rule
 $P = |\alpha|^2$ is the probability rule of an optimally compressed
 continuous description rendered through a discrete measurement apparatus.
 The squaring arises because amplitudes are complex-valued: the
@@ -78,6 +77,7 @@ that mode, which is the squared amplitude.
 The Born rule can be derived from the spectral complexity axioms alone; 
 Born rule is what optimal compression looks like when a continuous description 
 is projected to finite set of information.
+
 
 
 ## Fermions, Bosons and Pauli Exclusion
@@ -139,16 +139,27 @@ and phases of the spectral modes composing $\Psi$:
 
 $$
 C_s(\Psi) = C_{\mathrm{base}} + \sum_{i=1}^{N}
-\left[ C(\phi_i) + C(A_i) + \frac{\omega_i}{\Delta\omega} \right]
+\left[ C(A_i) + (1+\kappa)\,\frac{\omega_i}{\Delta\omega} \right]
 $$
 
 where $C_{\mathrm{base}}$ is the $\mathcal{O}(1)$ cost of the underlying
-trigonometric subroutines, $C(\phi_i)$ is the fixed-width bit cost of
-encoding the phase $\phi_i \in [0, 2\pi)$, $C(A_i)$ is the bit depth
-required to encode amplitude $A_i$, and $\omega_i / \Delta\omega$ is the
-dominant term representing the linear resource cost of tracking mode
-frequency $\omega_i$ relative to the minimum resolution $\Delta\omega$.
-\end{definition}
+trigonometric subroutines, $C(A_i)$ is the bit depth required to encode
+amplitude $A_i$, and $\omega_i/\Delta\omega$ is the linear resource cost of
+resolving mode $i$ at frequency $\omega_i$ relative to the system's minimum
+frequency resolution $\Delta\omega$.
+
+Frequency and phase are Nyquist-bandwidth costs: representing a mode of
+frequency $\omega_i$ requires $O(\omega_i/\Delta\omega)$ samples to avoid
+aliasing, and pinning down its phase to the precision the reference basis
+can actually resolve costs the same order. Because $\Delta\omega$ is already
+set by the system's coherence extent ($\Delta\omega \sim 2\pi/L$) via the
+Fourier uncertainty relation, the phase cost doesn't introduce a new length
+scale — it rescales the coefficient on the term already present. $\kappa$
+is an $\mathcal{O}(1)$ constant carrying the relative weight of
+phase-resolution against frequency-counting cost; there is no a priori
+reason to expect $\kappa=1$, and it should be treated as an open parameter
+of the model, fixed either by an independent argument or by matching to a
+known physical constant (see below).
 
 Three properties of this measure are essential.
 
@@ -159,39 +170,29 @@ computable from the spectral decomposition of any state.
 across neighbouring states. Small perturbations in frequency or amplitude
 produce small changes in complexity.
 
-* Linear frequency scaling. The dominant cost term $\omega_i /
-\Delta\omega$ scales linearly with frequency. This mirrors the physical
-relation $E = \hbar\omega$: energy scales linearly with frequency.
-Under Solomonoff suppression $P \propto 2^{-C_s}$, this linear cost
-produces exponential suppression of high-frequency modes:
+* Linear frequency-and-phase scaling. The dominant cost term
+$(1+\kappa)\,\omega_i/\Delta\omega$ scales linearly with frequency. This
+mirrors the physical relation $E=\hbar\omega$: energy scales linearly with
+frequency. Under Solomonoff suppression $P \propto 2^{-C_s}$, this linear
+cost produces exponential suppression of high-frequency modes:
+
 $$
-P \propto 2^{-\omega/\Delta\omega} = e^{-(\ln 2)\,\omega/\Delta\omega},
+P \propto 2^{-(1+\kappa)\,\omega/\Delta\omega} = e^{-(1+\kappa)(\ln 2)\,\omega/\Delta\omega},
 $$
-which is a Boltzmann distribution with $\beta = \ln 2 / \Delta\omega$.
-The identification $\hbar = \Delta\omega / \ln 2$ connects the minimum
-frequency resolution of the spectral complexity measure to Planck's
-constant. This is not a derivation but a precise identification that
-warrants further investigation.
 
-## Resolution of the Boltzmann Brain Problem
+which is a Boltzmann distribution with $\beta = (1+\kappa)\ln 2 / \Delta\omega$.
 
-Under the Solomonoff prior $P(s) \propto 2^{-L(s)}$ applied to spectral
-complexity, the probability of a configuration is exponentially
-suppressed by its spectral cost. Chaotic, high-entropy configurations ---
-Boltzmann brains, random fluctuations, disordered universes --- have high
-spectral complexity: they require many high-frequency modes with large
-amplitudes to describe. Their probability under $C_s$ is therefore
-exponentially suppressed relative to smooth, law-like, compressible
-configurations.
+The identification
 
-This resolves the Boltzmann brain problem without additional axioms. The
-selection of structured observers is not a fine-tuning accident. It is a
-direct consequence of the measure: smooth, predictable data compresses
-better than chaos, and the spectral complexity measure weights
-configurations by their compressibility. We do not find ourselves in a
-chaotic universe because chaotic universes are exponentially expensive to
-describe.
+$$
+\hbar = \frac{\Delta\omega}{(1+\kappa)\,\ln 2}
+$$
 
+connects the minimum frequency resolution of the spectral complexity
+measure to Planck's constant. As before, this is not a derivation but a
+precise identification that warrants further investigation — now with the
+phase contribution folded into the same suppression rate rather than
+omitted from it.
 
 ## Numerical Results
 
