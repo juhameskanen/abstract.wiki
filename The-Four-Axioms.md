@@ -1,31 +1,20 @@
-## The Axiomatic Foundations of Reality
+# The Axiomatic Foundations of Reality
 
-## Introduction
+## The First Principle 
 
-Starting from four axioms about the physical basis of observer we derive
-that a computer running a simulation and the simulation itself are two
-arrangements of the same information. The geometric description and the computational
-description of a physical process are representationally equivalent.
+I am, and I observe. 
 
-This conclusion, which we call substrate independence,
-has direct consequences for physics. If the two
-descriptions are equivalent, then any property of the physical system must
-appear in its computational proxy, the execution trace. 
-
-
-## The Four Axioms
+## The Four Observational Assumptions as Axioms
 
 ### Axiom 1: Genetic Encoding of Conscious Experience
 
-DNA is the blueprint of a conscious, pain-sensitive human organism. Given
+DNA is the blueprint of life. Given
 DNA $D$ and a suitable physical environment, a conscious human $H$ with
 subjective experience $S$ reliably results:
 
 $$
 A_1: D \;\rightarrow\; H \;\rightarrow\; S.
 $$
-
-This is an empirical claim supported by all available biological evidence.
 
 
 ## Axiom 2: Physical Closure
@@ -38,8 +27,6 @@ $$
 A_2: (H, U) \;\in\; \mathrm{System}(P, D).
 $$
 
-Rejecting this axiom requires positing a non-physical causal influence on
-biological processes, for which no experimental evidence exists.
 
 ## Axiom 3: Computability of Physical Processes (Church-Turing hypothesis)
 
@@ -70,17 +57,17 @@ $$
 A_4: H + S \;\neq\; H.
 $$
 
-Rejecting this axiom commits one to accepting that subjective experience
-is causally inert not affecting the behavior of a human.
+It should be noted that the four axioms presented are based on observations, and as such cannot be proven. 
+However, the observational evidence suggesting they hold is strong. 
 
 
-## Deduction 1: Substrate Independence and Time as an Internal Property}
+## Deduction 1: Substrate Independence and Time as an Internal Property
 
 We present two thought experiments to establish that the universe we observe
 must be ultimately substrate independent and timeless.
 
 
-### The Optimisation Argument
+### The Optimization Argument
 
 Consider a digitized human DNA, and a simulation of it running on a computer.
 If consciousness is produced by human DNA, it must also be produced by an
@@ -125,15 +112,18 @@ laws of $A_2$, contradicting the completeness of that axiom.
 **Conclusion 1.** Consciousness is a property of the information
 structure of the execution trace, not of the process that generates it.
 A static bitstring encoding a conscious observer's state sequence contains
-that observer's conscious experience. Time and subjective experience emerge
+that observer's conscious experience. Subjective experience emerge
 solely from the internal structure of information.
 
-
-**Conclusion 2.**  The optimisation argument yields a family of distinct execution
+**Conclusion 2.**  The optimization argument yields a family of distinct execution
 traces $\{T_1, T_2, \ldots\}$, each encoding the same observer state sequence.
 The observer Alice $E_{\mathrm{int}}$ is not any particular trace but the equivalence
 class $[A] = \{T_i : T_i \sim T_j \iff E_{\mathrm{int}}(T_i) = E_{\mathrm{int}}(T_j)\}$.
 Real-world Alice is one member of this class, not a privileged representative.
+
+**Conclusion 3.** Ultimately the universe is static and timeless. Time is only an internal property of simulated Alice. 
+Time emerge solely from the internal structure of information.
+
 
 
 ### The Multi-threaded Argument
@@ -159,6 +149,39 @@ the internal structure of the information --- the relational order of Alice's
 state sequence --- not its arrangement in any external substrate.
 \end{quote}
 
+
+## Deduction 2: The Cross-Domain Ordering Argument
+
+The optimization and multi-threaded arguments show that consciousness cannot
+depend on runtime or on the contiguity of its physical encoding. A third
+argument shows directly that the relationship between the computer and the
+simulated observer cannot be causal at all, independent of either point.
+
+Consider any single physical event in the computer — one bit-flip— and the 
+corresponding event in Alice's experience: some change in her state. 
+Call the first $e_{\mathrm{real}}$ and the second $e_{\mathrm{virt}}$.
+
+Causation, on any account, requires an orderable relationship between cause
+and effect: $e_{\mathrm{real}}$ must be before, after, or simultaneous with
+$e_{\mathrm{virt}}$. This is weaker than requiring a measurable interval; it
+is the minimum any causal claim needs.
+
+No such ordering is available even in principle. Each domain has its own internal ordering —
+the sequence of physical ticks, the sequence of Alice's experienced states —
+but internal ordering within a domain is not an ordering *between* domains.
+There is no clock common to both domains, and positing
+one would be positing exactly the new physical (or meta-physical) fact
+Axiom 2 excludes.
+
+**Conclusion 4.** A relationship that admits no before, after, or
+simultaneous-with cannot be a causal relationship, regardless of how
+consistently its two sides co-occur. The computer and Alice's experience
+therefore stand in a representational relationship — two arrangements of
+the same information — not a causal one.
+
+
+
+
 ### Substrate Independence
 
 Conclusions 1 and 3 together establish the central result of this paper.
@@ -171,7 +194,6 @@ A computer running a simulation of a conscious observer and the simulation
 itself are two arrangements of the same information. Neither is causally
 prior to the other. Neither is more fundamental. 
 
-
 This is not a claim that all information structures describe consciousness. It is a
 claim that consciousness is determined by information structure rather than
 by substrate. The specific structures that describe consciousness are those satisfying
@@ -180,11 +202,11 @@ DNA-based observer with causally efficacious subjective experience.
 
 ## Proposition: Simulated Consciousness
 
-A simulation $H'$ that is physically and behaviourally indistinguishable
+A simulation $H'$ that is physically and behaviorally indistinguishable
 from a conscious human $H$ must itself instantiate subjective experience.
 
 **Assumption for contradiction.** Suppose $H'$ exists such that
-$H' \equiv H$ (physical and behavioural equivalence) but $S(H') = \emptyset$
+$H' \equiv H$ (physical and behavioral equivalence) but $S(H') = \emptyset$
 (lacks subjective experience):
 
 $$
@@ -200,7 +222,7 @@ $$
 \mathrm{Behaviour}(H) = f(\mathrm{Inputs},\, S).
 $$
 
-**Contradiction.** If the behaviours are identical despite the
+**Contradiction.** If the behaviors are identical despite the
 difference in $S$, then $S$ is not a necessary input to $f$. Subjective
 experience is causally inert.
 
