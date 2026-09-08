@@ -6,10 +6,12 @@ I am, and I observe.
 
 ## The Four Observational Assumptions as Axioms
 
+The four presented axioms are based on observations, and as such cannot be proven. 
+However, the observational evidence suggesting they hold is strong. 
+
 ### Axiom 1: Genetic Encoding of Conscious Experience
 
-DNA is the blueprint of life. Given
-DNA $D$ and a suitable physical environment, a conscious human $H$ with
+Given DNA $D$ and a suitable physical environment, a conscious human $H$ with
 subjective experience $S$ reliably results:
 
 $$
@@ -21,7 +23,7 @@ $$
 
 The human organism $H$ and its environment $U$ are composed entirely of
 ordinary physical matter governed by physical laws $P$. No non-physical
-process plays any role:
+process plays any role in the operation of the DNA:
 
 $$
 A_2: (H, U) \;\in\; \mathrm{System}(P, D).
@@ -57,8 +59,6 @@ $$
 A_4: H + S \;\neq\; H.
 $$
 
-It should be noted that the four axioms presented are based on observations, and as such cannot be proven. 
-However, the observational evidence suggesting they hold is strong. 
 
 
 ## Deduction 1: Substrate Independence and Time as an Internal Property
@@ -112,7 +112,7 @@ laws of $A_2$, contradicting the completeness of that axiom.
 **Conclusion 1.** Consciousness is a property of the information
 structure of the execution trace, not of the process that generates it.
 A static bitstring encoding a conscious observer's state sequence contains
-that observer's conscious experience. Subjective experience emerge
+that observer's conscious experience. Subjective experience and time emerge
 solely from the internal structure of information.
 
 **Conclusion 2.**  The optimization argument yields a family of distinct execution
@@ -120,9 +120,6 @@ traces $\{T_1, T_2, \ldots\}$, each encoding the same observer state sequence.
 The observer Alice $E_{\mathrm{int}}$ is not any particular trace but the equivalence
 class $[A] = \{T_i : T_i \sim T_j \iff E_{\mathrm{int}}(T_i) = E_{\mathrm{int}}(T_j)\}$.
 Real-world Alice is one member of this class, not a privileged representative.
-
-**Conclusion 3.** Ultimately the universe is static and timeless. Time is only an internal property of simulated Alice. 
-Time emerge solely from the internal structure of information.
 
 
 
@@ -147,18 +144,15 @@ contradicting the completeness of $A_2$.
 or density of its encoding in any external execution trace. What matters is
 the internal structure of the information --- the relational order of Alice's
 state sequence --- not its arrangement in any external substrate.
-\end{quote}
+
 
 
 ## Deduction 2: The Cross-Domain Ordering Argument
 
-The optimization and multi-threaded arguments show that consciousness cannot
-depend on runtime or on the contiguity of its physical encoding. A third
-argument shows directly that the relationship between the computer and the
-simulated observer cannot be causal at all, independent of either point.
-
-Consider any single physical event in the computer — one bit-flip— and the 
-corresponding event in Alice's experience: some change in her state. 
+Consider a computer running DNA simulation of Alice. If the software program consisting
+of vast number of CPU instructions describe Alice, then what does a one minimal CPU 
+instruction define?  Consider one such discrete change in the state of the computer. 
+That should map to corresponding change in the virtual Alice.  
 Call the first $e_{\mathrm{real}}$ and the second $e_{\mathrm{virt}}$.
 
 Causation, on any account, requires an orderable relationship between cause
@@ -178,7 +172,6 @@ simultaneous-with cannot be a causal relationship, regardless of how
 consistently its two sides co-occur. The computer and Alice's experience
 therefore stand in a representational relationship — two arrangements of
 the same information — not a causal one.
-
 
 
 
