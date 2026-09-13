@@ -109,7 +109,7 @@ a threshold property of information processing not derivable from $A_1$
 through $A_4$. Its existence would constitute an addition to the physical
 laws of $A_2$, contradicting the completeness of that axiom.
 
-**Conclusion 1.** Consciousness is a property of the information
+**Conclusion 1.** Consciousness is an emergent property of the information
 structure of the execution trace, not of the process that generates it.
 A static bitstring encoding a conscious observer's state sequence contains
 that observer's conscious experience. Subjective experience and time emerge
@@ -121,6 +121,33 @@ The observer Alice $E_{\mathrm{int}}$ is not any particular trace but the equiva
 class $[A] = \{T_i : T_i \sim T_j \iff E_{\mathrm{int}}(T_i) = E_{\mathrm{int}}(T_j)\}$.
 Real-world Alice is one member of this class, not a privileged representative.
 
+
+## The Cross-Domain Ordering Argument
+
+Consider a computer running DNA simulation of Alice. If the software program consisting
+of vast number of CPU instructions producing the execution trace that describe Alice, 
+then what does a one minimal CPU instruction causing one bit to flip define?  
+Consider one such discrete change in the state of the computer. 
+That should map to corresponding change in the virtual Alice.  
+Call the first $e_{\mathrm{real}}$ and the second $e_{\mathrm{virt}}$.
+
+Causation, on any account, requires an orderable relationship between cause
+and effect: $e_{\mathrm{real}}$ must be before, after, or simultaneous with
+$e_{\mathrm{virt}}$. This is weaker than requiring a measurable interval; it
+is the minimum any causal claim needs.
+
+No such ordering is available even in principle. Each domain has its own internal ordering —
+the sequence of physical ticks, the sequence of Alice's experienced states —
+but internal ordering within a domain is not an ordering *between* domains.
+There is no clock common to both domains, and positing
+one would be positing exactly the new physical (or meta-physical) fact
+Axiom 2 excludes.
+
+**Conclusion 3.** A relationship that admits no before, after, or
+simultaneous-with cannot be a causal relationship, regardless of how
+consistently its two sides co-occur. The computer and Alice's experience
+therefore stand in a representational relationship — two arrangements of
+the same information — not a causal one.
 
 
 ### The Multi-threaded Argument
@@ -140,44 +167,18 @@ or thread-density threshold required for consciousness. This threshold is
 again a new physical constant not derivable from $A_1$ through $A_4$,
 contradicting the completeness of $A_2$.
 
-**Conclusion 3.** Conscious experience cannot depend on the contiguity
-or density of its encoding in any external execution trace. What matters is
-the internal structure of the information --- the relational order of Alice's
-state sequence --- not its arrangement in any external substrate.
+**Conclusion 4.** Conscious experience cannot depend on the contiguity, order
+or density of its encoding in any external execution trace. A bitstring of length $n$ can be 
+arranged in $2^n$ ways. A sub-set of those describe relational order of Alice's
+state sequence. What appears as a random bistring (execution trace of Alices DNA simulation) 
+to external observer, appears as conscious experience to emergent simulated Alice. 
 
-
-
-## Deduction 2: The Cross-Domain Ordering Argument
-
-Consider a computer running DNA simulation of Alice. If the software program consisting
-of vast number of CPU instructions describe Alice, then what does a one minimal CPU 
-instruction define?  Consider one such discrete change in the state of the computer. 
-That should map to corresponding change in the virtual Alice.  
-Call the first $e_{\mathrm{real}}$ and the second $e_{\mathrm{virt}}$.
-
-Causation, on any account, requires an orderable relationship between cause
-and effect: $e_{\mathrm{real}}$ must be before, after, or simultaneous with
-$e_{\mathrm{virt}}$. This is weaker than requiring a measurable interval; it
-is the minimum any causal claim needs.
-
-No such ordering is available even in principle. Each domain has its own internal ordering —
-the sequence of physical ticks, the sequence of Alice's experienced states —
-but internal ordering within a domain is not an ordering *between* domains.
-There is no clock common to both domains, and positing
-one would be positing exactly the new physical (or meta-physical) fact
-Axiom 2 excludes.
-
-**Conclusion 4.** A relationship that admits no before, after, or
-simultaneous-with cannot be a causal relationship, regardless of how
-consistently its two sides co-occur. The computer and Alice's experience
-therefore stand in a representational relationship — two arrangements of
-the same information — not a causal one.
 
 
 
 ### Substrate Independence
 
-Conclusions 1 and 3 together establish the central result of this paper.
+Conclusions 1 -4 together establish the central result of this paper.
 
 **Substrate Independence.** Consciousness is a property described by certain
 finite information structures. The physical substrate in which such a
@@ -187,11 +188,6 @@ A computer running a simulation of a conscious observer and the simulation
 itself are two arrangements of the same information. Neither is causally
 prior to the other. Neither is more fundamental. 
 
-This is not a claim that all information structures describe consciousness. It is a
-claim that consciousness is determined by information structure rather than
-by substrate. The specific structures that describe consciousness are those satisfying
-$A_1$ through $A_4$: structures that encode the state sequence of a
-DNA-based observer with causally efficacious subjective experience.
 
 ## Proposition: Simulated Consciousness
 
@@ -295,11 +291,7 @@ quantum computers by the same derivation as for classical ones.
 The substrate independence established in this paper has an immediate and
 non-trivial consequence for the study of physical phenomena.
 
-If a computer running a simulation of a physical system and the physical
-system itself are two arrangements of the same information, then every
-property of the physical system must be reflected in the execution trace of
-its simulation. We may not understand all the features of the universe
-because we are looking it from inside. But we understand computers.
+Because a physical system and its computational simulation represent equivalent configurations of information, the execution trace of the simulation necessarily preserves the properties of the physical system. Consequently, despite our internal vantage point within the universe, analyzing physical phenomena through a computational framework allows us to study reality as an information processing system.
 
 
 ## Conclusion
@@ -308,7 +300,7 @@ We have established four axioms and derived from them the following results.
 
 * **Time as Internal Ordinal.** Time is not a fundamental external
 parameter but an internal ordering relation emergent from the observer's
-information structure. The universe, at the level of the totality, is static.
+information structure. The universe, at the level of the totality, is static and timeless.
 What observers experience as the flow of time is the traversal of an
 internally ordered sequence of states encoded in a static information
 structure.
@@ -323,6 +315,9 @@ a structure is instantiated does not determine whether it is conscious. A
 computer running a simulation of a conscious observer and the simulation
 itself are two arrangements of the same information, with neither causally
 prior to the other.
+
+
+**Representational Relationship.** A physical computer running a DNA simulation and the simulated conscious agent itself stand in a relation of informational equivalence rather than causation. The physical computer does not generate the simulated agent; rather, its execution trace merely traces a representation of a pre-existing informational structure for external observers. The simulated entity exists independently of execution.
 
 * **Simulated Conscious Observer.** A simulation physically and
 behaviourally indistinguishable from a conscious observer must itself
