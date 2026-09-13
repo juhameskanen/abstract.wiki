@@ -63,8 +63,8 @@ $$
 
 ## Deduction 1: Substrate Independence and Time as an Internal Property
 
-We present two thought experiments to establish that the universe we observe
-must be ultimately substrate independent and timeless.
+Under the framework of Axioms 1–4, we formulate two thought experiments to prove that physical reality is inherently timeless and substrate-independent. Furthermore, we establish that the internal observer $E_{\mathrm{int}}$ corresponds to an equivalence class $[A] = \{T_i : T_i \sim T_j \iff E_{\mathrm{int}}(T_i) = E_{\mathrm{int}}(T_j)\}$ over a family of execution traces, rather than a single privileged representative.
+
 
 
 ### The Optimization Argument
