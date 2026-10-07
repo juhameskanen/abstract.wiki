@@ -1,12 +1,8 @@
 # De Sitter - Ehrenfest  Mapping
 
-## The Problem
-
 Given $n$ bits, $2^n$ configurations, sorted in increasing entropy order describes typical relaxed entropy driven process rushing from zero entropy towards full equilibrium. 
 
 Entropy $S(\tau) = H_2(p(\tau))$ is bounded — it goes from $0$ to $1$ bit as $\tau \to \infty$. Therefore, entropy itself cannot be made to match an unbounded scale factor of De Sitter by any relabeling of time. Bounded and unbounded functions just can't be reconciled that way, no matter what substitution one uses.
-
-## The Solution
 
 But $p(\tau)$ itself has a different, exact algebraic structure in it. Since $1-2p(\tau) = e^{-2\tau}$ exactly, its reciprocal is
 
@@ -20,12 +16,9 @@ $$
 \frac{1}{1-2p(\tau)} = e^{Ht} = a(t)
 $$
 
-exactly — an exact algebraic match to the de Sitter scale factor, not an asymptotic or qualitative one, and with no boundedness contradiction at all, because this particular quantity isn't bounded.
+exactly — an exact algebraic match to the de Sitter scale factor.
 
-So let's not compare $a(t)$ to entropy at all; we compare it to $1/(1-2p(\tau))$, a different, unbounded transform of the same underlying variable $p$! 
-
-
-We defined $\tau = t_\text{raw}/n$ specifically to remove the size-dependence from the mean-field ODE. That rescaling is exactly why $p(\tau)$ has that clean, $n$-independent closed form — but it also means $\tau$ reaching a modest value (like 30) doesn't mean only 30 *actual* bit-flip events have happened. It means $30n$ have.
+We defined $\tau = t_\text{raw}/n$ specifically to remove the size-dependence from the mean-field ODE. That rescaling is why $p(\tau)$ has that clean, $n$-independent closed form — but it also means $\tau$ reaching a modest value (like 30) doesn't mean only 30 *actual* bit-flip events have happened. It means $30n$ have.
 
 So when we identify $\tau = \frac{H}{2}t_\text{phys}$ (needed for the exact match to $a(t)=e^{Ht}$) and also $\tau = t_\text{raw}/n$ (its definition), combining these forces:
 
@@ -33,7 +26,6 @@ $$
 H = \frac{2}{n}
 $$
 
-That's a clean, testable prediction.
 
 ## Conclusions
 
