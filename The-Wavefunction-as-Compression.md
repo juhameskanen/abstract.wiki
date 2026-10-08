@@ -227,6 +227,20 @@ two separate packets because they share spectral modes. Interference
 emerges as the compression-optimal description of overlapping structures.
 
 
+## Why Waves?
+
+JPEG, MPEG, audio codecs, use of Fourier and other numerous real world applications are a large, working existence proof that spectral bases are what compression picks for natural data. We don't need to re-derive it, we can cite it as evidence.
+
+Natural signals have approximately translation-invariant statistics (neighbouring pixels and samples correlate), and the transform that compacts that structure into a few coefficients is the Fourier-type basis. The Karhunen-Loève transform, which is the optimal decorrelating basis, approaches the DCT for highly correlated stationary sources. So the codecs are using waves because that is what minimizes description length for that kind of data.
+
+Two caveats:
+
+It is not always sinusoids. JPEG2000 uses wavelets, and the best basis depends on the data's structure. That supports our point that the basis is selected by what the observer's data looks like. 
+
+Real versus complex. Video codecs use real coefficients with no interference between them. They show that spectral compression is natural and cheap, but they say nothing about why the micro-cosmos has complex amplitudes and Born-rule probabilities. That narrower question is the part that still needs its own argument. Why complex?
+
+
+
 ---
 
 [&uarr; Up](Home) | [&larr; Previous](Information-Theoretic-Emergence-of-Spacetime-and-Matter) | [Next &rarr;](Spectral-Model)
