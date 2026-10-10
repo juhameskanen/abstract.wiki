@@ -243,7 +243,7 @@ Real versus complex. Video codecs use real coefficients with no interference bet
 
 ---
 
-[&uarr; Up](Home) | [&larr; Previous](Information-Theoretic-Emergence-of-Spacetime-and-Matter) | [Next &rarr;](Spectral-Model)
+[&uarr; Up](Home) | [&larr; Previous](Information-Theoretic-Emergence-of-Spacetime-and-Matter) | [Next &rarr;](The-Observer-Wavefunction)
 
 *© 2024 The Abstract Universe Project. All rights reserved.*
 
