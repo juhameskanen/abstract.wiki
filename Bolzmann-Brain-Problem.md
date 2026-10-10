@@ -25,7 +25,8 @@ wavefunctions, with the ordinal index playing the role internal to the
 observer that "time" plays externally. Under that decomposition, a
 "long-lived observer with a real history" and a "momentary observer with
 false memories" are not two different kinds of thing — they're two
-descriptions of the same kind of object, a sequence of partial states, differing only in whether continuing the sequence stays cheap.
+descriptions of the same kind of object, a sequence of partial states, 
+differing only in whether continuing the sequence stays cheap.
 
 This last point is where the actual content of the resolution lives.
 *Any* configuration admits such a decomposition — that fact alone cannot
