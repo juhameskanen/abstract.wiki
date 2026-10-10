@@ -68,3 +68,12 @@ The measure is taken over whole histories, not individual frames.
 - All resolution-dependent quantities are conditional on the observer filter.
 
 - The spectral codec is an empirical input, supported by observation.
+
+
+
+---
+
+[&uarr; Up](Home) | [&larr; Previous](The-Wavefunction-as-Compression) | [Next &rarr;](Spectral-Model)
+
+*© 2024 The Abstract Universe Project. All rights reserved.*
+
