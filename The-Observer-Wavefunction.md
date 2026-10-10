@@ -48,14 +48,27 @@ the inside.
 
 ## Why the History Ends
 
-Alice's description grows as she accumulates memory. Early on, accumulated
-structure makes later frames cheap, so $\Delta m_t$ falls. If incompressible
-content accumulates faster than the model can absorb it, $\Delta m_t$
-eventually rises, with higher-frequency content costing more bits. Past some
-point no continuation retains appreciable measure, and the history ends.
+The frames $\psi_t$ are not equally complex. Early frames are simple, with
+few active modes. Along the walk, the number of modes $M(t)$ in $\psi_t$
+increases, and so does the spectral cost
+
+$$
+  C(\psi_t) \;=\; \sum_{k=1}^{M(t)} \bigl( b_{\omega_k} + b_{\phi_k} \bigr),
+$$
+
+where $b_{\omega_k}$ and $b_{\phi_k}$ are the bits needed to specify the
+frequency and phase of mode $k$ at the resolution required by the observer
+filter. Higher frequencies cost more bits, so the cost grows faster than
+the mode count alone.
+
+Early on, the modes already present predict the next frame well, so
+extending the walk by one frame is cheap. As $M(t)$ grows and the added
+modes become less predictable from the existing ones, each extension costs
+more, and the relative weight $2^{-\Delta m_t}$ of continuing falls. Past
+some point no continuation retains appreciable measure and the walk ends.
 Death is then a statistical event: the exhaustion of observer-compatible
-continuations. This also gives a finite $n$ without further assumption,
-since $n$ is the length of Alice's complete description.
+continuations. Since $n$ is the length of the complete description, this
+also gives a finite $n$ without further assumption.
 
 ## Assumptions
 
