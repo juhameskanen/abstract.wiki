@@ -1,6 +1,6 @@
 # Content
 
-- [Ontology](What Fundamentally Exist)
+- [Ongology](Ongoloty)
 - [The Four Axioms](The-Four-Axioms)
 - [Ab Initio](Ab-Initio)
 - [Blackhole Singularities as Zero Entropy States](Blackhole-Singularities-as-Zero-Entropy-States)
