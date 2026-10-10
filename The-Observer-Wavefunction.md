@@ -73,7 +73,7 @@ The measure is taken over whole histories, not individual frames.
 
 ---
 
-[&uarr; Up](Home) | [&larr; Previous](The-Wavefunction-as-Compression) | [Next &rarr;](Spectral-Model)
+[&uarr; Up](Home) | [&larr; Previous](The-Wavefunction-as-Compression) | [Next &rarr;](Bolzmann-Brain-Problem)
 
 *© 2024 The Abstract Universe Project. All rights reserved.*
 
