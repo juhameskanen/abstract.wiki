@@ -341,6 +341,6 @@ indistinguishable DNA simulation that lacks subjective experience.
 
 ---
 
-[&uarr; Up](Home) | [Next &rarr;](Ab-Initio)
+[&uarr; Up](Home) | [&larr; Previous](Ontology) | [Next &rarr;](Ab-Initio)
 
 *© 2024 The Abstract Universe Project. All rights reserved.*
