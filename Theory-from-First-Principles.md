@@ -1,8 +1,9 @@
 # An Observer-Centric, Metric-Agnostic Universe from Spectral Compression
 
-## 1. Foundational Postulates: The Bit State-Space
 
-The universe is fundamentally finite, informational, timeless, and static. Given a state space of $n$ bits, there exist $2^n$ possible configurations. Ontologically, all configurations are entirely equal. Binary system is not fundamental, it it chosen for convenience only.
+## 1. Foundational Postulates: The State-Space
+
+Based on observational evidence the universe web observe is  finite, informational, timeless, and static. Given a state space of $n$ bits, there exist $2^n$ possible configurations. Ontologically, all configurations are entirely equal. Binary system is not fundamental, it it chosen for convenience only.
 
 No physical laws, geometric properties, or native metrics are prescribed at this foundational level. Time is not a fundamental property; rather, it emerges strictly as a random walk through these configurations. To maintain absolute typicality without relying on fine-tuned algorithms, this walk is modeled as a fair bit-flip process (an **Ehrenfest process**) moving through increasing states of entropy.
 
