@@ -13,11 +13,11 @@ Why? Because out of all the configurations that contain you, the ones where you 
 
 What does shortest description imply?  It implies compressed description! Compression allows the minimal description lengths. So we should expect to find ourselves within universe that appears compressed. 
 
-Do we observe that?  Yes, the micro-cosmos waves everywhere, according to complex valued wave function. That is the compression codec. 
+Do we observe that?  Yes, the micro-cosmos waves everywhere, according to complex valued wave function. We are observing spectrally compressed structure. 
 
 
 
-## 1. Foundational Postulates: The Bit State-Space
+## 1. Foundational Postulates: The State-Space
 
 As derived in [The Four Axioms](The-Four-Axioms) the universe is fundamentally finite, informational, timeless, and static. Given a state space of $n$ bits, there exist $2^n$ possible configurations. Ontologically, all configurations are entirely equal. Discrete, binary system is not fundamental, it it chosen for convenience only. 
 
