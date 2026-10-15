@@ -4,6 +4,9 @@
 
 I am, and I observe. 
 
+I cannot define consciousness, but my genome seems to encode the instructions to generate it.
+
+
 ## The Four Observational Assumptions as Axioms
 
 The four presented axioms are based on observations, and as such cannot be proven. 
@@ -19,7 +22,7 @@ A_1: D \;\rightarrow\; H \;\rightarrow\; S.
 $$
 
 
-## Axiom 2: Physical Closure
+### Axiom 2: Physical Closure
 
 The human organism $H$ and its environment $U$ are composed entirely of
 ordinary physical matter governed by physical laws $P$. No non-physical
@@ -30,7 +33,7 @@ A_2: (H, U) \;\in\; \mathrm{System}(P, D).
 $$
 
 
-## Axiom 3: Computability of Physical Processes (Church-Turing hypothesis)
+### Axiom 3: Computability of Physical Processes (Church-Turing hypothesis)
 
 The physical processes underlying DNA and the human organism fall within the
 computable. A sufficiently powerful computing system can, in principle,
@@ -49,7 +52,7 @@ property in DNA that requires infinite precision,
 for which no evidence exists. Also, we require only precision sufficient to make
 biological processes to run duplicate the structure of human. 
 
-## Axiom 4: Causal Efficacy of Subjective Experience
+### Axiom 4: Causal Efficacy of Subjective Experience
 
 Subjective experience is not epiphenomenal. A human with subjective
 experience $S$ (for example, pain) behaves differently than the same human
