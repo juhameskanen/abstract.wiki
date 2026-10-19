@@ -2,9 +2,7 @@
 
 ## The First Principle 
 
-I am, and I observe. 
-
-I cannot define consciousness, but my genome seems to encode the instructions to generate it.
+I am, and I observe. I cannot define consciousness, but my genome seems to encode the instructions to generate it.
 
 
 ## The Four Observational Assumptions as Axioms
@@ -33,7 +31,7 @@ A_2: (H, U) \;\in\; \mathrm{System}(P, D).
 $$
 
 
-### Axiom 3: Computability of Physical Processes (Church-Turing hypothesis)
+### Axiom 3: Computability of Physical Processes (weak Church-Turing hypothesis)
 
 The physical processes underlying DNA and the human organism fall within the
 computable. A sufficiently powerful computing system can, in principle,
@@ -67,7 +65,6 @@ $$
 ## Deduction 1: Substrate Independence and Time as an Internal Property
 
 Under the framework of Axioms 1–4, we formulate two thought experiments to prove that physical reality is inherently timeless and substrate-independent. Furthermore, we establish that the internal observer $E_{\mathrm{int}}$ corresponds to an equivalence class $[A] = \{T_i : T_i \sim T_j \iff E_{\mathrm{int}}(T_i) = E_{\mathrm{int}}(T_j)\}$ over a family of execution traces, rather than a single privileged representative.
-
 
 
 ### The Optimization Argument
