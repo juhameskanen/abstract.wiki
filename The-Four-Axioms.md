@@ -172,7 +172,7 @@ Axiom 2 excludes.
 
 One can create a computer as a mechanical device, made of say wooden parts. Consider
 a wooden computer made of $2^80$ transistors made of wooden spheres and ports, running DNA simulation of Alice. 
-If such a huge number of moving parts would "create" simulated universe in which simulated Alice feels pain, then what would one moving wooden part create? Physics cannot describe such a $e_{\mathrm{real}}$ \rightarrow $e_{\mathrm{virt}}$. action more than one can turn an abstract number one into a real particle. Such a causal action would be directly in contradiction with the axiom 2 - that the operation of DNA is based on physical processes only.  
+If such a huge number of moving parts would "create" simulated universe in which simulated Alice feels pain, then what would one moving wooden part create? Physics cannot describe such a $e_{\mathrm{real}} \rightarrow e_{\mathrm{virt}}$. action more than one can turn an abstract number one into a real particle. Such a causal action would be directly in contradiction with the axiom 2 - that the operation of DNA is based on physical processes only.  
 
 **Conclusion 3.** A relationship that admits no before, after, or
 simultaneous-with cannot be a causal relationship, regardless of how
