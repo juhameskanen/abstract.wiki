@@ -125,34 +125,6 @@ class $[A] = \{T_i : T_i \sim T_j \iff E_{\mathrm{int}}(T_i) = E_{\mathrm{int}}(
 Real-world Alice is one member of this class, not a privileged representative.
 
 
-## The Cross-Domain Ordering Argument
-
-Consider a computer running DNA simulation of Alice. If the software program consisting
-of vast number of CPU instructions producing the execution trace that describe Alice, 
-then what does a one minimal CPU instruction causing one bit to flip define?  
-Consider one such discrete change in the state of the computer. 
-That should map to corresponding change in the virtual Alice.  
-Call the first $e_{\mathrm{real}}$ and the second $e_{\mathrm{virt}}$.
-
-Causation, on any account, requires an orderable relationship between cause
-and effect: $e_{\mathrm{real}}$ must be before, after, or simultaneous with
-$e_{\mathrm{virt}}$. This is weaker than requiring a measurable interval; it
-is the minimum any causal claim needs.
-
-No such ordering is available even in principle. Each domain has its own internal ordering —
-the sequence of physical ticks, the sequence of Alice's experienced states —
-but internal ordering within a domain is not an ordering *between* domains.
-There is no clock common to both domains, and positing
-one would be positing exactly the new physical (or meta-physical) fact
-Axiom 2 excludes.
-
-**Conclusion 3.** A relationship that admits no before, after, or
-simultaneous-with cannot be a causal relationship, regardless of how
-consistently its two sides co-occur. The computer and Alice's experience
-therefore stand in a representational relationship — two arrangements of
-the same information — not a causal one.
-
-
 ### The Multi-threaded Argument
 
 Consider a multi-threaded computer running two DNA simulations concurrently:
@@ -177,19 +149,43 @@ state sequence. What appears as a random bistring (execution trace of Alices DNA
 to external observer, appears as conscious experience to emergent simulated Alice. 
 
 
+## The Cross-Domain Ordering Argument
+
+Consider a computer running DNA simulation of Alice. If the software program consisting
+of vast number of CPU instructions producing the execution trace that describe Alice, 
+then what does a one minimal CPU instruction causing one bit to flip define?  
+Consider one such discrete change in the state of the computer. 
+That should map to corresponding change in the virtual Alice.  
+Call the first $e_{\mathrm{real}}$ and the second $e_{\mathrm{virt}}$.
+
+Causation, on any account, requires an orderable relationship between cause
+and effect: $e_{\mathrm{real}}$ must be before, after, or simultaneous with
+$e_{\mathrm{virt}}$. This is weaker than requiring a measurable interval; it
+is the minimum any causal claim needs.
+
+No such ordering is available even in principle. Each domain has its own internal ordering —
+the sequence of physical ticks, the sequence of Alice's experienced states —
+but internal ordering within a domain is not an ordering *between* domains.
+There is no clock common to both domains, and positing
+one would be positing exactly the new physical (or meta-physical) fact
+Axiom 2 excludes.
+
+One can create a computer as a mechanical device, made of say wooden parts. Consider
+a wooden computer made of $2^80$ transistors made of wooden spheres and ports, running DNA simulation of Alice. 
+If such a huge number of moving parts would "create" simulated universe in which simulated Alice feels pain, then what would one moving wooden part create? Physics cannot describe such a $e_{\mathrm{real}}$ \rightarrow $e_{\mathrm{virt}}$. action more than one can turn an abstract number one into a real particle. Such a causal action would be directly in contradiction with the axiom 2 - that the operation of DNA is based on physical processes only.  
+
+**Conclusion 3.** A relationship that admits no before, after, or
+simultaneous-with cannot be a causal relationship, regardless of how
+consistently its two sides co-occur. The computer and Alice's experience
+therefore stand in a representational relationship — two arrangements of
+the same information — not a causal one.
 
 
 ### Substrate Independence
 
-Conclusions 1 -4 together establish the central result of this paper.
+These conclusions together establish the central result of this paper.
 
-**Substrate Independence.** Consciousness is a property described by certain
-finite information structures. The physical substrate in which such a
-structure is instantiated --- silicon, neurons, magnetic domains, or static
-bitstring --- does not determine whether the structure describes consciousness.
-A computer running a simulation of a conscious observer and the simulation
-itself are two arrangements of the same information. Neither is causally
-prior to the other. Neither is more fundamental. 
+**Substrate Independence**. Consciousness is a property described by certain finite information structures. The physical substrate with which such a structure is described—silicon, neurons, magnetic domains, or a static bitstring—does not determine whether the structure describes consciousness. A computer running a simulation of a conscious observer and the simulation itself are two arrangements of the same information. Neither is causally prior to the other; neither is more fundamental.Any finite bitstring of length $n$ can be arranged in $2^n$ ways. In addition to the two arrangements mentioned above, there exist $2^n$ sides of the same coin. The vast majority of these presumably describe no conscious Alice, just noise.
 
 
 ## Proposition: Simulated Consciousness
@@ -270,13 +266,14 @@ of quantum coherence in biological systems.
 
 ## Observer Equivalence Classes
 
-From the optimization thought experiment it follows that different implementations (execution traces) 
-implement identical simulation (Alice).  Individual bit-patterns are not significant - Alice is an equivalence 
+Information cannot be created. Running computers do not create new information.
+
+From the optimization thought experiment it follows that different implementations (e.g. differently optimized execution traces) 
+implement identical simulation (Alice).  It does not matter whether one computes $2^3$ or $2+2+2$. Despite the different execution trace (bit arrangement), the result is the same number of $6$. Individual bit-patterns are not significant - Alice is an equivalence 
 class in that many different bit patterns describe the same Alice. 
 
-Because there is no causal relationship but representational, running a DNA simulation multiple times does not create multiple 
-instances of Alice; rather, it traces out (discovers) different representations of the same "Alice" 
-equivalence class. Computers do not create new information.
+Algorithms are timeless abstract structures. When one "runs" a simulation twice, one aren't manufacturing new consciousness ex nihilo; you are merely querying or pointing to an abstract mathematical object, just as reciting the digits of Pi twice doesn't create new numbers, but simply retraces a pre-existing path.
+
 
 
 ## Quantum Computation
