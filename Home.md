@@ -6,6 +6,7 @@
 - [From Causal to Representational Relationship](From-Causal-to-Representational-Relationship)
 - [Substrate Independence](Substrate-Independence)
 - [Equivalence Classes](Equivalence-Classes)
+- [Self-Interpretive Information Principle (SIIP)](Self-Interpretive-Information-Principle)
 - [Ab Initio](Ab-Initio)
 - [Blackhole Singularities as Zero Entropy States](Blackhole-Singularities-as-Zero-Entropy-States)
 - [Emergence of Spacetime](Emergence-of-Spacetime)
