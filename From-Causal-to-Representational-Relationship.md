@@ -1,64 +1,57 @@
 # Representational Relationship
 
-## The Problem with Causality
+## Causality
 
-The idea that static data, such as a long sequence of bits, can
-contain emergent conscious observers runs counter to common sense. One might think that virtual
-universes only come into existence when a simulation is actively executed—that the computer
+One might assume that the relationship between a simulation computer and the simulated universe (Alice living in expanding universe) is causal.  Virtual universes only come into existence when a simulation is actively executed—that the computer
 surely must be powered on to run the simulation code for the simulated world to exist. If the
 simulation computer is never started, it seems obvious that no simulated virtual world emerges: no
-consciousness, and certainly no pain.
+consciousness, and certainly no pain.  
 
-However, as the two thought experiments show, this assumption does not hold. A static bitstring
-(such as the full execution trace of a simulation) has no inherent notion of time, it just "is". 
-There is no external reader stepping through the data in any particular order, like from left to right. Modern
-disk operating systems also physically scatter data across the hard drive in no particular order.
-The bistring could have been constructed in any order, slice by slice, as the optimization thought 
-experiment demonstrated. 
-
-## The Cross-Domain Ordering Argument
-
-Suppose a computer begins executing Alice's simulation at 12:00. The computer undergoes physical state changes, and the simulation describes a corresponding sequence of events in Alice's universe.
-
-When does Alice's universe come into existence?
-
-Is it at the instant the computer starts? After the first instruction? After enough instructions have been executed to establish Alice's first state? Or only when the computer has generated a complete history of her life?
-
-The difficulty is not simply that the answer depends on implementation details. It is that the question assumes a relationship between two different orderings.
-
-Furthermore, if the software program consisting
-of vast number of CPU instructions producing the execution trace that describes Alice, 
-then what does a one minimal CPU instruction causing one bit to flip define? 
-Consider one such discrete change in the state of the computer. 
-That should map to corresponding change in the virtual Alice.  
-Call the first $e_{\mathrm{real}}$ and the second $e_{\mathrm{virt}}$.
+However, as the two thought experiments show, this assumption does not hold. 
 
 Causation, on any account, requires an orderable relationship between cause
 and effect: $e_{\mathrm{real}}$ must be before, after, or simultaneous with
-$e_{\mathrm{virt}}$. 
+$e_{\mathrm{virt}}$, and no such ordering can be defined even in principle. 
 
-No such ordering is available even in principle. Each domain has its own internal ordering —
-the sequence of physical ticks, the sequence of Alice's experienced states —
-but internal ordering within a domain is not an ordering *between* domains.
 
-What is the distance between the computer and the "simulated alice". How long
-does it take before a bit flip in a computer causes some virtual event to emerge?
+## The Cross-Domain Ordering Argument
 
-There is no clock common to both domains, and positing
-one would be positing exactly the new physical (or meta-physical) fact
-Axiom 2 excludes.
+A static bitstring (such as the full execution trace of a simulation) has no inherent notion of time, it just "is". 
+There is no external reader stepping through the data in any particular order, like from left to right. Modern
+disk operating systems also physically scatter data across the hard drive in no particular order.
+The optimizations (e.g. lookup tables) could have been computed in any order. 
 
-The problem becomes obvious when one constructs a computer as a mechanical device, made of say wooden parts. Consider
-a wooden computer made of $2^80$ transistors made of wooden spheres and ports, running DNA simulation of Alice. 
-If such a huge number of moving parts would "create" simulated universe in which simulated Alice feels pain, 
-then what would a single moving wooden part create? 
 
-Such a $e_{\mathrm{real}} \rightarrow e_{\mathrm{virt}}$ action would imply new physics.
-That would be in direct contradiction with the axiom 2 - that the operation of DNA is based on physical processes only.  
+## Meta-physics Argument
 
-**Conclusion:** A relationship that admits no before, after, or
+The difficulty with causality is not simply that of relationship between two different orderings. The answer depends also on implementation details. 
+
+Consider DNA simulation software consisting of vast number of CPU instructions producing the execution trace that describes Alice.
+If those $2^n$ CPU instructions describe conscious Alice, then what does a one minimal CPU instruction causing one bit to flip define? 
+
+Call the first $e_{\mathrm{real}}$ and the second $e_{\mathrm{virt}}$.
+
+Arguing that there is a causally operating process:
+
+$$
+e_{\mathrm{real}} \rightarrow  e_{\mathrm{virt}}
+$$
+
+introduces new metaphysical process, beyond Turing Machine. 
+
+It is like trying to measure the distance between the computer and the "simulated Alice". 
+Or measuring how long does it take before a bit flip $e_{\mathrm{real}}$ in a computer causes a virtual event $e_{\mathrm{virt}}$ to take place.
+
+There is no time common to both domains. There is no space common to both domains. 
+Positing such would be positing exactly the new physical (or meta-physical) fact
+Axiom 2 excludes. 
+
+## Conclusion 
+
+A relationship that admits no before, after, or
 simultaneous-with cannot be a causal relationship, regardless of how
 consistently its two sides co-occur. The computer and Alice's experience
 therefore stand in a representational relationship — two arrangements of
-the same information — not a causal one.
+the same information.
 
+A bitstring of $n$ bits allows $2^n$ different orderings in total.  Presumably, vast majority of them describe noise without conscious observer. 
