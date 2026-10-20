@@ -2,28 +2,20 @@
 
 ## Wooden Computer
 
-It is a known fact that a computer can be implemented as a mechanical apparatus, made of say wooden components. Instead of electron's and transistors in a silicon chip, wooden computer can use spheres and wooden ports. Spheres passing through two consecutive ports implement AND operation. Spheres passing through parallel ports implement OR operation.
+Computers can be implemented as a mechanical apparatuses, made of say wooden components. A wooden computer can use spheres and wooden ports. Spheres passing through two consecutive ports implement AND operation. Spheres passing through parallel ports implement OR operation.
 
-Just like in the case of electronic computers, also the state of wooden computer can be serialized to a static set of spheres - the execution trace describing all the state transitions that took place during the simulation. 
+Just like in the case of electronic computers, also the state of wooden computer can be serialized to a static set of spheres - the execution trace, describing all the state transitions that took place during the execution. 
 
 ## Thermostat as a Computer
 
-Thermostat is a binary system with only two possible states: it can either be open or closed. Nevertheless, it can be used as a computer. Its operation would directly correspond to the execution trace (a sequence of ones and zeros). Compared to its more advanced counterpart - modern computer - thermostat would require many more instructions to describe simulated Alice.  
-
-## The Source of Consciousness
-
-The thermostat itself cannot be regarded as conscious by any means. Consciousness is an emergent property of the virtual virtual universe the operation of thermostat describes. 
-
-Unlike some suggest, consciousness is not a property of matter.  It is an emergent property of information. 
+Thermostat has only two possible states: it can either be open or closed. Nevertheless, it can be used as a computer. Its operation would directly correspond to the execution trace (a sequence of ones and zeros). Compared to its more advanced counterpart - modern computer - thermostat would just require many more instructions to describe simulated Alice.  
 
 
 ## Substrate Independence
 
-Because one can construct computers from wood, electronic circuits, waves, or even with pencil and paper, there is no single common substrate to which the simulated consciousness could be assigned to. The only common factor is the information those different implementations and substrates describe.
+Because one can construct computers from wood, electronic circuits, waves, or even with pencil and paper, there is no single common substrate to which the simulated consciousness could be traced back to. The only common factor is the information those different implementations and substrates describe.
 
-Consciousness is a property described by certain finite information structures. 
-
-The physical substrate with which such a structure is described—silicon, neurons, magnetic domains, or a static bitstring—does not determine whether the structure describes consciousness. 
+The physical substrate with which such a structure is described—silicon, neurons, magnetic domains, or a static bitstring—does not therefore determine whether the structure describes conscious Alice. 
 
 
 ## Proposition: Simulated Consciousness
