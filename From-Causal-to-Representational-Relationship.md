@@ -53,3 +53,10 @@ therefore stand in a representational relationship — two arrangements of
 the same information.
 
 A bitstring of $n$ bits allows $2^n$ different orderings in total.   
+
+
+---
+
+[&uarr; Up](Home) | [&larr; Previous](Simulation-Thought-Experiments) | [Next &rarr;](From-Causal-to-Representational-Relationship)
+
+*© 2024 The Abstract Universe Project. All rights reserved.*
