@@ -2,7 +2,7 @@
 
 ## Causality
 
-One might assume that the relationship between a simulation computer and the simulated universe (Alice living in expanding universe) is causal.  Virtual universes only come into existence when a simulation is actively executed—that the computer
+The relationship between a simulation computer and the simulated universe (Alice living in expanding universe) appears causal.  Virtual universes only come into existence when a simulation is actively executed—that the computer
 surely must be powered on to run the simulation code for the simulated world to exist. If the
 simulation computer is never started, it seems obvious that no simulated virtual world emerges: no
 consciousness, and certainly no pain.  
@@ -21,7 +21,6 @@ There is no external reader stepping through the data in any particular order, l
 disk operating systems also physically scatter data across the hard drive in no particular order.
 The optimizations (e.g. lookup tables) could have been computed in any order. 
 
-
 ## Meta-physics Argument
 
 The difficulty with causality is not simply that of relationship between two different orderings. The answer depends also on implementation details. 
@@ -37,14 +36,13 @@ $$
 e_{\mathrm{real}} \rightarrow  e_{\mathrm{virt}}
 $$
 
-introduces new metaphysical process, beyond Turing Machine. 
-
-It is like trying to measure the distance between the computer and the "simulated Alice". 
+introduces new metaphysical process. It is like trying to measure the distance between the computer and the "simulated Alice". 
 Or measuring how long does it take before a bit flip $e_{\mathrm{real}}$ in a computer causes a virtual event $e_{\mathrm{virt}}$ to take place.
 
-There is no time common to both domains. There is no space common to both domains. 
+There is no time or space  common to both domains.  
 Positing such would be positing exactly the new physical (or meta-physical) fact
 Axiom 2 excludes. 
+
 
 ## Conclusion 
 
@@ -54,4 +52,4 @@ consistently its two sides co-occur. The computer and Alice's experience
 therefore stand in a representational relationship — two arrangements of
 the same information.
 
-A bitstring of $n$ bits allows $2^n$ different orderings in total.  Presumably, vast majority of them describe noise without conscious observer. 
+A bitstring of $n$ bits allows $2^n$ different orderings in total.   
