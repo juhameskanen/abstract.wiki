@@ -8,7 +8,8 @@ Each different implementation, once optimized, results different execution trace
 However, each static execution trace yield precisely the same Alice, just like $2+2+2$ and $2*3$ yield the same output, based on different
 algorithms (execution traces).
 
-Alice is what is invariant across that set of traces. 
+Conclusion: Alice is what is invariant across that set of traces. Alice is an equivalence class, not a specific bit pattern. 
+
 
 ## The Probability Metric of Emergence
 
