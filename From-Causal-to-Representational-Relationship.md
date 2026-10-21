@@ -57,6 +57,6 @@ A bitstring of $n$ bits allows $2^n$ different orderings in total.
 
 ---
 
-[&uarr; Up](Home) | [&larr; Previous](Simulation-Thought-Experiments) | [Next &rarr;](From-Causal-to-Representational-Relationship)
+[&uarr; Up](Home) | [&larr; Previous](From-Causal-to-Representational-Relationship) | [Next &rarr;](Substrate-Independence)
 
 *© 2024 The Abstract Universe Project. All rights reserved.*
