@@ -54,4 +54,8 @@ Two identical axiomatic systems must behave the same.
 
 Axiomatic Alice with pain and Alice without pain are two different systems.
 
+---
 
+[&uarr; Up](Home) | [&larr; Previous](From-Causal-to-Representational-Relationship) | [Next &rarr;](Equivalence-Classes)
+
+*© 2024 The Abstract Universe Project. All rights reserved.*
