@@ -77,8 +77,7 @@ $$
 $$
 
 
-This corollary makes precise what "sufficient fidelity" means for a
-conscious simulation. It does not require perfect simulation of all physical
+Not perfect simulation is required of all physical
 processes, only those that DNA-based processes depends on. The
 threshold $\epsilon_{\mathrm{DNA}}$ is in principle empirically determinable,
 making the claim testable.
@@ -116,14 +115,13 @@ We have established four axioms and derived from them the following results.
 
 * **Time as Internal Ordinal.** Time is not a fundamental external
 parameter but an internal ordering relation emergent from the observer's
-information structure. The universe, at the level of the totality, is static and timeless.
-What observers experience as the flow of time is the traversal of an
+information structure. What observers experience as the flow of time is the traversal of an
 internally ordered sequence of states encoded in a static information
 structure.
 
 * **Finiteness.** The simulation computer is a discrete,
-finite system, so the execution trace is a finite bitstring. The universe
-it represents is therefore characterised by a finite bit count $n$.
+finite system, so the execution trace is a finite bitstring. Conscious 
+observer it represents is therefore characterised by a finite bit count $n$.
 
 * **Simulated Conscious Observer.** A simulation physically and
 behaviourally indistinguishable from a conscious observer must itself
@@ -132,18 +130,7 @@ identically.
 
 * **Causal Efficacy of Qualia.** Subjective experience is not
 epiphenomenal. It is a causally distinguishable component of the observer
-system.
-
-* **Representational Equivalence as a Physical Tool.** The
-equivalence of geometric and computational descriptions licenses the use of
-the execution trace as a faithful proxy for physical processes that are
-geometrically inaccessible. 
-
-By treating subjective experience as a causally efficacious property of a
-computable information structure, the framework moves from metaphysical
-speculation to a derivation with testable consequences. The foundational
-falsifiability criterion is the construction of a behaviourally
-indistinguishable DNA simulation that lacks subjective experience. 
+system. Alice with pain is not the same thing as Alice without pain.
 
 ---
 
