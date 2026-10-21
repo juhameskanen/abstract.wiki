@@ -24,3 +24,10 @@ Given a state space of $n$ bits, the likelihood of Alice coming into existence d
 * If a pattern requires hyper-specific, fragile constraints to function, its equivalence class is tiny, making its spontaneous emergence statistically rare.
 * If a pattern is robust—meaning thousands of minor variations in low-level physics or code still yield the exact same conscious experience—its equivalence class expands, making it a natural attractor in the state space.
 
+
+---
+
+[&uarr; Up](Home) | [&larr; Previous](Substrate-Independence) | [Next &rarr;](Self-Interpretive-Information-Principle)
+
+*© 2024 The Abstract Universe Project. All rights reserved.*
+
