@@ -37,6 +37,7 @@ In particular, $10_2$ does not refer to ten.
 Even the full expression requires an assumed encoding scheme.
 Thus, meaning is not intrinsic to the symbol structure alone, but depends on an interpretive convention.
 
+
 ## Symbolic Relativity
 
 The arbitrariness of representation becomes clearer when we replace the digits entirely.
@@ -95,13 +96,11 @@ While the state space itself contains only $2^n$ configurations, the number of p
 For $n=3$ bits this is already $8^8 = 16\,777\,216$.
 For $n=10$ the number has thousands of digits.
 
-This vast explosion of possible interpretive rules implies that neither a ``universe'' nor a ``computer'' can be regarded as fundamental in isolation —
-the interpretive rule space grows enormously faster than state space.
+This vast explosion of possible interpretive rules implies that neither a ``universe'' nor a ``computer'' can be regarded as fundamental in isolation — the interpretive rule space grows enormously faster than state space.
 
 
 Within the infinite, silent totality of raw information ($\mathbf{U}$), an explosion of interpretive frameworks is possible.
-Observers act as highly selective filters, self-locating inside finite mathematical slices..
-
+Observers act as highly selective filters, self-locating inside finite mathematical slices.
 
 
 ## Equivalence Classes - Interpretive Gauge Invariance
