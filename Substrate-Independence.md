@@ -6,9 +6,9 @@ Computers can be implemented as a mechanical apparatuses, made of say wooden com
 
 Just like in the case of electronic computers, also the state of wooden computer can be serialized to a static set of spheres - the execution trace, describing all the state transitions that took place during the execution. 
 
-## Thermostat as a Computer
+## Thermostat as a Minimal Computer
 
-Thermostat has only two possible states: it can either be open or closed. Nevertheless, it can be used as a computer. Its operation would directly correspond to the execution trace (a sequence of ones and zeros). Compared to its more advanced counterpart - modern computer - thermostat would just require many more instructions to describe simulated Alice.  
+A thermostat has only two possible states-it can either be open or closed. Nevertheless, it can be used as a computer. Its operation would directly correspond to the execution trace (a sequence of ones and zeros). Compared to its more advanced counterpart - a modern computer - thermostat would just require many more instructions to describe computations, such as a DNA simulation of Alice.  
 
 
 ## Substrate Independence
