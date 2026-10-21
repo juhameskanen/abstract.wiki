@@ -108,32 +108,8 @@ without requiring a separate argument. Substrate independence follows for
 quantum computers by the same derivation as for classical ones.
 
 
-
-## Conclusion
-
-We have established four axioms and derived from them the following results.
-
-* **Time as Internal Ordinal.** Time is not a fundamental external
-parameter but an internal ordering relation emergent from the observer's
-information structure. What observers experience as the flow of time is the traversal of an
-internally ordered sequence of states encoded in a static information
-structure.
-
-* **Finiteness.** The simulation computer is a discrete,
-finite system, so the execution trace is a finite bitstring. Conscious 
-observer it represents is therefore characterised by a finite bit count $n$.
-
-* **Simulated Conscious Observer.** A simulation physically and
-behaviourally indistinguishable from a conscious observer must itself
-instantiate subjective experience. Two identical axiomatic systems must behave
-identically.
-
-* **Causal Efficacy of Qualia.** Subjective experience is not
-epiphenomenal. It is a causally distinguishable component of the observer
-system. Alice with pain is not the same thing as Alice without pain.
-
 ---
 
-[&uarr; Up](Home) | [&larr; Previous](Ontology) | [Next &rarr;](Ab-Initio)
+[&uarr; Up](Home) | [&larr; Previous](Ontology) | [Next &rarr;](Simulation-Thought-Experiments)
 
 *© 2024 The Abstract Universe Project. All rights reserved.*
