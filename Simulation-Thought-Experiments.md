@@ -73,11 +73,11 @@ contradicting the completeness of $A_2$.
 
 **Conclusion 2.** Conscious experience cannot depend on the contiguity, order
 or density of its encoding in any external execution trace. 
-What appears as a random bistring (execution trace of multi-threading computer running DNA simulations) 
-to external observer, appears as conscious experience to emergent simulated observers. 
+What appears as a random bitstring to an external observer, appears as conscious experience to emergent simulated observers. 
+
 
 ---
 
-[&uarr; Up](Home) | [&larr; Previous](The-Four-Axioms) | [Next &rarr;](From-Causal-to-Representational Relationship)
+[&uarr; Up](Home) | [&larr; Previous](The-Four-Axioms) | [Next &rarr;](From-Causal-to-Representational-Relationship)
 
 *© 2024 The Abstract Universe Project. All rights reserved.*
