@@ -8,6 +8,7 @@
 - [Equivalence Classes](Equivalence-Classes)
 - [Properties of Bitstrings](Properties-of-Bitstrings)
 - [Self-Interpretive Information Principle (SIIP)](Self-Interpretive-Information-Principle)
+- [Qualia in a Bitstring](Qualia-in-a-Bitstring)
 - [Ontology](Ontology)
 - [Blackhole Singularities as Zero Entropy States](Blackhole-Singularities-as-Zero-Entropy-States)
 - [Emergence of Spacetime](Emergence-of-Spacetime)
