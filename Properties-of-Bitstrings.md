@@ -23,7 +23,6 @@ This is a global $\mathbb{Z}_2$ redundancy of the description (a gauge redundanc
 - For $n \ge 1$ a string is never equal to its own complement, so descriptions always come in pairs.
 - An interpretation consisting of a string together with the reader encoded in it maps under complement to a pair that performs the same walk with the symbols renamed.
 
-**Note on how far the symmetry goes.** Position order is *not* quotiented out. If every permutation of bit positions were also declared unobservable, two strings would be equivalent whenever they had the same Hamming weight (up to $k \leftrightarrow n-k$), and all structure, including compressibility, would disappear. Adjacency and ordering are information. How much symmetry to quotient by is a modelling choice, and the maximal quotient (the Hamming weight) is the Ehrenfest macrostate.
 
 ## 3. Splitting a bitstring
 
