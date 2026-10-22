@@ -4,10 +4,6 @@
 
 What is information fundamentally? In an informational framework, we may represent it as a bitstring—a raw sequence of binary distinctions.
 
-$$
-111000000010101001000000010101010000100001
-$$
-
 This introduces a fundamental problem: a raw informational structure does not announce what it represents.
 The exact same finite set of bits can be interpreted as a number, a computation, an entire universe, random noise, or nothing at all.
 
@@ -76,7 +72,7 @@ These are merely two of the $n!$ possible permutations of bit significance.
 Consider a computer in full physical detail.
 A memory dump yields only a finite sequence of bits.
 The CPU, instruction set, and storage devices are themselves physically instantiated information structures.
-At the level of raw physical state, there is no intrinsic separation between ``code'' and ``data''.
+At the level of raw physical state, there is no intrinsic separation between code and data.
 This distinction arises solely through an interpretive layer.
 
 The global state of an $n$-bit system occupies a configuration space of size $2^n$.
@@ -146,10 +142,8 @@ The raw informational substrate is semantically silent.
 
 Within this silent substrate exists a vast landscape of possible interpretive frameworks, equivalence classes, and self-locating observers.
 
-
 Instead of asking, "Why does this specific universe exist?", a self-locating observer asks,
 "Given that all possible configurations exist, which specific slice of them am I currently observing?"
-
 
 
 ## The Deep Mystery of Mathematics
