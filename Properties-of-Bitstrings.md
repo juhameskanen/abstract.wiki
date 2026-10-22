@@ -89,6 +89,7 @@ where $C_O$ is a cost functional (a description-length measure) and $Z_O$ the no
 
 | Property | Statement |
 |---|---|
+| Length | $n$ bits |
 | Configurations | $2^n$ strings, no external reader |
 | Symmetry | Global complement, so descriptions come in pairs |
 | Position order | Retained as information, not quotiented out |
