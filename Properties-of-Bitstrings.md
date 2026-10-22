@@ -91,6 +91,9 @@ where $C_O$ is a cost functional (a description-length measure) and $Z_O$ the no
 |---|---|
 | Length | $n$ bits |
 | Configurations | $2^n$ strings, no external reader |
+| Position permutations | $n!$ | Reorderings of bit positions (reading-order convention) |
+| Configuration permutations | $(2^n)!$ | Reorderings of the set of configurations; reversible transition rules |
+| Transition functions | $(2^n)^{2^n}$ | All maps on configuration space, including irreversible ones |
 | Symmetry | Global complement, so descriptions come in pairs |
 | Position order | Retained as information, not quotiented out |
 | Splits | Choice of mask; code/data and observer/observable use the same machinery |
