@@ -1,13 +1,14 @@
 # Content
 
-- [Ontology](Ontology)
+## 
 - [The Four Axioms](The-Four-Axioms)
 - [Simulation Thought Experiments](Simulation-Thought-Experiments)
 - [From Causal to Representational Relationship](From-Causal-to-Representational-Relationship)
 - [Substrate Independence](Substrate-Independence)
 - [Equivalence Classes](Equivalence-Classes)
+- [Properties of Bitstrings](Properties-of-Bitstrings)
 - [Self-Interpretive Information Principle (SIIP)](Self-Interpretive-Information-Principle)
-- [Ab Initio](Ab-Initio)
+- [Ontology](Ontology)
 - [Blackhole Singularities as Zero Entropy States](Blackhole-Singularities-as-Zero-Entropy-States)
 - [Emergence of Spacetime](Emergence-of-Spacetime)
 - [Information-Theoretic-Emergence-of-Spacetime-and-Matter: Statistical Model](Information-Theoretic-Emergence-of-Spacetime-and-Matter)
@@ -27,6 +28,10 @@
 - [The Number of Bits in the Universe](Number-of-Bits-in-the-Universe)
 - [Counting vs oscillation](Counting-vs-oscillation)
 - [Potential-Falsifiable-Predictions](Potential-Falsifiable-Predictions)
+
+## Miscs
+- [Ab Initio](Ab-Initio)
+
 ---
 
 
