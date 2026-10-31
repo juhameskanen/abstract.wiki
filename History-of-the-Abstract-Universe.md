@@ -18,7 +18,7 @@ the entire journey is simply an appreciation for the sheer, staggering complexit
 
   Conclusion: the simulation software is recursive. There is no single additional variable between two recursion levels that would make the simulated virtual human any less real (or us any more real). Since we know the simulated human is virtual, so must we be.
 
-  Vesa's discovery: by observing such a simulation, we would notice that simulated humans start extracting information from their spatial surroundings --- they are building a Turing machine to simulate themselves!
+  Vesa's discovery: by observing such a simulation, we would notice that simulated humans start extracting information from their spatial surroundings, they are building a Turing machine to simulate themselves!
 
   The universe must be abstract by nature.
 
@@ -30,14 +30,14 @@ the entire journey is simply an appreciation for the sheer, staggering complexit
   Is this \textbf{real} $\rightarrow$ \textbf{virtual} action beyond known physics?
 
 ### 1991 Major Breakthrough: Human as an Axiomatic System
-  The discovery that DNA can be digitized and simulated in a digital system. Two observational assumptions serve as axioms: DNA contains the instructions on how to build pain, and no magic plays a role in its operation --- it consists of ordinary particles operating according to the laws of physics.
+  The discovery that DNA can be digitized and simulated in a digital system. Two observational assumptions serve as axioms: DNA contains the instructions on how to build pain, and no magic plays a role in its operation, it consists of ordinary particles operating according to the laws of physics.
 
   The laws of physics are based on mathematics, and mathematics is an axiomatic system. A human must therefore be entirely an axiomatic system. A Turing machine is an implementation of an axiomatic system; therefore, a human can be simulated.
 
 ### 1992 Pain Hypothesis
   Discovery that pain has measurable effects. A human in pain is physically distinct from a human without pain. The influence of pain can be measured just like the effects of gravity.
 
-  Conclusion: simulated humans must feel pain, or there would be a mathematical contradiction --- two identical axiomatic systems would behave differently. $2+2$ with bananas would not equal $2+2$ with apples.
+  Conclusion: simulated humans must feel pain, or there would be a mathematical contradiction, two identical axiomatic systems would behave differently. $2+2$ with bananas would not equal $2+2$ with apples.
 
 ### 1993 The Method
   We do not know the true nature of time or a black hole singularity. However, we can simulate them. Whatever they are, their functional equivalents must exist inside the computer running the simulation. Therefore, we can study the computer, whose internal structure we perfectly understand.
@@ -54,7 +54,7 @@ the entire journey is simply an appreciation for the sheer, staggering complexit
 ### 1995 Collapsing Spacetime and the Equivalence of Singularity and Entropy
   First gravity thought experiment monitoring a black hole simulation of collapsing spacetime and the entropy of its memory image. Discovery: entropy decreases as spacetime collapses. Although the simulation crashes before the singularity forms, we can extrapolate the entropy trend: a singularity is a zero-entropy state.
 
-  Discovery: any attempt to interpret zero-entropy information as geometric space always maps to a single object --- a geometric point.
+  Discovery: any attempt to interpret zero-entropy information as geometric space always maps to a single object, a geometric point.
 
 ### 1996 Time-Reversed Black Hole Thought Experiment
   Discovery that all geometric interpretations of increasing entropy yield an expanding universe.
@@ -86,7 +86,7 @@ the entire journey is simply an appreciation for the sheer, staggering complexit
   We most likely find ourselves in a smoothly evolving, predictable universe because predictable information compresses best. That is precisely what the laws of physics represent: predictability.
 
 ### 2009 Complex-Valued Wavefunction as Compression
-  Discovery that waves permeate the microcosm everywhere --- we are observing compressed structure. The quantum mechanical complex-valued wavefunction is the universe's compression signature; the Born rule acts as its dithering system.
+  Discovery that waves permeate the microcosm everywhere, we are observing compressed structure. The quantum mechanical complex-valued wavefunction is the universe's compression signature; the Born rule acts as its dithering system.
 
   Thought experiment: render all possible videos of yourself in all possible formats, both compressed and uncompressed. Pick one at random. What do you observe? Most likely a dithered, compressed video, because bits can be arranged to render you in vastly more ways through compression and dithering.
 
@@ -113,20 +113,25 @@ the entire journey is simply an appreciation for the sheer, staggering complexit
 
   We require well-defined inside/outside boundaries to prevent our information from leaking and mixing with the environment. Any random, extraneous information injected outside degrades compression, leading to an exponentially vanishing probability of emergence.
 
-  Idea: General Relativity (GR) might also be about compression --- a minimal description required to define informational boundaries.
+  Idea: General Relativity (GR) might also be about compression, a minimal description required to define informational boundaries.
 
   Perhaps GR and Quantum Mechanics (QM) can be unified through compression!
 
 ### 2019 The Consciousness Breakthrough
   Discovery: different optimizations of a DNA simulation result in drastically different execution traces. A simulated human is not a single specific bit sequence, but an entire equivalence class of them. This is the fundamental definition of entropy.
 
-  If simulated consciousness emerges from a sequence of bits, we face a dilemma: either the initial axioms about DNA are wrong, or everything we observe --- including pain --- must emerge from bit sequences.
+  If simulated consciousness emerges from a sequence of bits, we face a dilemma: either the initial axioms about DNA are wrong, or everything we observe, including pain, must emerge from the execution trace.
 
   Breakthrough: in a static, timeless universe, there is no external "interpreter," and raw bits do not dictate how they should be decoded (e.g., two's complement). Only a vanishingly small fraction of possible interpretations map to a Turing machine.
 
   Pain has no room to operate within the strict confines of a Turing machine subset. However, pain has immense room to operate \textit{outside} that subset.
 
   Pain may be a heuristic navigation system operating on a vast "interpretation space," where strict algorithmic methods would be far too inefficient.
+
+### 2019 Causal vs. Representation Relationship
+
+An $n$-bit information state defines a configuration space of $2^n$ potential universes. Computer does not create new information, it just traces out (discovers) one of the $2^n$ possible worlds. This is closely related to the Everettian Many-Worlds Interpretation: rather than physical branches splitting endlessly, time represents the observer's path along the highest-probability trajectory through the space of possible world configurations.
+
 
 ### 2022, 2023 From DocBook to LaTeX
   The rise of LLMs and modern AI felt like a godsend.
