@@ -1,4 +1,4 @@
-# Content
+# The Idea Substrate
 
 - [The Four Axioms](The-Four-Axioms)
 - [Simulation Thought Experiments](Simulation-Thought-Experiments)
