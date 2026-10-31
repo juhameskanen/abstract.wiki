@@ -74,7 +74,7 @@ the entire journey is simply an appreciation for the sheer, staggering complexit
   Simulations mapping increasing entropy to geometric space while filtering microstructures reveal a log-normal distribution curve. The probability of emergent structure appears to follow a log-normal shape.
 
 ### 2005 Box of Coins Experiment
-  Major discovery via the "coins in a box" thought experiment: the more ways coins can be arranged to describe a structure, the higher the probability of that structure emerging.
+  Discovery via the "coins in a box" thought experiment: the more ways coins can be arranged to describe a structure, the higher the probability of that structure emerging.
 
   How do we maximize the probability of emergence? By using some of the bits to describe a compression algorithm!
 
@@ -88,7 +88,7 @@ the entire journey is simply an appreciation for the sheer, staggering complexit
 ### 2009 Complex-Valued Wavefunction as Compression
   Discovery that waves permeate the microcosm everywhere, we are observing compressed structure. The quantum mechanical complex-valued wavefunction is the universe's compression signature; the Born rule acts as its dithering system.
 
-  Thought experiment: render all possible videos of yourself in all possible formats, both compressed and uncompressed. Pick one at random. What do you observe? Most likely a dithered, compressed video, because bits can be arranged to render you in vastly more ways through compression and dithering.
+  Thought experiment: render all possible videos of yourself in all possible formats, both compressed and uncompressed. Pick one at random. What do you observe? Most likely a smoothly evolving dithered, compressed video, because bits can be arranged to render you in vastly more ways through compression and dithering.
 
 ### 2010 Black Hole Simulation
   First serious simulation proof-of-concept demonstrating the vanishing entropy and geometric singularity hypothesis, accompanied by a semi-formal paper draft.
