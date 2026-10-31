@@ -1,7 +1,17 @@
-## Journal
+# Journal
+
+This chapter follows a journal-style structure, tracing the project in chronological order year by
+year. It seeks to illuminate how the framework originated and evolved, from its initial spark to its
+current state.
+Working on this project has brought both immense satisfaction and deep frustration, operating in
+predictable cycles, where the latter inevitably follows the former. Perhaps the central discovery of
+the entire journey is simply an appreciation for the sheer, staggering complexity of everything.
+
+
+## The History
 
 ### 1988 Pain
-  The "tooth ache" cache incident ignites long discussions with colleagues on whether pain could ever be implemented as software.
+  The "tooth pain" incident ignites long discussions with colleagues on whether pain could ever be implemented as software.
 
 ### 1989 Abstract Nature of Everything
   First simulated human thought experiment: discovering that simulated humans would also discover they can duplicate their structure in a Turing machine. We did!
