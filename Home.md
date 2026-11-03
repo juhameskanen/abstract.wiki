@@ -29,8 +29,9 @@
 - [Counting vs oscillation](Counting-vs-oscillation)
 - [Potential-Falsifiable-Predictions](Potential-Falsifiable-Predictions)
 
-## Miscs
+## TODO
 - [History of the Abstract Universe Project](History-of-the-Abstract-Universe)
+- [Glossary](Glossary)
 - [Ab Initio](Ab-Initio)
 
 ---
