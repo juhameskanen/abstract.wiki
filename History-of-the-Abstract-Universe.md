@@ -137,7 +137,7 @@ An $n$-bit information state defines a configuration space of $2^n$ potential un
 
   Converting legacy C/C++ simulations into Python, which AI handles effortlessly.
 
-### 2024: Present
+### 2024: To Github
   Migrated all materials to GitHub.
 
   Adding citations and building new simulations with AI assistance.
@@ -150,6 +150,7 @@ An $n$-bit information state defines a configuration space of $2^n$ potential un
 
   Maybe it is time to reconsider the path forward.
 
+### 2026: Present
 TODO: 
 - Restore original texts for sections AI proof reading screwed up.
 - Update to be consistent with new scientific discoveries
