@@ -1,11 +1,8 @@
 # Journal
 
-This chapter follows a journal-style structure, tracing the project in chronological order year by
-year. It seeks to illuminate how the framework originated and evolved, from its initial spark to its
+Journal-style structure, tracing the project in chronological order year by
+year, illuminating how the framework originated and evolved, from its initial spark to its
 current state.
-Working on this project has brought both immense satisfaction and deep frustration, operating in
-predictable cycles, where the latter inevitably follows the former. Perhaps the central discovery of
-the entire journey is simply an appreciation for the sheer, staggering complexity of everything.
 
 
 ## The History
@@ -153,7 +150,9 @@ An $n$-bit information state defines a configuration space of $2^n$ potential un
 
   Maybe it is time to reconsider the path forward.
 
-
+TODO: 
+- Restore original texts for sections AI proof reading screwed up.
+- Update to be consistent with new scientific discoveries
 
 
 
