@@ -5,6 +5,7 @@
 - [From Causal to Representational Relationship](From-Causal-to-Representational-Relationship)
 - [Substrate Independence](Substrate-Independence)
 - [Equivalence Classes](Equivalence-Classes)
+- [Information Without a Reader](Information-Without-a-Reader)
 - [Properties of Bitstrings](Properties-of-Bitstrings)
 - [Self-Interpretive Information Principle (SIIP)](Self-Interpretive-Information-Principle)
 - [Qualia in a Bitstring](Qualia-in-a-Bitstring)
