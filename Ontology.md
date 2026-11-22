@@ -26,13 +26,24 @@ If the fundamental nature of everything were finite, one could immediately ask: 
 
 ### Informational?
 
-We do not assume information as primitive. Information presupposes distinguishability — at its simplest, binary distinction. But if a binary object is allowed as primitive, then why not continuous (e.g. sinusoidal wave) too? Declaring reality to be fundamentally digital is itself a substantive ontological commitment that nothing prior licenses.
+We do not assume information as primitive. Information presupposes distinguishability — at its simplest, binary distinction. But if a binary object is allowed as primitive, then why not unary, or continuous (e.g. sinusoidal wave) too? Declaring reality to be fundamentally digital is itself a substantive ontological commitment that nothing prior licenses.
+
+### Information as an Emergent Property of Observation
+
+We assume that information is not a primitive property of existence, but an emergent property of internal observation. An observer necessarily introduces a distinction between itself and the observed, thereby creating a separation from which binary distinction, and consequently information and mathematics, can emerge.
+
+This remains true even if the primitive elements are unary objects, possessing only a single state. An unordered collection of such objects has no intrinsic distinctions, ordering or semantic content. When considered without an external interpreter, it resembles the empty set: it has no distinguishable informational content.
+
+Information emerges only when an internal observer establishes a distinction between itself and what it observes. Thus, even the binary distinction underlying conventional information theory need not be fundamental; it can emerge from the act of observation itself.
+
+
 
 ### Conclusion
 
 We therefore do not presuppose that the fundamental nature of everything is finite, discrete, informational, mathematical, or governed by prior external laws.
 
 We do not claim to know what that fundamental nature is. It is not part of the framework.
+
 ---
 
 [&uarr; Up](Home) | [Next &rarr;](The-Four-Axioms)
