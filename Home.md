@@ -15,6 +15,7 @@
 - [Emergence of Spacetime](Emergence-of-Spacetime)
 - [Information-Theoretic-Emergence-of-Spacetime-and-Matter: Statistical Model](Information-Theoretic-Emergence-of-Spacetime-and-Matter)
 - [The Wavefunction as Compression](The-Wavefunction-as-Compression)
+- [Why the Born Rule](Why-the-Born-Rule)
 - [The Observer Wavefunction](The-Observer-Wavefunction)
 - [Bolzmann Brain Problem](Bolzmann-Brain-Problem)
 - [Adaptive-Resolution-Screens-as-Emergent-Curvature](Adaptive-Resolution-Screens-as-Emergent-Curvature)
