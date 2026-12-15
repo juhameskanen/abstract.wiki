@@ -17,6 +17,7 @@
 - [The Wavefunction as Compression](The-Wavefunction-as-Compression)
 - [Why the Born Rule](Why-the-Born-Rule)
 - [The Observer Wavefunction](The-Observer-Wavefunction)
+- [Emergence of Shroringer](Emergence-of-Shroringer)
 - [Bolzmann Brain Problem](Bolzmann-Brain-Problem)
 - [Adaptive-Resolution-Screens-as-Emergent-Curvature](Adaptive-Resolution-Screens-as-Emergent-Curvature)
 - [Cosmological Model](Spectral-Model)
