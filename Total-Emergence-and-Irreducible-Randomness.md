@@ -1,11 +1,11 @@
-# Total Emergence and Irreducible Randomness
+# Total Emergence
 
-## 1. Foundational Axioms
+## 1. Axioms
 
 - **A1 (Observer):** An observer capable of observing and reasoning exists.
 - **A2 (Complete ToE):** A complete Theory of Everything exists. "Complete" is taken strictly: it accounts for all observations of the observer and descends to a foundation where nothing remains unexplained. Under A2, there is nothing "outside" this theory.
-- **P1 (Principle of Sufficient Reason / No Unexplained Foundation):** Any predefined structure (laws, constants, symmetries, state spaces, or intrinsic properties) at the base leaves an unexplained "why this rather than that?" and is not allowed.
-- **P2 (No Arbitrary Cutoff):** The same principle forbids imposing a stopping point on an allowed construction ($n$ vs. $n+1$), since an arbitrary cap would itself be predefined structure.
+
+Any predefined structure (laws, constants, symmetries, state spaces, or intrinsic properties) at the base leaves an unexplained "why this rather than that?" and is not allowed. The same principle forbids imposing a stopping point on an allowed construction ($n$ vs. $n+1$), since an arbitrary cap would itself be predefined structure.
 
 ## 2. Core Framing: Observer-Side Language vs. The Base
 
