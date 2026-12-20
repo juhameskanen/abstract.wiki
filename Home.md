@@ -1,6 +1,6 @@
 # The Idea Substrate
 
-- [Total Emergence and Irreducible Randomness](Total-Emergence-and-Irreducible-Randomness)
+- [Total Emergence](Total-Emergence-and-Irreducible-Randomness)
 - [Binary from a Structureless Base](Binary-from-a-structureless-base)
 - [The Four Axioms](The-Four-Axioms)
 - [Simulation Thought Experiments](Simulation-Thought-Experiments)
